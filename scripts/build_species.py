@@ -368,7 +368,11 @@ def get_basemap():
     return _basemap_cache
 
 
-def render_map(points, dest_path):
+MAP_CELL_DEG = 0.9  # ~100km grid cell used to shade the occurrence area
+
+
+def render_map(points, dest_path, cell_deg=MAP_CELL_DEG):
+    import math
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -382,10 +386,16 @@ def render_map(points, dest_path):
         xs = [p[0] for p in poly]
         ys = [p[1] for p in poly]
         ax.fill(xs, ys, fc="#20321f", ec="#3a5536", linewidth=0.6, zorder=1)
-    if points:
-        xs = [p[0] for p in points]
-        ys = [p[1] for p in points]
-        ax.scatter(xs, ys, s=10, c="#e0a83c", alpha=0.75, linewidths=0, zorder=2)
+    # Shade a coarse presence grid rather than plotting individual points --
+    # reads as a range area, and (unlike a convex hull) doesn't paint in gaps
+    # between disjunct populations that the species doesn't actually occupy.
+    cells = set()
+    for lon, lat in points:
+        cells.add((math.floor(lon / cell_deg) * cell_deg, math.floor(lat / cell_deg) * cell_deg))
+    for cx, cy in cells:
+        ax.add_patch(plt.Rectangle((cx, cy), cell_deg, cell_deg,
+                                    facecolor="#e0a83c", edgecolor="#e0a83c",
+                                    linewidth=0.2, alpha=0.55, zorder=2))
     ax.set_xlim(bbox[0], bbox[2])
     ax.set_ylim(bbox[1], bbox[3])
     ax.set_aspect(1.0)

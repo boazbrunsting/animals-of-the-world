@@ -43,14 +43,12 @@
     border:1px solid var(--line); border-radius:14px; margin-bottom:10px; cursor:pointer; width:100%; text-align:left; color:inherit;
   }
   .row:active{background:var(--card2)}
-  .row .emoji{font-size:26px; width:34px; text-align:center}
   .row .info{flex:1; min-width:0}
   .row .info .n{font-weight:600}
   .row .info .s{font-size:12.5px; color:var(--muted); font-style:italic}
   .row .badge{background:var(--accent); color:#0c1a08; font-size:12px; font-weight:700; border-radius:20px; padding:3px 9px; white-space:nowrap}
   .row .chev{color:var(--muted); font-size:18px}
   .hero{display:flex; align-items:center; gap:14px; margin-bottom:6px}
-  .hero .emoji{font-size:52px}
   .hero .n{font-size:22px; font-weight:700}
   .hero .s{font-style:italic; color:var(--muted)}
   .pill{display:inline-block; background:var(--card2); border:1px solid var(--line); color:var(--muted); font-size:12px; padding:3px 10px; border-radius:20px; margin-right:6px}
@@ -121,16 +119,9 @@
 const CATEGORIES = [
   {id:'mammals',  name:'Mammals',  emoji:'🦁'},
   {id:'birds',    name:'Birds',    emoji:'🦅'},
-  {id:'reptiles', name:'Reptiles', emoji:'🐊'},
-  {id:'insects',  name:'Insects',  emoji:'🦋'},
 ];
 let SPECIES = [];
 let speciesById = {};
-
-function categoryEmoji(catId){
-  const c = CATEGORIES.find(x=>x.id===catId);
-  return c ? c.emoji : '🐾';
-}
 
 async function loadSpeciesData(){
   const res = await fetch('species.json');
@@ -141,7 +132,6 @@ async function loadSpeciesData(){
     cat: r.category,
     name: r.common_name,
     sci: r.scientific_name,
-    emoji: categoryEmoji(r.category),
     blurb: r.description || '',
     images: r.images || {},
     gbif: r.gbif || null,
@@ -199,7 +189,6 @@ function renderCategory(catId){
   for(const s of SPECIES.filter(x=>x.cat===catId)){
     const count=sightingsFor(s.id).length;
     h+=`<button class="row" onclick="go('species','${s.id}')">
-      <span class="emoji">${s.emoji}</span>
       <span class="info"><div class="n">${s.name}</div><div class="s">${s.sci}</div></span>
       ${count?`<span class="badge">✓ ${count}</span>`:''}
       <span class="chev">›</span>
@@ -232,8 +221,7 @@ function renderSpecies(id){
   const mine=sightingsFor(id);
   const imgs=s.images||{};
   let h=`<button class="back" onclick="go('category','${s.cat}')">‹ ${c.name}</button>
-    <div class="hero"><span class="emoji">${s.emoji}</span>
-      <div><div class="n">${s.name}</div><div class="s">${s.sci}</div></div></div>
+    <div class="hero"><div><div class="n">${s.name}</div><div class="s">${s.sci}</div></div></div>
     <div><span class="pill">${c.emoji} ${c.name}</span>${mine.length?`<span class="pill">✓ Seen ${mine.length}×</span>`:''}</div>`;
 
   if(imgs.primary || imgs.secondary){
@@ -274,7 +262,7 @@ function sightingCard(g, showName){
   const maplink = g.lat!=null ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
   return `<div class="sighting">
     <div class="meta">
-      ${showName?`<b style="color:var(--ink)">${s?s.emoji+' '+s.name:'?'}</b>`:''}
+      ${showName?`<b style="color:var(--ink)">${s?s.name:'?'}</b>`:''}
       <span>${d.toLocaleDateString()} ${d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</span>
       <span>${loc}${maplink}</span>
     </div>
@@ -365,7 +353,6 @@ function renderDex(){
   for(const id of seen){
     const s=speciesById[id]; const list=sightingsFor(id); const last=new Date(list[0].date);
     h+=`<button class="row" onclick="go('species','${id}')">
-      <span class="emoji">${s.emoji}</span>
       <span class="info"><div class="n">${s.name}</div><div class="s">Last seen ${last.toLocaleDateString()}</div></span>
       <span class="badge">${list.length}</span><span class="chev">›</span>
     </button>`;
