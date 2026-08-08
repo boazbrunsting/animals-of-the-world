@@ -1,0 +1,4 @@
+{
+  "_comment": "GBIF media identifiers (photo URLs) to never use, found during manual review. Correctly identified to the species but a bad choice as an ID photo (e.g. the animal is barely visible / not the subject) -- there is no metadata signal that would exclude these automatically.",
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/604457254/original.jpg": "leopard primary candidate -- shows a person pointing from a safari vehicle, not the leopard"
+}

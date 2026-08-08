@@ -1,1 +1,5 @@
 .DS_Store
+.venv/
+cache/
+
+scripts/data/ne_110m_countries.geojson
