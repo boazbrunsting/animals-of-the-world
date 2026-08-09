@@ -23,6 +23,9 @@
       "map": {
         "file": "images/abdim-s-stork/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/abdim-s-stork/thumb.jpg"
       }
     },
     "flags": [],
@@ -52,6 +55,9 @@
       "map": {
         "file": "images/african-darter/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-darter/thumb.jpg"
       }
     },
     "flags": [],
@@ -81,6 +87,9 @@
       "map": {
         "file": "images/african-dusky-flycatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-dusky-flycatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -110,6 +119,9 @@
       "map": {
         "file": "images/african-finfoot/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-finfoot/thumb.jpg"
       }
     },
     "flags": [],
@@ -139,6 +151,9 @@
       "map": {
         "file": "images/african-fish-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-fish-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -168,6 +183,9 @@
       "map": {
         "file": "images/african-goshawk/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-goshawk/thumb.jpg"
       }
     },
     "flags": [],
@@ -197,6 +215,9 @@
       "map": {
         "file": "images/african-green-pigeon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-green-pigeon/thumb.jpg"
       }
     },
     "flags": [],
@@ -226,6 +247,9 @@
       "map": {
         "file": "images/african-grey-hornbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-grey-hornbill/thumb.jpg"
       }
     },
     "flags": [
@@ -257,6 +281,9 @@
       "map": {
         "file": "images/african-harrier-hawk-gymnogene/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-harrier-hawk-gymnogene/thumb.jpg"
       }
     },
     "flags": [],
@@ -286,6 +313,9 @@
       "map": {
         "file": "images/african-hawk-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-hawk-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -315,6 +345,9 @@
       "map": {
         "file": "images/african-hoopoe/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-hoopoe/thumb.jpg"
       }
     },
     "flags": [],
@@ -344,6 +377,9 @@
       "map": {
         "file": "images/african-jacana/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-jacana/thumb.jpg"
       }
     },
     "flags": [],
@@ -374,6 +410,9 @@
       "map": {
         "file": "images/african-marsh-harrier/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-marsh-harrier/thumb.jpg"
       }
     },
     "flags": [],
@@ -403,6 +442,9 @@
       "map": {
         "file": "images/african-oystercatcher-black-oystercatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-oystercatcher-black-oystercatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -432,6 +474,9 @@
       "map": {
         "file": "images/african-palm-swift/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-palm-swift/thumb.jpg"
       }
     },
     "flags": [],
@@ -461,6 +506,9 @@
       "map": {
         "file": "images/african-paradise-flycatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-paradise-flycatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -490,6 +538,9 @@
       "map": {
         "file": "images/african-penguin/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-penguin/thumb.jpg"
       }
     },
     "flags": [],
@@ -519,6 +570,9 @@
       "map": {
         "file": "images/african-pied-wagtail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-pied-wagtail/thumb.jpg"
       }
     },
     "flags": [],
@@ -548,6 +602,9 @@
       "map": {
         "file": "images/african-pipit/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-pipit/thumb.jpg"
       }
     },
     "flags": [],
@@ -577,6 +634,9 @@
       "map": {
         "file": "images/african-rail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-rail/thumb.jpg"
       }
     },
     "flags": [],
@@ -606,6 +666,9 @@
       "map": {
         "file": "images/african-reed-warbler/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-reed-warbler/thumb.jpg"
       }
     },
     "flags": [],
@@ -635,6 +698,9 @@
       "map": {
         "file": "images/african-sacred-ibis/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-sacred-ibis/thumb.jpg"
       }
     },
     "flags": [],
@@ -664,6 +730,9 @@
       "map": {
         "file": "images/african-scops-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-scops-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -693,6 +762,9 @@
       "map": {
         "file": "images/african-skimmer/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-skimmer/thumb.jpg"
       }
     },
     "flags": [],
@@ -722,6 +794,9 @@
       "map": {
         "file": "images/african-snipe-ethiopian-snipe/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-snipe-ethiopian-snipe/thumb.jpg"
       }
     },
     "flags": [],
@@ -751,6 +826,9 @@
       "map": {
         "file": "images/african-spoonbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-spoonbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -780,6 +858,9 @@
       "map": {
         "file": "images/african-stonechat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-stonechat/thumb.jpg"
       }
     },
     "flags": [],
@@ -809,6 +890,9 @@
       "map": {
         "file": "images/african-swamphen/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-swamphen/thumb.jpg"
       }
     },
     "flags": [
@@ -840,6 +924,9 @@
       "map": {
         "file": "images/african-wood-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-wood-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -879,6 +966,9 @@
       "map": {
         "file": "images/amethyst-sunbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/amethyst-sunbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -908,6 +998,9 @@
       "map": {
         "file": "images/arrow-marked-babbler/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/arrow-marked-babbler/thumb.jpg"
       }
     },
     "flags": [],
@@ -937,6 +1030,9 @@
       "map": {
         "file": "images/bar-throated-apalis/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bar-throated-apalis/thumb.jpg"
       }
     },
     "flags": [],
@@ -966,6 +1062,9 @@
       "map": {
         "file": "images/barn-swallow-european-swallow/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/barn-swallow-european-swallow/thumb.jpg"
       }
     },
     "flags": [],
@@ -995,6 +1094,9 @@
       "map": {
         "file": "images/barred-wren-warbler/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/barred-wren-warbler/thumb.jpg"
       }
     },
     "flags": [],
@@ -1024,6 +1126,9 @@
       "map": {
         "file": "images/bateleur/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bateleur/thumb.jpg"
       }
     },
     "flags": [],
@@ -1053,6 +1158,9 @@
       "map": {
         "file": "images/bearded-vulture-lammergeier/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bearded-vulture-lammergeier/thumb.jpg"
       }
     },
     "flags": [],
@@ -1082,6 +1190,9 @@
       "map": {
         "file": "images/black-crake/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-crake/thumb.jpg"
       }
     },
     "flags": [],
@@ -1111,6 +1222,9 @@
       "map": {
         "file": "images/black-cuckooshrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-cuckooshrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -1141,6 +1255,9 @@
       "map": {
         "file": "images/black-harrier/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-harrier/thumb.jpg"
       }
     },
     "flags": [],
@@ -1170,6 +1287,9 @@
       "map": {
         "file": "images/black-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -1199,6 +1319,9 @@
       "map": {
         "file": "images/black-kite/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-kite/thumb.jpg"
       }
     },
     "flags": [],
@@ -1228,6 +1351,9 @@
       "map": {
         "file": "images/black-backed-puffback/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-backed-puffback/thumb.jpg"
       }
     },
     "flags": [
@@ -1259,6 +1385,9 @@
       "map": {
         "file": "images/black-browed-albatross/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-browed-albatross/thumb.jpg"
       }
     },
     "flags": [],
@@ -1288,6 +1417,9 @@
       "map": {
         "file": "images/black-collared-barbet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-collared-barbet/thumb.jpg"
       }
     },
     "flags": [],
@@ -1317,6 +1449,9 @@
       "map": {
         "file": "images/black-crowned-night-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-crowned-night-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -1346,6 +1481,9 @@
       "map": {
         "file": "images/black-crowned-tchagra/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-crowned-tchagra/thumb.jpg"
       }
     },
     "flags": [],
@@ -1375,6 +1513,9 @@
       "map": {
         "file": "images/black-headed-oriole/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-headed-oriole/thumb.jpg"
       }
     },
     "flags": [],
@@ -1404,6 +1545,9 @@
       "map": {
         "file": "images/black-shouldered-kite/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-shouldered-kite/thumb.jpg"
       }
     },
     "flags": [],
@@ -1433,6 +1577,9 @@
       "map": {
         "file": "images/black-throated-canary/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-throated-canary/thumb.jpg"
       }
     },
     "flags": [],
@@ -1462,6 +1609,9 @@
       "map": {
         "file": "images/blacksmith-lapwing-blacksmith-plover/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blacksmith-lapwing-blacksmith-plover/thumb.jpg"
       }
     },
     "flags": [],
@@ -1491,6 +1641,9 @@
       "map": {
         "file": "images/blue-crane/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-crane/thumb.jpg"
       }
     },
     "flags": [],
@@ -1520,6 +1673,9 @@
       "map": {
         "file": "images/blue-swallow/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-swallow/thumb.jpg"
       }
     },
     "flags": [],
@@ -1549,6 +1705,9 @@
       "map": {
         "file": "images/blue-waxbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-waxbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -1578,6 +1737,9 @@
       "map": {
         "file": "images/blue-mantled-crested-flycatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-mantled-crested-flycatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -1607,6 +1769,9 @@
       "map": {
         "file": "images/bokmakierie/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bokmakierie/thumb.jpg"
       }
     },
     "flags": [],
@@ -1636,6 +1801,9 @@
       "map": {
         "file": "images/bronze-mannikin/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bronze-mannikin/thumb.jpg"
       }
     },
     "flags": [
@@ -1668,6 +1836,9 @@
       "map": {
         "file": "images/brown-hooded-kingfisher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/brown-hooded-kingfisher/thumb.jpg"
       }
     },
     "flags": [],
@@ -1697,6 +1868,9 @@
       "map": {
         "file": "images/burchell-s-coucal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/burchell-s-coucal/thumb.jpg"
       }
     },
     "flags": [
@@ -1728,6 +1902,9 @@
       "map": {
         "file": "images/cape-bunting/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-bunting/thumb.jpg"
       }
     },
     "flags": [],
@@ -1757,6 +1934,9 @@
       "map": {
         "file": "images/cape-gannet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-gannet/thumb.jpg"
       }
     },
     "flags": [],
@@ -1786,6 +1966,9 @@
       "map": {
         "file": "images/cape-glossy-starling/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-glossy-starling/thumb.jpg"
       }
     },
     "flags": [],
@@ -1815,6 +1998,9 @@
       "map": {
         "file": "images/cape-grassbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-grassbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -1844,6 +2030,9 @@
       "map": {
         "file": "images/cape-longclaw/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-longclaw/thumb.jpg"
       }
     },
     "flags": [],
@@ -1873,6 +2062,9 @@
       "map": {
         "file": "images/cape-penduline-tit/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-penduline-tit/thumb.jpg"
       }
     },
     "flags": [],
@@ -1902,6 +2094,9 @@
       "map": {
         "file": "images/cape-robin-chat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-robin-chat/thumb.jpg"
       }
     },
     "flags": [],
@@ -1931,6 +2126,9 @@
       "map": {
         "file": "images/cape-rock-thrush/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-rock-thrush/thumb.jpg"
       }
     },
     "flags": [],
@@ -1960,6 +2158,9 @@
       "map": {
         "file": "images/cape-sparrow/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-sparrow/thumb.jpg"
       }
     },
     "flags": [],
@@ -1999,6 +2200,9 @@
       "map": {
         "file": "images/cape-sugarbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-sugarbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -2028,6 +2232,9 @@
       "map": {
         "file": "images/cape-turtle-dove/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-turtle-dove/thumb.jpg"
       }
     },
     "flags": [],
@@ -2057,6 +2264,9 @@
       "map": {
         "file": "images/cape-vulture/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-vulture/thumb.jpg"
       }
     },
     "flags": [],
@@ -2086,6 +2296,9 @@
       "map": {
         "file": "images/cape-wagtail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-wagtail/thumb.jpg"
       }
     },
     "flags": [],
@@ -2125,6 +2338,9 @@
       "map": {
         "file": "images/cape-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -2154,6 +2370,9 @@
       "map": {
         "file": "images/cape-white-eye/map.png",
         "occurrence_count": 113
+      },
+      "thumb": {
+        "file": "images/cape-white-eye/thumb.jpg"
       }
     },
     "flags": [],
@@ -2183,6 +2402,9 @@
       "map": {
         "file": "images/capped-wheatear/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/capped-wheatear/thumb.jpg"
       }
     },
     "flags": [],
@@ -2212,6 +2434,9 @@
       "map": {
         "file": "images/cardinal-woodpecker/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cardinal-woodpecker/thumb.jpg"
       }
     },
     "flags": [],
@@ -2241,6 +2466,9 @@
       "map": {
         "file": "images/caspian-tern/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/caspian-tern/thumb.jpg"
       }
     },
     "flags": [
@@ -2272,6 +2500,9 @@
       "map": {
         "file": "images/chestnut-backed-sparrow-lark/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/chestnut-backed-sparrow-lark/thumb.jpg"
       }
     },
     "flags": [],
@@ -2301,6 +2532,9 @@
       "map": {
         "file": "images/chestnut-vented-tit-babbler/map.png",
         "occurrence_count": 158
+      },
+      "thumb": {
+        "file": "images/chestnut-vented-tit-babbler/thumb.jpg"
       }
     },
     "flags": [
@@ -2332,6 +2566,9 @@
       "map": {
         "file": "images/chinspot-batis/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/chinspot-batis/thumb.jpg"
       }
     },
     "flags": [],
@@ -2361,6 +2598,9 @@
       "map": {
         "file": "images/collared-pratincole-red-winged-pratincole/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/collared-pratincole-red-winged-pratincole/thumb.jpg"
       }
     },
     "flags": [],
@@ -2390,6 +2630,9 @@
       "map": {
         "file": "images/common-fiscal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-fiscal/thumb.jpg"
       }
     },
     "flags": [],
@@ -2419,6 +2662,9 @@
       "map": {
         "file": "images/common-greenshank/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-greenshank/thumb.jpg"
       }
     },
     "flags": [],
@@ -2448,6 +2694,9 @@
       "map": {
         "file": "images/common-house-martin/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-house-martin/thumb.jpg"
       }
     },
     "flags": [],
@@ -2477,6 +2726,9 @@
       "map": {
         "file": "images/common-moorhen/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-moorhen/thumb.jpg"
       }
     },
     "flags": [],
@@ -2506,6 +2758,9 @@
       "map": {
         "file": "images/common-myna/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-myna/thumb.jpg"
       }
     },
     "flags": [],
@@ -2545,6 +2800,9 @@
       "map": {
         "file": "images/common-ostrich/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-ostrich/thumb.jpg"
       }
     },
     "flags": [],
@@ -2574,6 +2832,9 @@
       "map": {
         "file": "images/common-quail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-quail/thumb.jpg"
       }
     },
     "flags": [],
@@ -2603,6 +2864,9 @@
       "map": {
         "file": "images/common-sandpiper/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-sandpiper/thumb.jpg"
       }
     },
     "flags": [],
@@ -2632,6 +2896,9 @@
       "map": {
         "file": "images/common-starling/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-starling/thumb.jpg"
       }
     },
     "flags": [],
@@ -2661,6 +2928,9 @@
       "map": {
         "file": "images/common-waxbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-waxbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -2690,6 +2960,9 @@
       "map": {
         "file": "images/common-whimbrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-whimbrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -2719,6 +2992,9 @@
       "map": {
         "file": "images/crested-barbet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/crested-barbet/thumb.jpg"
       }
     },
     "flags": [],
@@ -2748,6 +3024,9 @@
       "map": {
         "file": "images/crested-francolin/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/crested-francolin/thumb.jpg"
       }
     },
     "flags": [
@@ -2779,6 +3058,9 @@
       "map": {
         "file": "images/crimson-breasted-shrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/crimson-breasted-shrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -2808,6 +3090,9 @@
       "map": {
         "file": "images/crowned-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/crowned-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -2837,6 +3122,9 @@
       "map": {
         "file": "images/crowned-lapwing-crowned-plover/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/crowned-lapwing-crowned-plover/thumb.jpg"
       }
     },
     "flags": [],
@@ -2866,6 +3154,9 @@
       "map": {
         "file": "images/dark-backed-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/dark-backed-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -2895,6 +3186,9 @@
       "map": {
         "file": "images/dark-capped-bulbul-black-eyed-bulbul/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/dark-capped-bulbul-black-eyed-bulbul/thumb.jpg"
       }
     },
     "flags": [],
@@ -2924,6 +3218,9 @@
       "map": {
         "file": "images/dickinson-s-kestrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/dickinson-s-kestrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -2953,6 +3250,9 @@
       "map": {
         "file": "images/diederik-cuckoo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/diederik-cuckoo/thumb.jpg"
       }
     },
     "flags": [],
@@ -2982,6 +3282,9 @@
       "map": {
         "file": "images/double-banded-sandgrouse/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/double-banded-sandgrouse/thumb.jpg"
       }
     },
     "flags": [],
@@ -3011,6 +3314,9 @@
       "map": {
         "file": "images/egyptian-goose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/egyptian-goose/thumb.jpg"
       }
     },
     "flags": [],
@@ -3040,6 +3346,9 @@
       "map": {
         "file": "images/emerald-spotted-wood-dove/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/emerald-spotted-wood-dove/thumb.jpg"
       }
     },
     "flags": [],
@@ -3069,6 +3378,9 @@
       "map": {
         "file": "images/european-bee-eater/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/european-bee-eater/thumb.jpg"
       }
     },
     "flags": [],
@@ -3098,6 +3410,9 @@
       "map": {
         "file": "images/fairy-flycatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/fairy-flycatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -3127,6 +3442,9 @@
       "map": {
         "file": "images/familiar-chat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/familiar-chat/thumb.jpg"
       }
     },
     "flags": [
@@ -3158,6 +3476,9 @@
       "map": {
         "file": "images/fork-tailed-drongo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/fork-tailed-drongo/thumb.jpg"
       }
     },
     "flags": [],
@@ -3187,6 +3508,9 @@
       "map": {
         "file": "images/gabar-goshawk/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/gabar-goshawk/thumb.jpg"
       }
     },
     "flags": [],
@@ -3216,6 +3540,9 @@
       "map": {
         "file": "images/giant-kingfisher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/giant-kingfisher/thumb.jpg"
       }
     },
     "flags": [
@@ -3247,6 +3574,9 @@
       "map": {
         "file": "images/golden-breasted-bunting/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/golden-breasted-bunting/thumb.jpg"
       }
     },
     "flags": [],
@@ -3276,6 +3606,9 @@
       "map": {
         "file": "images/goliath-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/goliath-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -3305,6 +3638,9 @@
       "map": {
         "file": "images/great-egret/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/great-egret/thumb.jpg"
       }
     },
     "flags": [],
@@ -3334,6 +3670,9 @@
       "map": {
         "file": "images/great-spotted-cuckoo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/great-spotted-cuckoo/thumb.jpg"
       }
     },
     "flags": [],
@@ -3363,6 +3702,9 @@
       "map": {
         "file": "images/great-white-pelican/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/great-white-pelican/thumb.jpg"
       }
     },
     "flags": [],
@@ -3392,6 +3734,9 @@
       "map": {
         "file": "images/greater-flamingo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/greater-flamingo/thumb.jpg"
       }
     },
     "flags": [],
@@ -3421,6 +3766,9 @@
       "map": {
         "file": "images/greater-honeyguide/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/greater-honeyguide/thumb.jpg"
       }
     },
     "flags": [],
@@ -3450,6 +3798,9 @@
       "map": {
         "file": "images/greater-kestrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/greater-kestrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -3479,6 +3830,9 @@
       "map": {
         "file": "images/greater-striped-swallow/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/greater-striped-swallow/thumb.jpg"
       }
     },
     "flags": [],
@@ -3508,6 +3862,9 @@
       "map": {
         "file": "images/green-wood-hoopoe-red-billed-wood-hoopoe/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/green-wood-hoopoe-red-billed-wood-hoopoe/thumb.jpg"
       }
     },
     "flags": [],
@@ -3537,6 +3894,9 @@
       "map": {
         "file": "images/green-backed-camaroptera/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/green-backed-camaroptera/thumb.jpg"
       }
     },
     "flags": [],
@@ -3566,6 +3926,9 @@
       "map": {
         "file": "images/green-backed-heron-striated-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/green-backed-heron-striated-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -3605,6 +3968,9 @@
       "map": {
         "file": "images/green-winged-pytilia/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/green-winged-pytilia/thumb.jpg"
       }
     },
     "flags": [],
@@ -3634,6 +4000,9 @@
       "map": {
         "file": "images/grey-crowned-crane/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-crowned-crane/thumb.jpg"
       }
     },
     "flags": [],
@@ -3663,6 +4032,9 @@
       "map": {
         "file": "images/grey-go-away-bird-lourie/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-go-away-bird-lourie/thumb.jpg"
       }
     },
     "flags": [],
@@ -3692,6 +4064,9 @@
       "map": {
         "file": "images/grey-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -3721,6 +4096,9 @@
       "map": {
         "file": "images/grey-headed-bushshrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-headed-bushshrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -3750,6 +4128,9 @@
       "map": {
         "file": "images/grey-headed-gull/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-headed-gull/thumb.jpg"
       }
     },
     "flags": [],
@@ -3779,6 +4160,9 @@
       "map": {
         "file": "images/ground-woodpecker/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/ground-woodpecker/thumb.jpg"
       }
     },
     "flags": [],
@@ -3808,6 +4192,9 @@
       "map": {
         "file": "images/groundscraper-thrush/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/groundscraper-thrush/thumb.jpg"
       }
     },
     "flags": [],
@@ -3837,6 +4224,9 @@
       "map": {
         "file": "images/hadeda-ibis/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/hadeda-ibis/thumb.jpg"
       }
     },
     "flags": [],
@@ -3866,6 +4256,9 @@
       "map": {
         "file": "images/hamerkop/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/hamerkop/thumb.jpg"
       }
     },
     "flags": [],
@@ -3895,6 +4288,9 @@
       "map": {
         "file": "images/helmeted-guineafowl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/helmeted-guineafowl/thumb.jpg"
       }
     },
     "flags": [],
@@ -3924,6 +4320,9 @@
       "map": {
         "file": "images/jackal-buzzard/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/jackal-buzzard/thumb.jpg"
       }
     },
     "flags": [],
@@ -3953,6 +4352,9 @@
       "map": {
         "file": "images/jacobin-cuckoo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/jacobin-cuckoo/thumb.jpg"
       }
     },
     "flags": [
@@ -3994,6 +4396,9 @@
       "map": {
         "file": "images/jameson-s-firefinch/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/jameson-s-firefinch/thumb.jpg"
       }
     },
     "flags": [],
@@ -4023,6 +4428,9 @@
       "map": {
         "file": "images/kelp-gull/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/kelp-gull/thumb.jpg"
       }
     },
     "flags": [],
@@ -4052,6 +4460,9 @@
       "map": {
         "file": "images/knob-billed-duck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/knob-billed-duck/thumb.jpg"
       }
     },
     "flags": [],
@@ -4081,6 +4492,9 @@
       "map": {
         "file": "images/kori-bustard/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/kori-bustard/thumb.jpg"
       }
     },
     "flags": [],
@@ -4110,6 +4524,9 @@
       "map": {
         "file": "images/lanner-falcon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/lanner-falcon/thumb.jpg"
       }
     },
     "flags": [],
@@ -4139,6 +4556,9 @@
       "map": {
         "file": "images/lappet-faced-vulture/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/lappet-faced-vulture/thumb.jpg"
       }
     },
     "flags": [],
@@ -4168,6 +4588,9 @@
       "map": {
         "file": "images/laughing-dove/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/laughing-dove/thumb.jpg"
       }
     },
     "flags": [
@@ -4199,6 +4622,9 @@
       "map": {
         "file": "images/lilac-breasted-roller/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/lilac-breasted-roller/thumb.jpg"
       }
     },
     "flags": [
@@ -4230,6 +4656,9 @@
       "map": {
         "file": "images/little-bee-eater/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/little-bee-eater/thumb.jpg"
       }
     },
     "flags": [],
@@ -4259,6 +4688,9 @@
       "map": {
         "file": "images/little-grebe-dabchick/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/little-grebe-dabchick/thumb.jpg"
       }
     },
     "flags": [],
@@ -4288,6 +4720,9 @@
       "map": {
         "file": "images/little-swift/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/little-swift/thumb.jpg"
       }
     },
     "flags": [],
@@ -4317,6 +4752,9 @@
       "map": {
         "file": "images/long-billed-crombec/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/long-billed-crombec/thumb.jpg"
       }
     },
     "flags": [],
@@ -4346,6 +4784,9 @@
       "map": {
         "file": "images/long-crested-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/long-crested-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -4385,6 +4826,9 @@
       "map": {
         "file": "images/long-tailed-paradise-whydah/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/long-tailed-paradise-whydah/thumb.jpg"
       }
     },
     "flags": [],
@@ -4424,6 +4868,9 @@
       "map": {
         "file": "images/long-tailed-widowbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/long-tailed-widowbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -4453,6 +4900,9 @@
       "map": {
         "file": "images/magpie-shrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/magpie-shrike/thumb.jpg"
       }
     },
     "flags": [
@@ -4484,6 +4934,9 @@
       "map": {
         "file": "images/malachite-kingfisher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/malachite-kingfisher/thumb.jpg"
       }
     },
     "flags": [
@@ -4525,6 +4978,9 @@
       "map": {
         "file": "images/malachite-sunbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/malachite-sunbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -4554,6 +5010,9 @@
       "map": {
         "file": "images/marabou-stork/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/marabou-stork/thumb.jpg"
       }
     },
     "flags": [],
@@ -4583,6 +5042,9 @@
       "map": {
         "file": "images/marsh-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/marsh-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -4612,6 +5074,9 @@
       "map": {
         "file": "images/martial-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/martial-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -4641,6 +5106,9 @@
       "map": {
         "file": "images/meyer-s-parrot/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/meyer-s-parrot/thumb.jpg"
       }
     },
     "flags": [],
@@ -4670,6 +5138,9 @@
       "map": {
         "file": "images/mocking-cliff-chat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/mocking-cliff-chat/thumb.jpg"
       }
     },
     "flags": [],
@@ -4699,6 +5170,9 @@
       "map": {
         "file": "images/mountain-wheatear/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/mountain-wheatear/thumb.jpg"
       }
     },
     "flags": [],
@@ -4728,6 +5202,9 @@
       "map": {
         "file": "images/namaqua-dove/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/namaqua-dove/thumb.jpg"
       }
     },
     "flags": [],
@@ -4757,6 +5234,9 @@
       "map": {
         "file": "images/narina-trogon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/narina-trogon/thumb.jpg"
       }
     },
     "flags": [],
@@ -4786,6 +5266,9 @@
       "map": {
         "file": "images/natal-spurfowl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/natal-spurfowl/thumb.jpg"
       }
     },
     "flags": [],
@@ -4815,6 +5298,9 @@
       "map": {
         "file": "images/neddicky/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/neddicky/thumb.jpg"
       }
     },
     "flags": [],
@@ -4844,6 +5330,9 @@
       "map": {
         "file": "images/olive-thrush/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/olive-thrush/thumb.jpg"
       }
     },
     "flags": [],
@@ -4873,6 +5362,9 @@
       "map": {
         "file": "images/orange-breasted-bushshrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/orange-breasted-bushshrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -4912,6 +5404,9 @@
       "map": {
         "file": "images/orange-breasted-sunbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/orange-breasted-sunbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -4941,6 +5436,9 @@
       "map": {
         "file": "images/pearl-spotted-owlet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pearl-spotted-owlet/thumb.jpg"
       }
     },
     "flags": [],
@@ -4970,6 +5468,9 @@
       "map": {
         "file": "images/pied-avocet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pied-avocet/thumb.jpg"
       }
     },
     "flags": [],
@@ -4999,6 +5500,9 @@
       "map": {
         "file": "images/pied-crow/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pied-crow/thumb.jpg"
       }
     },
     "flags": [],
@@ -5038,6 +5542,9 @@
       "map": {
         "file": "images/pied-kingfisher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pied-kingfisher/thumb.jpg"
       }
     },
     "flags": [],
@@ -5077,6 +5584,9 @@
       "map": {
         "file": "images/pin-tailed-whydah/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pin-tailed-whydah/thumb.jpg"
       }
     },
     "flags": [],
@@ -5106,6 +5616,9 @@
       "map": {
         "file": "images/purple-crested-turaco/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/purple-crested-turaco/thumb.jpg"
       }
     },
     "flags": [
@@ -5137,6 +5650,9 @@
       "map": {
         "file": "images/pygmy-falcon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pygmy-falcon/thumb.jpg"
       }
     },
     "flags": [],
@@ -5166,6 +5682,9 @@
       "map": {
         "file": "images/red-billed-buffalo-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-billed-buffalo-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -5195,6 +5714,9 @@
       "map": {
         "file": "images/red-billed-oxpecker/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-billed-oxpecker/thumb.jpg"
       }
     },
     "flags": [],
@@ -5234,6 +5756,9 @@
       "map": {
         "file": "images/red-billed-quelea/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-billed-quelea/thumb.jpg"
       }
     },
     "flags": [],
@@ -5263,6 +5788,9 @@
       "map": {
         "file": "images/red-billed-teal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-billed-teal/thumb.jpg"
       }
     },
     "flags": [],
@@ -5292,6 +5820,9 @@
       "map": {
         "file": "images/red-chested-cuckoo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-chested-cuckoo/thumb.jpg"
       }
     },
     "flags": [],
@@ -5321,6 +5852,9 @@
       "map": {
         "file": "images/red-chested-flufftail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-chested-flufftail/thumb.jpg"
       }
     },
     "flags": [],
@@ -5350,6 +5884,9 @@
       "map": {
         "file": "images/red-crested-korhaan/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-crested-korhaan/thumb.jpg"
       }
     },
     "flags": [],
@@ -5379,6 +5916,9 @@
       "map": {
         "file": "images/red-faced-mousebird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-faced-mousebird/thumb.jpg"
       }
     },
     "flags": [],
@@ -5408,6 +5948,9 @@
       "map": {
         "file": "images/red-headed-finch/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-headed-finch/thumb.jpg"
       }
     },
     "flags": [],
@@ -5437,6 +5980,9 @@
       "map": {
         "file": "images/red-headed-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-headed-weaver/thumb.jpg"
       }
     },
     "flags": [
@@ -5468,6 +6014,9 @@
       "map": {
         "file": "images/red-knobbed-coot/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-knobbed-coot/thumb.jpg"
       }
     },
     "flags": [],
@@ -5497,6 +6046,9 @@
       "map": {
         "file": "images/red-throated-wryneck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-throated-wryneck/thumb.jpg"
       }
     },
     "flags": [],
@@ -5526,6 +6078,9 @@
       "map": {
         "file": "images/red-winged-starling/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-winged-starling/thumb.jpg"
       }
     },
     "flags": [],
@@ -5555,6 +6110,9 @@
       "map": {
         "file": "images/reed-cormorant/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/reed-cormorant/thumb.jpg"
       }
     },
     "flags": [
@@ -5586,6 +6144,9 @@
       "map": {
         "file": "images/retz-s-helmetshrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/retz-s-helmetshrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -5615,6 +6176,9 @@
       "map": {
         "file": "images/ruddy-turnstone/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/ruddy-turnstone/thumb.jpg"
       }
     },
     "flags": [],
@@ -5644,6 +6208,9 @@
       "map": {
         "file": "images/ruff/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/ruff/thumb.jpg"
       }
     },
     "flags": [
@@ -5675,6 +6242,9 @@
       "map": {
         "file": "images/rufous-cheeked-nightjar/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/rufous-cheeked-nightjar/thumb.jpg"
       }
     },
     "flags": [],
@@ -5704,6 +6274,9 @@
       "map": {
         "file": "images/rufous-naped-lark/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/rufous-naped-lark/thumb.jpg"
       }
     },
     "flags": [],
@@ -5733,6 +6306,9 @@
       "map": {
         "file": "images/saddle-billed-stork/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/saddle-billed-stork/thumb.jpg"
       }
     },
     "flags": [],
@@ -5762,6 +6338,9 @@
       "map": {
         "file": "images/secretarybird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/secretarybird/thumb.jpg"
       }
     },
     "flags": [],
@@ -5791,6 +6370,9 @@
       "map": {
         "file": "images/sociable-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/sociable-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -5820,6 +6402,9 @@
       "map": {
         "file": "images/sombre-greenbul/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/sombre-greenbul/thumb.jpg"
       }
     },
     "flags": [],
@@ -5849,6 +6434,9 @@
       "map": {
         "file": "images/sooty-shearwater/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/sooty-shearwater/thumb.jpg"
       }
     },
     "flags": [],
@@ -5878,6 +6466,9 @@
       "map": {
         "file": "images/southern-black-flycatcher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-black-flycatcher/thumb.jpg"
       }
     },
     "flags": [],
@@ -5907,6 +6498,9 @@
       "map": {
         "file": "images/southern-black-korhaan/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-black-korhaan/thumb.jpg"
       }
     },
     "flags": [],
@@ -5936,6 +6530,9 @@
       "map": {
         "file": "images/southern-black-tit/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-black-tit/thumb.jpg"
       }
     },
     "flags": [],
@@ -5965,6 +6562,9 @@
       "map": {
         "file": "images/southern-boubou/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-boubou/thumb.jpg"
       }
     },
     "flags": [],
@@ -5994,6 +6594,9 @@
       "map": {
         "file": "images/southern-carmine-bee-eater/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-carmine-bee-eater/thumb.jpg"
       }
     },
     "flags": [],
@@ -6033,6 +6636,9 @@
       "map": {
         "file": "images/southern-double-collared-sunbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-double-collared-sunbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -6062,6 +6668,9 @@
       "map": {
         "file": "images/southern-ground-hornbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-ground-hornbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -6101,6 +6710,9 @@
       "map": {
         "file": "images/southern-masked-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-masked-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -6130,6 +6742,9 @@
       "map": {
         "file": "images/southern-pied-babbler/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-pied-babbler/thumb.jpg"
       }
     },
     "flags": [],
@@ -6159,6 +6774,9 @@
       "map": {
         "file": "images/southern-pochard/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-pochard/thumb.jpg"
       }
     },
     "flags": [],
@@ -6198,6 +6816,9 @@
       "map": {
         "file": "images/southern-red-bishop/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-red-bishop/thumb.jpg"
       }
     },
     "flags": [],
@@ -6227,6 +6848,9 @@
       "map": {
         "file": "images/southern-white-crowned-shrike/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-white-crowned-shrike/thumb.jpg"
       }
     },
     "flags": [],
@@ -6256,6 +6880,9 @@
       "map": {
         "file": "images/southern-yellow-billed-hornbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-yellow-billed-hornbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -6285,6 +6912,9 @@
       "map": {
         "file": "images/speckled-pigeon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/speckled-pigeon/thumb.jpg"
       }
     },
     "flags": [],
@@ -6314,6 +6944,9 @@
       "map": {
         "file": "images/spotted-eagle-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/spotted-eagle-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -6343,6 +6976,9 @@
       "map": {
         "file": "images/spotted-thick-knee/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/spotted-thick-knee/thumb.jpg"
       }
     },
     "flags": [],
@@ -6372,6 +7008,9 @@
       "map": {
         "file": "images/spur-winged-goose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/spur-winged-goose/thumb.jpg"
       }
     },
     "flags": [],
@@ -6401,6 +7040,9 @@
       "map": {
         "file": "images/squacco-heron/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/squacco-heron/thumb.jpg"
       }
     },
     "flags": [],
@@ -6430,6 +7072,9 @@
       "map": {
         "file": "images/steppe-buzzard/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/steppe-buzzard/thumb.jpg"
       }
     },
     "flags": [],
@@ -6459,6 +7104,9 @@
       "map": {
         "file": "images/swainson-s-spurfowl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/swainson-s-spurfowl/thumb.jpg"
       }
     },
     "flags": [],
@@ -6488,6 +7136,9 @@
       "map": {
         "file": "images/tawny-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/tawny-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -6517,6 +7168,9 @@
       "map": {
         "file": "images/tawny-flanked-prinia/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/tawny-flanked-prinia/thumb.jpg"
       }
     },
     "flags": [],
@@ -6546,6 +7200,9 @@
       "map": {
         "file": "images/temminck-s-courser/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/temminck-s-courser/thumb.jpg"
       }
     },
     "flags": [],
@@ -6575,6 +7232,9 @@
       "map": {
         "file": "images/thick-billed-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/thick-billed-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -6604,6 +7264,9 @@
       "map": {
         "file": "images/three-banded-plover/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/three-banded-plover/thumb.jpg"
       }
     },
     "flags": [],
@@ -6633,6 +7296,9 @@
       "map": {
         "file": "images/trumpeter-hornbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/trumpeter-hornbill/thumb.jpg"
       }
     },
     "flags": [],
@@ -6662,6 +7328,9 @@
       "map": {
         "file": "images/verreaux-s-eagle-black-eagle/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/verreaux-s-eagle-black-eagle/thumb.jpg"
       }
     },
     "flags": [],
@@ -6691,6 +7360,9 @@
       "map": {
         "file": "images/verreaux-s-eagle-owl-giant-eagle-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/verreaux-s-eagle-owl-giant-eagle-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -6730,6 +7402,9 @@
       "map": {
         "file": "images/village-indigobird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/village-indigobird/thumb.jpg"
       }
     },
     "flags": [],
@@ -6759,6 +7434,9 @@
       "map": {
         "file": "images/violet-backed-starling/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/violet-backed-starling/thumb.jpg"
       }
     },
     "flags": [],
@@ -6788,6 +7466,9 @@
       "map": {
         "file": "images/violet-eared-waxbill/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/violet-eared-waxbill/thumb.jpg"
       }
     },
     "flags": [
@@ -6819,6 +7500,9 @@
       "map": {
         "file": "images/wattled-crane/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/wattled-crane/thumb.jpg"
       }
     },
     "flags": [],
@@ -6848,6 +7532,9 @@
       "map": {
         "file": "images/wattled-starling/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/wattled-starling/thumb.jpg"
       }
     },
     "flags": [],
@@ -6877,6 +7564,9 @@
       "map": {
         "file": "images/western-barn-owl/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/western-barn-owl/thumb.jpg"
       }
     },
     "flags": [],
@@ -6906,6 +7596,9 @@
       "map": {
         "file": "images/western-osprey/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/western-osprey/thumb.jpg"
       }
     },
     "flags": [],
@@ -6935,6 +7628,9 @@
       "map": {
         "file": "images/western-yellow-wagtail/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/western-yellow-wagtail/thumb.jpg"
       }
     },
     "flags": [],
@@ -6964,6 +7660,9 @@
       "map": {
         "file": "images/whiskered-tern/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/whiskered-tern/thumb.jpg"
       }
     },
     "flags": [],
@@ -6993,6 +7692,9 @@
       "map": {
         "file": "images/white-stork/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-stork/thumb.jpg"
       }
     },
     "flags": [],
@@ -7032,6 +7734,9 @@
       "map": {
         "file": "images/white-bellied-sunbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-bellied-sunbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -7061,6 +7766,9 @@
       "map": {
         "file": "images/white-breasted-cormorant/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-breasted-cormorant/thumb.jpg"
       }
     },
     "flags": [],
@@ -7090,6 +7798,9 @@
       "map": {
         "file": "images/white-browed-scrub-robin/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-browed-scrub-robin/thumb.jpg"
       }
     },
     "flags": [
@@ -7121,6 +7832,9 @@
       "map": {
         "file": "images/white-browed-sparrow-weaver/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-browed-sparrow-weaver/thumb.jpg"
       }
     },
     "flags": [],
@@ -7150,6 +7864,9 @@
       "map": {
         "file": "images/white-chinned-petrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-chinned-petrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -7179,6 +7896,9 @@
       "map": {
         "file": "images/white-faced-whistling-duck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-faced-whistling-duck/thumb.jpg"
       }
     },
     "flags": [],
@@ -7218,6 +7938,9 @@
       "map": {
         "file": "images/white-winged-widowbird/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-winged-widowbird/thumb.jpg"
       }
     },
     "flags": [],
@@ -7247,6 +7970,9 @@
       "map": {
         "file": "images/willow-warbler/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/willow-warbler/thumb.jpg"
       }
     },
     "flags": [],
@@ -7276,6 +8002,9 @@
       "map": {
         "file": "images/wilson-s-storm-petrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/wilson-s-storm-petrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -7305,6 +8034,9 @@
       "map": {
         "file": "images/woodland-kingfisher/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/woodland-kingfisher/thumb.jpg"
       }
     },
     "flags": [],
@@ -7334,6 +8066,9 @@
       "map": {
         "file": "images/yellow-bellied-eremomela/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/yellow-bellied-eremomela/thumb.jpg"
       }
     },
     "flags": [],
@@ -7363,6 +8098,9 @@
       "map": {
         "file": "images/yellow-billed-duck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/yellow-billed-duck/thumb.jpg"
       }
     },
     "flags": [],
@@ -7392,6 +8130,9 @@
       "map": {
         "file": "images/yellow-fronted-canary/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/yellow-fronted-canary/thumb.jpg"
       }
     },
     "flags": [],
@@ -7421,6 +8162,9 @@
       "map": {
         "file": "images/yellow-fronted-tinkerbird-tinker-barbet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/yellow-fronted-tinkerbird-tinker-barbet/thumb.jpg"
       }
     },
     "flags": [],
@@ -7450,6 +8194,9 @@
       "map": {
         "file": "images/zitting-cisticola/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/zitting-cisticola/thumb.jpg"
       }
     },
     "flags": [],
@@ -7503,6 +8250,9 @@
       "map": {
         "file": "images/short-snouted-sengi-elephant-shrew/map.png",
         "occurrence_count": 196
+      },
+      "thumb": {
+        "file": "images/short-snouted-sengi-elephant-shrew/thumb.jpg"
       }
     },
     "flags": [],
@@ -7540,6 +8290,9 @@
       "map": {
         "file": "images/south-african-hedgehog/map.png",
         "occurrence_count": 239
+      },
+      "thumb": {
+        "file": "images/south-african-hedgehog/thumb.jpg"
       }
     },
     "flags": [],
@@ -7585,6 +8338,9 @@
       "map": {
         "file": "images/porcupine/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/porcupine/thumb.jpg"
       }
     },
     "flags": [
@@ -7632,6 +8388,9 @@
       "map": {
         "file": "images/springhare/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/springhare/thumb.jpg"
       }
     },
     "flags": [],
@@ -7661,6 +8420,9 @@
       "map": {
         "file": "images/cape-ground-squirrel-southern-african-ground-squirrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-ground-squirrel-southern-african-ground-squirrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -7690,6 +8452,9 @@
       "map": {
         "file": "images/tree-squirrel/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/tree-squirrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -7719,6 +8484,9 @@
       "map": {
         "file": "images/red-squirrel/map.png",
         "occurrence_count": 296
+      },
+      "thumb": {
+        "file": "images/red-squirrel/thumb.jpg"
       }
     },
     "flags": [],
@@ -7748,6 +8516,9 @@
       "map": {
         "file": "images/woodland-dormouse/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/woodland-dormouse/thumb.jpg"
       }
     },
     "flags": [],
@@ -7777,6 +8548,9 @@
       "map": {
         "file": "images/cape-mole-rat/map.png",
         "occurrence_count": 225
+      },
+      "thumb": {
+        "file": "images/cape-mole-rat/thumb.jpg"
       }
     },
     "flags": [],
@@ -7814,6 +8588,9 @@
       "map": {
         "file": "images/greater-cane-rat/map.png",
         "occurrence_count": 267
+      },
+      "thumb": {
+        "file": "images/greater-cane-rat/thumb.jpg"
       }
     },
     "flags": [
@@ -7845,6 +8622,9 @@
       "map": {
         "file": "images/giant-rat/map.png",
         "occurrence_count": 90
+      },
+      "thumb": {
+        "file": "images/giant-rat/thumb.jpg"
       }
     },
     "flags": [],
@@ -7882,6 +8662,9 @@
       "map": {
         "file": "images/house-rat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/house-rat/thumb.jpg"
       }
     },
     "flags": [],
@@ -7912,6 +8695,9 @@
       "map": {
         "file": "images/angoni-vlei-rat/map.png",
         "occurrence_count": 152
+      },
+      "thumb": {
+        "file": "images/angoni-vlei-rat/thumb.jpg"
       }
     },
     "flags": [],
@@ -7949,6 +8735,9 @@
       "map": {
         "file": "images/four-striped-mouse/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/four-striped-mouse/thumb.jpg"
       }
     },
     "flags": [],
@@ -7978,6 +8767,9 @@
       "map": {
         "file": "images/multimammate-mice/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/multimammate-mice/thumb.jpg"
       }
     },
     "flags": [
@@ -8009,6 +8801,9 @@
       "map": {
         "file": "images/tree-rat/map.png",
         "occurrence_count": 139
+      },
+      "thumb": {
+        "file": "images/tree-rat/thumb.jpg"
       }
     },
     "flags": [],
@@ -8038,6 +8833,9 @@
       "map": {
         "file": "images/bushveld-gerbil/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bushveld-gerbil/thumb.jpg"
       }
     },
     "flags": [],
@@ -8067,6 +8865,9 @@
       "map": {
         "file": "images/grey-climbing-mouse/map.png",
         "occurrence_count": 137
+      },
+      "thumb": {
+        "file": "images/grey-climbing-mouse/thumb.jpg"
       }
     },
     "flags": [],
@@ -8096,6 +8897,9 @@
       "map": {
         "file": "images/pouched-mouse/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/pouched-mouse/thumb.jpg"
       }
     },
     "flags": [],
@@ -8133,6 +8937,9 @@
       "map": {
         "file": "images/hottentot-golden-mole/map.png",
         "occurrence_count": 253
+      },
+      "thumb": {
+        "file": "images/hottentot-golden-mole/thumb.jpg"
       }
     },
     "flags": [],
@@ -8162,6 +8969,9 @@
       "map": {
         "file": "images/egyptian-fruit-bat/map.png",
         "occurrence_count": 171
+      },
+      "thumb": {
+        "file": "images/egyptian-fruit-bat/thumb.jpg"
       }
     },
     "flags": [],
@@ -8199,6 +9009,9 @@
       "map": {
         "file": "images/slit-faced-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/slit-faced-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8228,6 +9041,9 @@
       "map": {
         "file": "images/vesper-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/vesper-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8257,6 +9073,9 @@
       "map": {
         "file": "images/tomb-bats-sheath-tailed-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/tomb-bats-sheath-tailed-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8286,6 +9105,9 @@
       "map": {
         "file": "images/free-tailed-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/free-tailed-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8315,6 +9137,9 @@
       "map": {
         "file": "images/horseshoe-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/horseshoe-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8344,6 +9169,9 @@
       "map": {
         "file": "images/leaf-nosed-bats-trident-bats/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/leaf-nosed-bats-trident-bats/thumb.jpg"
       }
     },
     "flags": [],
@@ -8373,6 +9201,9 @@
       "map": {
         "file": "images/thick-tailed-bushbaby/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/thick-tailed-bushbaby/thumb.jpg"
       }
     },
     "flags": [],
@@ -8402,6 +9233,9 @@
       "map": {
         "file": "images/southern-lesser-galago/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-lesser-galago/thumb.jpg"
       }
     },
     "flags": [],
@@ -8447,6 +9281,9 @@
       "map": {
         "file": "images/chacma-baboon/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/chacma-baboon/thumb.jpg"
       }
     },
     "flags": [],
@@ -8484,6 +9321,9 @@
       "map": {
         "file": "images/vervet-monkey/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/vervet-monkey/thumb.jpg"
       }
     },
     "flags": [],
@@ -8513,6 +9353,9 @@
       "map": {
         "file": "images/samango-monkey-sykes-s-monkey/map.png",
         "occurrence_count": 150
+      },
+      "thumb": {
+        "file": "images/samango-monkey-sykes-s-monkey/thumb.jpg"
       }
     },
     "flags": [
@@ -8560,6 +9403,9 @@
       "map": {
         "file": "images/cape-hare/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-hare/thumb.jpg"
       }
     },
     "flags": [],
@@ -8589,6 +9435,9 @@
       "map": {
         "file": "images/natal-red-rock-rabbit/map.png",
         "occurrence_count": 19
+      },
+      "thumb": {
+        "file": "images/natal-red-rock-rabbit/thumb.jpg"
       }
     },
     "flags": [],
@@ -8618,6 +9467,9 @@
       "map": {
         "file": "images/riverine-rabbit/map.png",
         "occurrence_count": 36
+      },
+      "thumb": {
+        "file": "images/riverine-rabbit/thumb.jpg"
       }
     },
     "flags": [],
@@ -8663,6 +9515,9 @@
       "map": {
         "file": "images/rock-hyrax/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/rock-hyrax/thumb.jpg"
       }
     },
     "flags": [],
@@ -8708,6 +9563,9 @@
       "map": {
         "file": "images/leopard/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/leopard/thumb.jpg"
       }
     },
     "flags": [],
@@ -8737,6 +9595,9 @@
       "map": {
         "file": "images/cheetah/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cheetah/thumb.jpg"
       }
     },
     "flags": [],
@@ -8792,6 +9653,9 @@
       "map": {
         "file": "images/lion/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/lion/thumb.jpg"
       }
     },
     "flags": [],
@@ -8837,6 +9701,9 @@
       "map": {
         "file": "images/serval/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/serval/thumb.jpg"
       }
     },
     "flags": [],
@@ -8882,6 +9749,9 @@
       "map": {
         "file": "images/caracal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/caracal/thumb.jpg"
       }
     },
     "flags": [],
@@ -8927,6 +9797,9 @@
       "map": {
         "file": "images/african-wild-cat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-wild-cat/thumb.jpg"
       }
     },
     "flags": [
@@ -8966,6 +9839,9 @@
       "map": {
         "file": "images/small-spotted-cat-black-footed-cat/map.png",
         "occurrence_count": 44
+      },
+      "thumb": {
+        "file": "images/small-spotted-cat-black-footed-cat/thumb.jpg"
       }
     },
     "flags": [],
@@ -9011,6 +9887,9 @@
       "map": {
         "file": "images/small-spotted-genet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/small-spotted-genet/thumb.jpg"
       }
     },
     "flags": [],
@@ -9056,6 +9935,9 @@
       "map": {
         "file": "images/african-civet/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-civet/thumb.jpg"
       }
     },
     "flags": [],
@@ -9093,6 +9975,9 @@
       "map": {
         "file": "images/bat-eared-fox/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bat-eared-fox/thumb.jpg"
       }
     },
     "flags": [],
@@ -9122,6 +10007,9 @@
       "map": {
         "file": "images/black-backed-jackal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-backed-jackal/thumb.jpg"
       }
     },
     "flags": [],
@@ -9167,6 +10055,9 @@
       "map": {
         "file": "images/african-wild-dog/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/african-wild-dog/thumb.jpg"
       }
     },
     "flags": [],
@@ -9212,6 +10103,9 @@
       "map": {
         "file": "images/aardwolf/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/aardwolf/thumb.jpg"
       }
     },
     "flags": [],
@@ -9257,6 +10151,9 @@
       "map": {
         "file": "images/spotted-hyaena/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/spotted-hyaena/thumb.jpg"
       }
     },
     "flags": [],
@@ -9302,6 +10199,9 @@
       "map": {
         "file": "images/brown-hyaena/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/brown-hyaena/thumb.jpg"
       }
     },
     "flags": [],
@@ -9331,6 +10231,9 @@
       "map": {
         "file": "images/striped-polecat/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/striped-polecat/thumb.jpg"
       }
     },
     "flags": [],
@@ -9376,6 +10279,9 @@
       "map": {
         "file": "images/honey-badger/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/honey-badger/thumb.jpg"
       }
     },
     "flags": [],
@@ -9421,6 +10327,9 @@
       "map": {
         "file": "images/cape-clawless-otter/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-clawless-otter/thumb.jpg"
       }
     },
     "flags": [],
@@ -9458,6 +10367,9 @@
       "map": {
         "file": "images/pangolin/map.png",
         "occurrence_count": 172
+      },
+      "thumb": {
+        "file": "images/pangolin/thumb.jpg"
       }
     },
     "flags": [],
@@ -9503,6 +10415,9 @@
       "map": {
         "file": "images/aardvark/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/aardvark/thumb.jpg"
       }
     },
     "flags": [],
@@ -9548,6 +10463,9 @@
       "map": {
         "file": "images/suricate/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/suricate/thumb.jpg"
       }
     },
     "flags": [],
@@ -9585,6 +10503,9 @@
       "map": {
         "file": "images/yellow-mongoose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/yellow-mongoose/thumb.jpg"
       }
     },
     "flags": [],
@@ -9622,6 +10543,9 @@
       "map": {
         "file": "images/slender-mongoose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/slender-mongoose/thumb.jpg"
       }
     },
     "flags": [],
@@ -9659,6 +10583,9 @@
       "map": {
         "file": "images/water-mongoose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/water-mongoose/thumb.jpg"
       }
     },
     "flags": [
@@ -9706,6 +10633,9 @@
       "map": {
         "file": "images/banded-mongoose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/banded-mongoose/thumb.jpg"
       }
     },
     "flags": [],
@@ -9735,6 +10665,9 @@
       "map": {
         "file": "images/dwarf-mongoose/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/dwarf-mongoose/thumb.jpg"
       }
     },
     "flags": [],
@@ -9772,6 +10705,9 @@
       "map": {
         "file": "images/cape-fur-seal/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-fur-seal/thumb.jpg"
       }
     },
     "flags": [],
@@ -9801,6 +10737,9 @@
       "map": {
         "file": "images/southern-right-whale/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/southern-right-whale/thumb.jpg"
       }
     },
     "flags": [],
@@ -9830,6 +10769,9 @@
       "map": {
         "file": "images/short-beaked-common-dolphin/map.png",
         "occurrence_count": 263
+      },
+      "thumb": {
+        "file": "images/short-beaked-common-dolphin/thumb.jpg"
       }
     },
     "flags": [],
@@ -9859,6 +10801,9 @@
       "map": {
         "file": "images/giraffe/map.png",
         "occurrence_count": 239
+      },
+      "thumb": {
+        "file": "images/giraffe/thumb.jpg"
       }
     },
     "flags": [],
@@ -9904,6 +10849,9 @@
       "map": {
         "file": "images/plains-zebra/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/plains-zebra/thumb.jpg"
       }
     },
     "flags": [],
@@ -9949,6 +10897,9 @@
       "map": {
         "file": "images/elephant/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/elephant/thumb.jpg"
       }
     },
     "flags": [],
@@ -9994,6 +10945,9 @@
       "map": {
         "file": "images/white-rhinoceros/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-rhinoceros/thumb.jpg"
       }
     },
     "flags": [],
@@ -10039,6 +10993,9 @@
       "map": {
         "file": "images/hippopotamus/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/hippopotamus/thumb.jpg"
       }
     },
     "flags": [],
@@ -10084,6 +11041,9 @@
       "map": {
         "file": "images/bushpig/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bushpig/thumb.jpg"
       }
     },
     "flags": [],
@@ -10139,6 +11099,9 @@
       "map": {
         "file": "images/warthog/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/warthog/thumb.jpg"
       }
     },
     "flags": [],
@@ -10184,6 +11147,9 @@
       "map": {
         "file": "images/buffalo/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/buffalo/thumb.jpg"
       }
     },
     "flags": [],
@@ -10222,6 +11188,9 @@
       "map": {
         "file": "images/blue-wildebeest/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-wildebeest/thumb.jpg"
       }
     },
     "flags": [],
@@ -10259,6 +11228,9 @@
       "map": {
         "file": "images/red-hartebeest/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/red-hartebeest/thumb.jpg"
       }
     },
     "flags": [],
@@ -10296,6 +11268,9 @@
       "map": {
         "file": "images/blesbok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blesbok/thumb.jpg"
       }
     },
     "flags": [],
@@ -10333,6 +11308,9 @@
       "map": {
         "file": "images/tsessebe/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/tsessebe/thumb.jpg"
       }
     },
     "flags": [],
@@ -10378,6 +11356,9 @@
       "map": {
         "file": "images/springbok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/springbok/thumb.jpg"
       }
     },
     "flags": [],
@@ -10425,6 +11406,9 @@
       "map": {
         "file": "images/impala/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/impala/thumb.jpg"
       }
     },
     "flags": [],
@@ -10472,6 +11456,9 @@
       "map": {
         "file": "images/waterbuck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/waterbuck/thumb.jpg"
       }
     },
     "flags": [],
@@ -10501,6 +11488,9 @@
       "map": {
         "file": "images/lechwe/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/lechwe/thumb.jpg"
       }
     },
     "flags": [],
@@ -10538,6 +11528,9 @@
       "map": {
         "file": "images/grey-rhebok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/grey-rhebok/thumb.jpg"
       }
     },
     "flags": [],
@@ -10585,6 +11578,9 @@
       "map": {
         "file": "images/reedbuck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/reedbuck/thumb.jpg"
       }
     },
     "flags": [],
@@ -10632,6 +11628,9 @@
       "map": {
         "file": "images/mountain-reedbuck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/mountain-reedbuck/thumb.jpg"
       }
     },
     "flags": [],
@@ -10671,6 +11670,9 @@
       "map": {
         "file": "images/oribi/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/oribi/thumb.jpg"
       }
     },
     "flags": [],
@@ -10726,6 +11728,9 @@
       "map": {
         "file": "images/steenbok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/steenbok/thumb.jpg"
       }
     },
     "flags": [],
@@ -10771,6 +11776,9 @@
       "map": {
         "file": "images/klipspringer/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/klipspringer/thumb.jpg"
       }
     },
     "flags": [],
@@ -10826,6 +11834,9 @@
       "map": {
         "file": "images/common-duiker/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-duiker/thumb.jpg"
       }
     },
     "flags": [],
@@ -10881,6 +11892,9 @@
       "map": {
         "file": "images/cape-grysbok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/cape-grysbok/thumb.jpg"
       }
     },
     "flags": [],
@@ -10920,6 +11934,9 @@
       "map": {
         "file": "images/suni/map.png",
         "occurrence_count": 159
+      },
+      "thumb": {
+        "file": "images/suni/thumb.jpg"
       }
     },
     "flags": [],
@@ -10967,6 +11984,9 @@
       "map": {
         "file": "images/damara-dik-dik/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/damara-dik-dik/thumb.jpg"
       }
     },
     "flags": [
@@ -11024,6 +12044,9 @@
       "map": {
         "file": "images/blue-duiker/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/blue-duiker/thumb.jpg"
       }
     },
     "flags": [],
@@ -11079,6 +12102,9 @@
       "map": {
         "file": "images/kudu/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/kudu/thumb.jpg"
       }
     },
     "flags": [],
@@ -11108,6 +12134,9 @@
       "map": {
         "file": "images/sitatunga/map.png",
         "occurrence_count": 217
+      },
+      "thumb": {
+        "file": "images/sitatunga/thumb.jpg"
       }
     },
     "flags": [],
@@ -11155,6 +12184,9 @@
       "map": {
         "file": "images/nyala/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/nyala/thumb.jpg"
       }
     },
     "flags": [],
@@ -11210,6 +12242,9 @@
       "map": {
         "file": "images/bushbuck/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/bushbuck/thumb.jpg"
       }
     },
     "flags": [
@@ -11267,6 +12302,9 @@
       "map": {
         "file": "images/eland/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/eland/thumb.jpg"
       }
     },
     "flags": [],
@@ -11306,6 +12344,9 @@
       "map": {
         "file": "images/sable-antelope/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/sable-antelope/thumb.jpg"
       }
     },
     "flags": [],
@@ -11345,6 +12386,9 @@
       "map": {
         "file": "images/roan-antelope/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/roan-antelope/thumb.jpg"
       }
     },
     "flags": [],
@@ -11390,6 +12434,9 @@
       "map": {
         "file": "images/gemsbok/map.png",
         "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/gemsbok/thumb.jpg"
       }
     },
     "flags": [],

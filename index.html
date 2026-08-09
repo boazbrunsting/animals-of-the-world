@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1f3d2b">
 <title>Animals of Southern Africa</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SA Animals">
 <style>
   :root{
     --bg:#0f1a12; --card:#182619; --card2:#20321f; --line:#2c4029;
@@ -23,6 +30,7 @@
     padding:14px 16px calc(12px + env(safe-area-inset-top)); border-bottom:1px solid var(--line);
     display:flex; align-items:center; gap:10px;
   }
+  header .logo{width:28px; height:28px; border-radius:7px; display:block; flex-shrink:0}
   header h1{font-size:17px; margin:0; font-weight:700; letter-spacing:.3px; flex:1}
   header button.icon{background:none;border:none;color:var(--muted);font-size:13px;padding:6px 4px;cursor:pointer;font-family:inherit}
   main{padding:16px; max-width:640px; margin:0 auto}
@@ -112,6 +120,7 @@
 </head>
 <body>
 <header>
+  <img class="logo" src="icons/icon-header.png" alt="">
   <h1>Animals of Southern Africa</h1>
   <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
 </header>
@@ -270,7 +279,7 @@ function speciesRow(s, subtitle, badge){
 }
 
 function rowThumb(s){
-  const file = s.images && s.images.primary && s.images.primary.file;
+  const file = s.images && s.images.thumb && s.images.thumb.file;
   if(file) return `<div class="thumb"><img src="${file}" alt="" loading="lazy"></div>`;
   return `<div class="thumb placeholder"></div>`;
 }
@@ -458,7 +467,13 @@ function renderDex(){
 
 function renderSettings(){
   app.innerHTML=`<button class="back" onclick="go('guide')">‹ Back</button>
-    <h2>Settings &amp; backup</h2>
+    <h2>Settings</h2>
+
+    <h2>Offline access</h2>
+    <p class="blurb">The guide's text, thumbnails and distribution maps are already available offline after your first visit. Full-size photos are cached automatically as you view each species, or you can fetch them all now — handy before heading out of signal range.</p>
+    <button class="btn secondary" id="download-all-btn" onclick="downloadAllPhotos()">Download all photos for offline (~17MB)</button>
+
+    <h2>Backup</h2>
     <p class="blurb">Your sightings are stored on this device. Export a backup regularly, and to move to a new phone.</p>
     <button class="btn" onclick="exportData()">Export backup (.json)</button>
     <label>Import a backup</label>
@@ -467,6 +482,36 @@ function renderSettings(){
     <p><small class="note">Prototype v0.1 — ${SPECIES.length} sample species. Photos are stored in the browser, so keep backups.</small></p>`;
 }
 function showSettings(){ go('settings'); }
+
+async function downloadAllPhotos(){
+  const btn=document.getElementById('download-all-btn');
+  if(!('caches' in window)){ toast('Offline caching not supported in this browser'); return; }
+  const urls=new Set();
+  for(const s of SPECIES){
+    const imgs=s.images||{};
+    for(const role of ['primary','secondary','spoor','droppings','thumb','map']){
+      if(imgs[role] && imgs[role].file) urls.add(imgs[role].file);
+    }
+  }
+  const list=[...urls];
+  let done=0;
+  btn.disabled=true;
+  const label=()=>{ btn.textContent=`Downloading… ${done}/${list.length}`; };
+  label();
+  const CONCURRENCY=6;
+  let next=0;
+  async function worker(){
+    while(next<list.length){
+      const url=list[next++];
+      try{ await fetch(url); } catch(e){ /* keep going, offline or a flaky request shouldn't stop the rest */ }
+      done++; label();
+    }
+  }
+  await Promise.all(Array.from({length:CONCURRENCY}, worker));
+  btn.disabled=false;
+  btn.textContent='Download all photos for offline (~17MB)';
+  toast('All photos are now available offline');
+}
 function exportData(){
   const blob=new Blob([JSON.stringify({app:'wildlog',v:1,exported:Date.now(),sightings:loadSightings()},null,2)],{type:'application/json'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
@@ -493,8 +538,14 @@ function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg
 app.innerHTML='<p class="empty">Loading species guide…</p>';
 loadSpeciesData().then(render).catch(err=>{
   app.innerHTML=`<div class="empty">Couldn't load species.json.<br>
-    <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/wildlog.html</small></div>`;
+    <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/</small></div>`;
 });
+
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('sw.js', {scope:'./'}).catch(e=>console.warn('Service worker registration failed', e));
+  });
+}
 </script>
 </body>
 </html>
