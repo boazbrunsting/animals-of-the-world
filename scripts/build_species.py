@@ -37,6 +37,7 @@ DESCRIPTIONS_PATH = DATA_DIR / "descriptions.json"
 DIMORPHIC_PATH = DATA_DIR / "dimorphic.json"
 BASEMAP_PATH = DATA_DIR / "southern_africa_basemap.json"
 BLOCKLIST_PATH = DATA_DIR / "blocklist.json"
+NAME_CORRECTIONS_PATH = DATA_DIR / "name_corrections.json"
 
 GBIF_API = "https://api.gbif.org/v1"
 USER_AGENT = "WildLog-hobby-app/0.1 (personal, non-commercial; contact: boazbrunsting@gmail.com)"
@@ -56,6 +57,11 @@ DROPPINGS_KEYWORDS = ["scat", "dung", "droppings", "dropping", "faeces", "feces"
 # structured evidenceOfPresence field, too ambiguous to trust in free prose.
 SPOOR_TEXT_SAFE_KEYWORDS = ["spoor", "footprint", "footprints", "pugmark", "pug mark"]
 DROPPINGS_TEXT_SAFE_KEYWORDS = DROPPINGS_KEYWORDS
+
+# Hosts found dead/offline during review -- their GBIF-linked images 404 or
+# time out no matter which record references them, so skip by prefix rather
+# than blocklisting every individual URL from the same defunct site.
+DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 IMAGES_DIR.mkdir(parents=True, exist_ok=True)
@@ -273,6 +279,13 @@ def pick_licensed_media(records, keyword_filter=None, text_safe_keywords=None, e
             ident = media.get("identifier")
             if not ident or ident in exclude_identifiers:
                 continue
+            if any(ident.startswith(p) for p in DEAD_HOST_PREFIXES):
+                continue
+            # xeno-canto (and sometimes other audio archives) index a sound
+            # recording's spectrogram as GBIF media type "StillImage" -- it's
+            # technically an image, but a graph, not a photo of the animal.
+            if "spectrogram" in ident.lower() or "xeno-canto.org/sounds/" in ident.lower():
+                continue
             lic = media.get("license") or rec.get("license")
             if not license_is_open(lic):
                 continue
@@ -435,7 +448,7 @@ def make_unique_ids(rows):
     return rows
 
 
-def process_species(row, descriptions, dimorphic, blocklist):
+def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
     sid = row["id"]
     common = row["common_name"]
     sci_raw = row["scientific_name"]
@@ -446,6 +459,9 @@ def process_species(row, descriptions, dimorphic, blocklist):
     sci_clean, rank_hint, note = clean_sci_name(sci_raw)
     if note:
         flags.append(note)
+    if sci_raw in name_corrections:
+        sci_clean = name_corrections[sci_raw]
+        flags.append(f"CSV scientific name looks like a typo; matched against '{sci_clean}' instead")
 
     match = match_taxon(sci_clean, rank_hint)
     if not match:
@@ -472,8 +488,8 @@ def process_species(row, descriptions, dimorphic, blocklist):
 
     exclude = set(blocklist)
     if is_dimorphic:
-        male = fetch_photo_role(taxon_key, sex="MALE")
-        female = fetch_photo_role(taxon_key, sex="FEMALE")
+        male = fetch_photo_role(taxon_key, sex="Male")
+        female = fetch_photo_role(taxon_key, sex="Female")
         if male:
             images["primary"] = {**build_credit(male["media"], male["record"]),
                                   "sex": "male", "note": dimorphic[sci_raw]}
@@ -495,15 +511,23 @@ def process_species(row, descriptions, dimorphic, blocklist):
     if "primary" not in images:
         flags.append("no licensed photo found on GBIF")
 
+    # Restricted to mammals: manual review found this reliable for mammals
+    # (every mammal spoor/droppings photo checked was genuinely a track/scat
+    # shot) but not for birds, where the same evidenceOfPresence signal
+    # repeatedly turned out to just be a photo of the bird itself -- observers
+    # are evidently less careful about matching the uploaded photo to the
+    # declared evidence type for bird sightings than for mammal tracking.
     spoor = fetch_photo_role(taxon_key, keyword_filter=SPOOR_KEYWORDS,
-                              text_safe_keywords=SPOOR_TEXT_SAFE_KEYWORDS, exclude_identifiers=exclude)
+                              text_safe_keywords=SPOOR_TEXT_SAFE_KEYWORDS, exclude_identifiers=exclude) \
+        if category == "mammals" else None
     if spoor:
         images["spoor"] = build_credit(spoor["media"], spoor["record"])
         role_sources["spoor"] = spoor["media"]["identifier"]
         exclude.add(spoor["media"]["identifier"])
 
     droppings = fetch_photo_role(taxon_key, keyword_filter=DROPPINGS_KEYWORDS,
-                                  text_safe_keywords=DROPPINGS_TEXT_SAFE_KEYWORDS, exclude_identifiers=exclude)
+                                  text_safe_keywords=DROPPINGS_TEXT_SAFE_KEYWORDS, exclude_identifiers=exclude) \
+        if category == "mammals" else None
     if droppings:
         images["droppings"] = build_credit(droppings["media"], droppings["record"])
         role_sources["droppings"] = droppings["media"]["identifier"]
@@ -554,6 +578,8 @@ def main():
     dimorphic = {k: v for k, v in dimorphic.items() if not k.startswith("_")}
     blocklist = json.loads(BLOCKLIST_PATH.read_text()) if BLOCKLIST_PATH.exists() else {}
     blocklist = {k: v for k, v in blocklist.items() if not k.startswith("_")}
+    name_corrections = json.loads(NAME_CORRECTIONS_PATH.read_text()) if NAME_CORRECTIONS_PATH.exists() else {}
+    name_corrections = {k: v for k, v in name_corrections.items() if not k.startswith("_")}
 
     rows = make_unique_ids(load_csv())
     existing = {}
@@ -576,7 +602,7 @@ def main():
         if row["id"] in existing and row["id"] not in force_ids and not args.force_all:
             print(f"   (skip, already built) {row['common_name']}")
             continue
-        rec = process_species(row, descriptions, dimorphic, blocklist)
+        rec = process_species(row, descriptions, dimorphic, blocklist, name_corrections)
         if row["id"] in results_by_id:
             results[results_by_id[row["id"]]] = rec
         else:

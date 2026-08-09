@@ -1,0 +1,4 @@
+{
+  "_comment": "species.csv scientific_name -> corrected name to use for GBIF matching, for CSV entries with typos GBIF's fuzzy matcher can't bridge. The original (uncorrected) string is still what's displayed/stored as scientific_name.",
+  "Dryososcopus cubla": "Dryoscopus cubla"
+}
