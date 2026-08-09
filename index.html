@@ -130,7 +130,15 @@
   .credit a{color:var(--muted)}
   .map-img{width:220px; max-width:70%; display:block; border-radius:12px; margin:6px 0; background:var(--card)}
   .flag{font-size:12px; color:var(--accent2)}
+  .loc-btns{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+  .loc-btns .btn{flex:1; min-width:120px; width:auto; margin:0; padding:11px}
+  .loc-panel{margin-top:12px; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .pick-map{height:280px; border-radius:12px; overflow:hidden; background:var(--card2)}
+  .manual-row{display:flex; gap:10px}
+  .manual-row > div{flex:1}
+  .photo-preview{width:100%; border-radius:12px; margin-bottom:10px; display:block}
 </style>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 </head>
 <body>
 <header>
@@ -148,7 +156,11 @@
 </nav>
 <div class="toast" id="toast"></div>
 
+<script src="vendor/leaflet/leaflet.js"></script>
 <script>
+// explicit, rather than relying on Leaflet's own script-tag auto-detection
+if(typeof L!=='undefined') L.Icon.Default.imagePath='vendor/leaflet/images/';
+
 /* ---------- Species catalog (facts + our own short blurbs) ---------- */
 const CATEGORIES = [
   {id:'mammals',  name:'Mammals'},
@@ -370,36 +382,146 @@ function sightingCard(g, showName){
     </div>
     ${g.notes?`<div>${escapeHtml(g.notes)}</div>`:''}
     ${g.photo?`<img src="${g.photo}" alt="">`:''}
-    <div style="margin-top:8px"><button class="back" style="color:var(--danger)" onclick="delSighting('${g.id}')">Delete</button></div>
+    <div style="margin-top:8px; display:flex; gap:16px">
+      <button class="back" onclick="go('log',{editId:'${g.id}'})">Edit</button>
+      <button class="back" style="color:var(--danger)" onclick="delSighting('${g.id}')">Delete</button>
+    </div>
   </div>`;
 }
 
 let draft={lat:null,lng:null,acc:null,photo:null};
-function renderLog(preId){
+function renderLog(arg){
   setNav('log');
-  draft={lat:null,lng:null,acc:null,photo:null};
+  const editId = (arg && typeof arg==='object' && arg.editId) ? arg.editId : null;
+  const editing = editId ? loadSightings().find(s=>s.id===editId) : null;
+  if(editId && !editing) return go('log'); // stale edit link -- start fresh rather than break
+  const preId = editing ? editing.speciesId : (typeof arg==='string' ? arg : null);
+  draft = editing
+    ? {lat:editing.lat, lng:editing.lng, acc:editing.acc, photo:editing.photo}
+    : {lat:null,lng:null,acc:null,photo:null};
+  pickMapInstance=null; pickMarker=null; pickedLatLng=null;
+
   const opts=SPECIES.map(s=>`<option value="${s.id}" ${preId===s.id?'selected':''}>${s.name} — ${s.sci}</option>`).join('');
-  app.innerHTML=`<h2>Log a sighting</h2>
+  const photoPreview = draft.photo
+    ? `<img class="photo-preview" id="photo-preview" src="${draft.photo}" alt=""><button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>`
+    : '';
+  app.innerHTML=`<h2>${editing?'Edit sighting':'Log a sighting'}</h2>
     <label>Search species</label>
     <input type="search" class="search" id="log-search" placeholder="Type a common or scientific name…" oninput="onLogSearch(this.value)" autocomplete="off">
     <div id="log-search-results"></div>
     <label>Species</label>
     <select id="f-species">${opts}</select>
+
     <label>Location</label>
     <div class="gps">
       <div class="val" id="gps-val">Not captured yet</div>
-      <button class="btn" style="width:auto;margin:0;padding:12px 16px" onclick="grabGPS()">Get GPS</button>
     </div>
-    <small class="note">GPS works offline — the map link needs signal, but the coordinates are saved either way.</small>
+    <div class="loc-btns">
+      <button class="btn secondary" type="button" onclick="grabGPS()">Get GPS</button>
+      <button class="btn secondary" type="button" onclick="toggleLocPanel('map-picker')">Pick on map</button>
+      <button class="btn secondary" type="button" onclick="toggleLocPanel('manual-loc')">Enter coordinates</button>
+    </div>
+    <small class="note">GPS and manual entry work fully offline. Picking on a map needs a connection to load map tiles.</small>
+
+    <div id="map-picker" class="loc-panel" style="display:none">
+      <div id="pick-map" class="pick-map"></div>
+      <div class="val" id="pick-coords" style="margin-top:10px">Tap or drag the pin to set a location</div>
+      <button class="btn secondary" type="button" style="margin-top:10px" onclick="confirmMapPick()">Use this location</button>
+    </div>
+
+    <div id="manual-loc" class="loc-panel" style="display:none">
+      <div class="manual-row">
+        <div><label>Latitude</label><input type="number" step="any" id="man-lat" placeholder="-25.7460" value="${draft.lat!=null?draft.lat:''}"></div>
+        <div><label>Longitude</label><input type="number" step="any" id="man-lng" placeholder="28.1880" value="${draft.lng!=null?draft.lng:''}"></div>
+      </div>
+      <button class="btn secondary" type="button" style="margin-top:6px" onclick="confirmManualLocation()">Use these coordinates</button>
+    </div>
+
     <label>Date &amp; time</label>
     <input type="datetime-local" id="f-date">
     <label>Notes</label>
-    <textarea id="f-notes" placeholder="Behaviour, group size, weather, who you were with…"></textarea>
+    <textarea id="f-notes" placeholder="Behaviour, group size, weather, who you were with…">${editing?escapeHtml(editing.notes||''):''}</textarea>
     <label>Photo (optional)</label>
+    <div id="photo-preview-wrap">${photoPreview}</div>
     <input type="file" accept="image/*" capture="environment" id="f-photo" onchange="grabPhoto(event)">
-    <button class="btn" onclick="saveSighting()">Save sighting</button>`;
-  const dt=new Date(); dt.setMinutes(dt.getMinutes()-dt.getTimezoneOffset());
+    <button class="btn" onclick="saveSighting(${editId?`'${editId}'`:'null'})">${editing?'Save changes':'Save sighting'}</button>
+    ${editing?`<button class="btn ghost" type="button" style="color:var(--danger);margin-top:8px" onclick="deleteEditingSighting('${editId}')">Delete sighting</button>`:''}`;
+
+  const dt = editing ? new Date(editing.date) : new Date();
+  dt.setMinutes(dt.getMinutes()-dt.getTimezoneOffset());
   document.getElementById('f-date').value=dt.toISOString().slice(0,16);
+  updateLocationDisplay();
+}
+function updateLocationDisplay(){
+  const el=document.getElementById('gps-val');
+  if(!el) return;
+  if(draft.lat!=null){
+    el.className='val ok';
+    el.textContent = draft.acc!=null
+      ? `${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)} (±${Math.round(draft.acc)}m)`
+      : `${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)}`;
+  } else {
+    el.className='val';
+    el.textContent='Not captured yet';
+  }
+}
+function toggleLocPanel(id){
+  for(const p of ['map-picker','manual-loc']){
+    const el=document.getElementById(p);
+    if(!el) continue;
+    if(p===id){
+      const opening = el.style.display==='none';
+      el.style.display = opening?'block':'none';
+      if(opening && id==='map-picker') initPickMap();
+    } else {
+      el.style.display='none';
+    }
+  }
+}
+
+let pickMapInstance=null, pickMarker=null, pickedLatLng=null;
+function initPickMap(){
+  if(pickMapInstance){ setTimeout(()=>pickMapInstance.invalidateSize(), 0); return; }
+  const startLat = draft.lat!=null ? draft.lat : -25.0;
+  const startLng = draft.lng!=null ? draft.lng : 25.0;
+  const startZoom = draft.lat!=null ? 12 : 4;
+  pickMapInstance=L.map('pick-map').setView([startLat,startLng], startZoom);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(pickMapInstance);
+  pickMapInstance.on('click', e=>setPick(e.latlng.lat, e.latlng.lng));
+  if(draft.lat!=null) setPick(draft.lat, draft.lng);
+  setTimeout(()=>pickMapInstance.invalidateSize(), 0);
+}
+function setPick(lat,lng){
+  pickedLatLng={lat,lng};
+  if(pickMarker){ pickMarker.setLatLng([lat,lng]); }
+  else{
+    pickMarker=L.marker([lat,lng],{draggable:true}).addTo(pickMapInstance);
+    pickMarker.on('dragend', ()=>{ const p=pickMarker.getLatLng(); setPick(p.lat,p.lng); });
+  }
+  const el=document.getElementById('pick-coords');
+  if(el){ el.className='val ok'; el.textContent=`${lat.toFixed(5)}, ${lng.toFixed(5)}`; }
+}
+function confirmMapPick(){
+  if(!pickedLatLng){ toast('Tap the map to drop a pin first'); return; }
+  draft.lat=pickedLatLng.lat; draft.lng=pickedLatLng.lng; draft.acc=null;
+  updateLocationDisplay();
+  toggleLocPanel('map-picker');
+  toast('Location set from map');
+}
+function confirmManualLocation(){
+  const lat=parseFloat(document.getElementById('man-lat').value);
+  const lng=parseFloat(document.getElementById('man-lng').value);
+  if(!isFinite(lat) || !isFinite(lng) || lat<-90 || lat>90 || lng<-180 || lng>180){
+    toast('Enter a valid latitude (-90 to 90) and longitude (-180 to 180)');
+    return;
+  }
+  draft.lat=lat; draft.lng=lng; draft.acc=null;
+  updateLocationDisplay();
+  toggleLocPanel('manual-loc');
+  toast('Location set');
 }
 function onLogSearch(q){
   const el=document.getElementById('log-search-results');
@@ -419,19 +541,30 @@ function pickLogSpecies(id){
 }
 function grabGPS(){
   const el=document.getElementById('gps-val');
-  el.textContent='Locating…';
+  el.className='val'; el.textContent='Locating…';
   if(!navigator.geolocation){ el.textContent='Geolocation not available'; return; }
   navigator.geolocation.getCurrentPosition(p=>{
     draft.lat=p.coords.latitude; draft.lng=p.coords.longitude; draft.acc=p.coords.accuracy;
-    el.className='val ok';
-    el.textContent=`${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)} (±${Math.round(draft.acc)}m)`;
+    updateLocationDisplay();
   }, err=>{ el.textContent='Could not get location: '+err.message; }, {enableHighAccuracy:true, timeout:15000, maximumAge:0});
 }
 function grabPhoto(e){
   const file=e.target.files[0]; if(!file) return;
   const reader=new FileReader();
-  reader.onload=()=>{ resizeImage(reader.result, 1024, d=>{ draft.photo=d; toast('Photo attached'); }); };
+  reader.onload=()=>{ resizeImage(reader.result, 1024, d=>{
+    draft.photo=d;
+    const wrap=document.getElementById('photo-preview-wrap');
+    if(wrap) wrap.innerHTML=`<img class="photo-preview" id="photo-preview" src="${d}" alt=""><button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>`;
+    toast('Photo attached');
+  }); };
   reader.readAsDataURL(file);
+}
+function removeDraftPhoto(){
+  draft.photo=null;
+  const wrap=document.getElementById('photo-preview-wrap');
+  if(wrap) wrap.innerHTML='';
+  const input=document.getElementById('f-photo');
+  if(input) input.value='';
 }
 function resizeImage(dataUrl, max, cb){
   const img=new Image();
@@ -444,20 +577,34 @@ function resizeImage(dataUrl, max, cb){
   };
   img.src=dataUrl;
 }
-function saveSighting(){
+function saveSighting(editId){
   const sp=document.getElementById('f-species').value;
   const date=new Date(document.getElementById('f-date').value).getTime()||Date.now();
   const notes=document.getElementById('f-notes').value.trim();
   const arr=loadSightings();
-  arr.push({id:'s'+Date.now(), speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
-  saveSightings(arr);
-  toast('Sighting saved');
+  if(editId){
+    const idx=arr.findIndex(s=>s.id===editId);
+    if(idx===-1){ toast('Could not find that sighting'); go('dex'); return; }
+    arr[idx]={...arr[idx], speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo};
+    saveSightings(arr);
+    toast('Sighting updated');
+  } else {
+    arr.push({id:'s'+Date.now(), speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
+    saveSightings(arr);
+    toast('Sighting saved');
+  }
   go('species', sp);
 }
 function delSighting(id){
   if(!confirm('Delete this sighting?')) return;
   saveSightings(loadSightings().filter(s=>s.id!==id));
   render();
+}
+function deleteEditingSighting(id){
+  if(!confirm('Delete this sighting?')) return;
+  saveSightings(loadSightings().filter(s=>s.id!==id));
+  toast('Sighting deleted');
+  go('dex');
 }
 
 function renderDex(){

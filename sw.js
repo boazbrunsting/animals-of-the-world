@@ -13,7 +13,7 @@
  * Bump CACHE_VERSION on any deploy that changes cached files; old-versioned
  * caches are removed on activate.
  */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const PHOTO_CACHE = `wildlog-photos-${CACHE_VERSION}`;
 
@@ -27,6 +27,11 @@ const SHELL_FILES = [
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/icon-header.png',
+  'vendor/leaflet/leaflet.js',
+  'vendor/leaflet/leaflet.css',
+  'vendor/leaflet/images/marker-icon.png',
+  'vendor/leaflet/images/marker-icon-2x.png',
+  'vendor/leaflet/images/marker-shadow.png',
 ];
 
 self.addEventListener('install', event => {
