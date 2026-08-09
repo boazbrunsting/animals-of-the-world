@@ -10954,6 +10954,54 @@
     "subcategory": "Rhinos & horses"
   },
   {
+    "id": "black-rhinoceros",
+    "category": "mammals",
+    "common_name": "Black Rhinoceros",
+    "scientific_name": "Diceros bicornis",
+    "subcategory": "Rhinos & horses",
+    "gbif": {
+      "taxon_key": 5220111,
+      "match_type": "EXACT",
+      "matched_name": "Diceros bicornis (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Rhinocerotidae"
+    },
+    "description": "Smaller and more solitary than the white rhino, with a distinctive pointed, prehensile upper lip used to grasp and pull leaves and twigs off shrubs rather than graze grass. Carries its head higher than the white rhino, lacks the pronounced neck hump, and has notoriously poor eyesight but sharp hearing and smell, which can make it prone to sudden, unpredictable charges when startled. A browser of thick bush rather than open grassland, usually alone or with a single calf, giving occasional snorts and grunts. Critically endangered; bulls weigh up to around 1400kg, considerably lighter than a white rhino.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "AfricanConservation",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Rhino_at_Working_with_Wildlife.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-rhinoceros/primary.jpg"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Pete Woodall",
+        "source": "https://www.gbif.org/occurrence/3759087818",
+        "publisher": "iNaturalist",
+        "file": "images/black-rhinoceros/spoor.jpg"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Ronald Wan",
+        "source": "https://www.gbif.org/occurrence/6178402341",
+        "publisher": "iNaturalist",
+        "file": "images/black-rhinoceros/droppings.jpg"
+      },
+      "map": {
+        "file": "images/black-rhinoceros/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-rhinoceros/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
     "id": "hippopotamus",
     "category": "mammals",
     "common_name": "Hippopotamus",
