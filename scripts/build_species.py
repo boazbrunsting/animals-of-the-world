@@ -73,6 +73,90 @@ DROPPINGS_TEXT_SAFE_KEYWORDS = DROPPINGS_KEYWORDS
 # than blocklisting every individual URL from the same defunct site.
 DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 
+# ---------------------------------------------------------------- subcategories
+# User-specified order -- do NOT alphabetise, the app displays these as given.
+MAMMAL_SUBCATEGORIES = [
+    "Cats", "Canids & hyenas", "Other carnivores", "Elephants & hyraxes",
+    "Rhinos & horses", "Antelope & other ungulates", "Pigs & hippos",
+    "Primates", "Rodents & small mammals", "Bats & shrews", "Other",
+]
+BIRD_SUBCATEGORIES = [
+    "Raptors", "Owls & nightjars", "Gamebirds", "Waterfowl", "Waders",
+    "Herons, storks & ibises", "Bustards & secretary bird",
+    "Kingfishers, bee-eaters & rollers", "Hornbills, hoopoes & woodpeckers",
+    "Pigeons, parrots & cuckoos", "Larks & pipits", "Other large/medium passerines",
+    "Weavers, bishops & finches", "Sunbirds & other small passerines", "Other",
+]
+
+# Assigned by GBIF family (occasionally order, for families spread across
+# multiple of the user's buckets isn't a concern here -- each family maps to
+# exactly one subcategory). Anything not listed falls through to "Other"
+# rather than being forced into a poor-fitting bucket.
+MAMMAL_FAMILY_SUBCAT = {
+    "Felidae": "Cats",
+    "Canidae": "Canids & hyenas", "Hyaenidae": "Canids & hyenas",
+    "Herpestidae": "Other carnivores", "Viverridae": "Other carnivores",
+    "Mustelidae": "Other carnivores", "Manidae": "Other carnivores",
+    "Elephantidae": "Elephants & hyraxes", "Procaviidae": "Elephants & hyraxes",
+    "Rhinocerotidae": "Rhinos & horses", "Equidae": "Rhinos & horses",
+    "Bovidae": "Antelope & other ungulates", "Giraffidae": "Antelope & other ungulates",
+    "Suidae": "Pigs & hippos", "Hippopotamidae": "Pigs & hippos",
+    "Cercopithecidae": "Primates", "Galagidae": "Primates",
+    "Muridae": "Rodents & small mammals", "Sciuridae": "Rodents & small mammals",
+    "Nesomyidae": "Rodents & small mammals", "Leporidae": "Rodents & small mammals",
+    "Hystricidae": "Rodents & small mammals", "Pedetidae": "Rodents & small mammals",
+    "Gliridae": "Rodents & small mammals", "Bathyergidae": "Rodents & small mammals",
+    "Thryonomyidae": "Rodents & small mammals", "Macroscelididae": "Rodents & small mammals",
+    "Chrysochloridae": "Rodents & small mammals",
+    "Pteropodidae": "Bats & shrews", "Nycteridae": "Bats & shrews",
+    "Vespertilionidae": "Bats & shrews", "Emballonuridae": "Bats & shrews",
+    "Molossidae": "Bats & shrews", "Rhinolophidae": "Bats & shrews",
+    "Hipposideridae": "Bats & shrews", "Soricidae": "Bats & shrews",
+    "Erinaceidae": "Bats & shrews",
+}
+BIRD_FAMILY_SUBCAT = {
+    "Accipitridae": "Raptors", "Falconidae": "Raptors", "Pandionidae": "Raptors",
+    "Strigidae": "Owls & nightjars", "Tytonidae": "Owls & nightjars", "Caprimulgidae": "Owls & nightjars",
+    "Phasianidae": "Gamebirds", "Numididae": "Gamebirds",
+    "Anatidae": "Waterfowl",
+    "Scolopacidae": "Waders", "Charadriidae": "Waders", "Recurvirostridae": "Waders",
+    "Burhinidae": "Waders", "Glareolidae": "Waders", "Jacanidae": "Waders", "Haematopodidae": "Waders",
+    "Ardeidae": "Herons, storks & ibises", "Ciconiidae": "Herons, storks & ibises",
+    "Threskiornithidae": "Herons, storks & ibises", "Scopidae": "Herons, storks & ibises",
+    "Otididae": "Bustards & secretary bird", "Sagittariidae": "Bustards & secretary bird",
+    "Alcedinidae": "Kingfishers, bee-eaters & rollers", "Meropidae": "Kingfishers, bee-eaters & rollers",
+    "Coraciidae": "Kingfishers, bee-eaters & rollers",
+    "Bucerotidae": "Hornbills, hoopoes & woodpeckers", "Bucorvidae": "Hornbills, hoopoes & woodpeckers",
+    "Upupidae": "Hornbills, hoopoes & woodpeckers", "Picidae": "Hornbills, hoopoes & woodpeckers",
+    "Phoeniculidae": "Hornbills, hoopoes & woodpeckers", "Indicatoridae": "Hornbills, hoopoes & woodpeckers",
+    "Lybiidae": "Hornbills, hoopoes & woodpeckers",
+    "Columbidae": "Pigeons, parrots & cuckoos", "Psittacidae": "Pigeons, parrots & cuckoos",
+    "Cuculidae": "Pigeons, parrots & cuckoos",
+    "Alaudidae": "Larks & pipits", "Motacillidae": "Larks & pipits",
+    "Corvidae": "Other large/medium passerines", "Sturnidae": "Other large/medium passerines",
+    "Turdidae": "Other large/medium passerines", "Leiothrichidae": "Other large/medium passerines",
+    "Pycnonotidae": "Other large/medium passerines", "Dicruridae": "Other large/medium passerines",
+    "Oriolidae": "Other large/medium passerines", "Laniidae": "Other large/medium passerines",
+    "Malaconotidae": "Other large/medium passerines", "Prionopidae": "Other large/medium passerines",
+    "Campephagidae": "Other large/medium passerines", "Buphagidae": "Other large/medium passerines",
+    "Monarchidae": "Other large/medium passerines",
+    "Ploceidae": "Weavers, bishops & finches", "Passeridae": "Weavers, bishops & finches",
+    "Estrildidae": "Weavers, bishops & finches", "Viduidae": "Weavers, bishops & finches",
+    "Fringillidae": "Weavers, bishops & finches", "Emberizidae": "Weavers, bishops & finches",
+    "Nectariniidae": "Sunbirds & other small passerines", "Cisticolidae": "Sunbirds & other small passerines",
+    "Macrosphenidae": "Sunbirds & other small passerines", "Sylviidae": "Sunbirds & other small passerines",
+    "Acrocephalidae": "Sunbirds & other small passerines", "Phylloscopidae": "Sunbirds & other small passerines",
+    "Zosteropidae": "Sunbirds & other small passerines", "Remizidae": "Sunbirds & other small passerines",
+    "Paridae": "Sunbirds & other small passerines", "Platysteiridae": "Sunbirds & other small passerines",
+    "Stenostiridae": "Sunbirds & other small passerines", "Hirundinidae": "Sunbirds & other small passerines",
+    "Muscicapidae": "Sunbirds & other small passerines", "Promeropidae": "Sunbirds & other small passerines",
+}
+
+
+def assign_subcategory(category, family):
+    fam_map = MAMMAL_FAMILY_SUBCAT if category == "mammals" else BIRD_FAMILY_SUBCAT
+    return fam_map.get(family, "Other")
+
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 WIKI_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 IMAGES_DIR.mkdir(parents=True, exist_ok=True)
@@ -586,11 +670,12 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
         return {
             "id": sid, "category": category, "common_name": common,
             "scientific_name": sci_raw, "description": descriptions.get(sci_raw, ""),
-            "gbif": None, "images": {}, "flags": flags,
+            "subcategory": "Other", "gbif": None, "images": {}, "flags": flags,
         }
     # occurrences are indexed against the accepted taxon, not a synonym's own
     # key, which otherwise silently returns zero results
     taxon_key = match.get("acceptedUsageKey") or match.get("usageKey")
+    subcategory = assign_subcategory(category, match.get("family"))
     if match.get("status") == "SYNONYM":
         flags.append(f"CSV name is a GBIF synonym of '{match.get('species') or match.get('scientificName')}' "
                       f"-- used the accepted taxon for occurrence lookups")
@@ -711,10 +796,48 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
 
     return {
         "id": sid, "category": category, "common_name": common, "scientific_name": sci_raw,
+        "subcategory": subcategory,
         "gbif": {"taxon_key": taxon_key, "match_type": match.get("matchType"),
-                 "matched_name": match.get("scientificName"), "rank": match.get("rank")},
+                 "matched_name": match.get("scientificName"), "rank": match.get("rank"),
+                 "family": match.get("family")},
         "description": desc, "images": images, "flags": flags,
     }
+
+
+def relabel_subcategories():
+    """Fast metadata-only pass: recompute each species' subcategory from its
+    (already-cached) GBIF family, without touching images. Prints a count
+    per subcategory (in the fixed display order) for a quick sanity check."""
+    name_corrections = json.loads(NAME_CORRECTIONS_PATH.read_text()) if NAME_CORRECTIONS_PATH.exists() else {}
+    name_corrections = {k: v for k, v in name_corrections.items() if not k.startswith("_")}
+
+    results = json.loads(OUT_PATH.read_text())
+    for rec in results:
+        sci_raw = rec["scientific_name"]
+        sci_clean, rank_hint, _note = clean_sci_name(sci_raw)
+        if sci_raw in name_corrections:
+            sci_clean = name_corrections[sci_raw]
+        match = match_taxon(sci_clean, rank_hint)
+        family = match.get("family") if match else None
+        rec["subcategory"] = assign_subcategory(rec["category"], family)
+        if rec.get("gbif") is not None:
+            rec["gbif"]["family"] = family
+
+    OUT_PATH.write_text(json.dumps(results, indent=2))
+
+    from collections import defaultdict
+    counts = defaultdict(lambda: defaultdict(int))
+    for rec in results:
+        counts[rec["category"]][rec["subcategory"]] += 1
+
+    for cat, subcats in (("mammals", MAMMAL_SUBCATEGORIES), ("birds", BIRD_SUBCATEGORIES)):
+        print(f"\n=== {cat} ===")
+        total = 0
+        for sc in subcats:
+            n = counts[cat].get(sc, 0)
+            total += n
+            print(f"{n:4d}  {sc}")
+        print(f"{total:4d}  TOTAL")
 
 
 def main():
@@ -724,7 +847,13 @@ def main():
     ap.add_argument("--only", type=str, default=None, help="comma-separated species ids")
     ap.add_argument("--force", type=str, default=None, help="comma-separated species ids to re-fetch")
     ap.add_argument("--force-all", action="store_true")
+    ap.add_argument("--relabel-subcategories", action="store_true",
+                     help="fast pass: just recompute the subcategory field for existing "
+                          "species.json entries from their (cached) GBIF family, no image work")
     args = ap.parse_args()
+
+    if args.relabel_subcategories:
+        return relabel_subcategories()
 
     descriptions = json.loads(DESCRIPTIONS_PATH.read_text()) if DESCRIPTIONS_PATH.exists() else {}
     dimorphic = json.loads(DIMORPHIC_PATH.read_text())

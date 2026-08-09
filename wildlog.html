@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1f3d2b">
-<title>WildLog — Southern Africa</title>
+<title>Animals of Southern Africa</title>
 <style>
   :root{
     --bg:#0f1a12; --card:#182619; --card2:#20321f; --line:#2c4029;
@@ -23,9 +23,8 @@
     padding:14px 16px calc(12px + env(safe-area-inset-top)); border-bottom:1px solid var(--line);
     display:flex; align-items:center; gap:10px;
   }
-  header .logo{font-size:22px}
-  header h1{font-size:18px; margin:0; font-weight:700; letter-spacing:.3px; flex:1}
-  header button.icon{background:none;border:none;color:var(--muted);font-size:20px;padding:6px}
+  header h1{font-size:17px; margin:0; font-weight:700; letter-spacing:.3px; flex:1}
+  header button.icon{background:none;border:none;color:var(--muted);font-size:13px;padding:6px 4px;cursor:pointer;font-family:inherit}
   main{padding:16px; max-width:640px; margin:0 auto}
   h2{font-size:15px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin:20px 0 10px}
   .grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
@@ -35,7 +34,6 @@
   }
   .card:active{transform:scale(.98); background:var(--card2)}
   .cat{display:flex; flex-direction:column; gap:6px; align-items:flex-start}
-  .cat .emoji{font-size:30px}
   .cat .name{font-weight:600}
   .cat .count{font-size:12px; color:var(--muted)}
   .row{
@@ -48,7 +46,7 @@
     background:var(--card2); display:flex; align-items:center; justify-content:center;
   }
   .row .thumb img{width:100%; height:100%; object-fit:cover; transform:scale(2); transform-origin:center; display:block}
-  .row .thumb.placeholder{color:var(--muted); font-size:16px; opacity:.6}
+  .row .thumb.placeholder{border:1px solid var(--line)}
   .row .info{flex:1; min-width:0}
   .row .info .n{font-weight:600}
   .row .info .s{font-size:12.5px; color:var(--muted); font-style:italic}
@@ -80,20 +78,27 @@
   .sighting .meta{font-size:12.5px; color:var(--muted); display:flex; gap:10px; flex-wrap:wrap; margin-bottom:4px}
   .sighting img{width:100%; border-radius:10px; margin-top:8px; display:block}
   .empty{color:var(--muted); text-align:center; padding:40px 20px}
-  .empty .big{font-size:40px; display:block; margin-bottom:10px}
   nav{
     position:fixed; bottom:0; left:0; right:0; background:#13221420; backdrop-filter:blur(12px);
     background:#152416; border-top:1px solid var(--line); display:flex;
     padding:8px 0 calc(8px + env(safe-area-inset-bottom));
   }
-  nav button{flex:1; background:none; border:none; color:var(--muted); font-size:11px; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; padding:4px}
-  nav button .i{font-size:22px}
+  nav button{flex:1; background:none; border:none; color:var(--muted); font-size:13px; font-weight:600; cursor:pointer; padding:12px 4px; font-family:inherit}
   nav button.active{color:var(--accent)}
   .toast{position:fixed; bottom:96px; left:50%; transform:translateX(-50%); background:var(--accent); color:#0c1a08; font-weight:700; padding:12px 20px; border-radius:30px; opacity:0; transition:.3s; z-index:20; pointer-events:none}
   .toast.show{opacity:1}
   .fade{animation:fade .2s}
   @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
   .search{margin-bottom:12px}
+  .search-results{margin-bottom:10px}
+  .search-result{
+    display:flex; justify-content:space-between; align-items:center; gap:10px; width:100%;
+    text-align:left; background:var(--card); border:1px solid var(--line); border-radius:10px;
+    padding:10px 12px; margin-bottom:6px; cursor:pointer; color:inherit; font-family:inherit; font-size:14px;
+  }
+  .search-result:active{background:var(--card2)}
+  .search-result .s{color:var(--muted); font-size:12px; font-style:italic; margin-left:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .search-result.hint{color:var(--muted); cursor:default}
   small.note{color:var(--muted); font-size:12px}
   .photo-row{display:flex; gap:10px; flex-wrap:wrap; margin:12px 0}
   figure.photo{flex:1; min-width:140px; margin:0}
@@ -107,25 +112,34 @@
 </head>
 <body>
 <header>
-  <span class="logo">🦁</span>
-  <h1>WildLog</h1>
-  <button class="icon" onclick="showSettings()" title="Settings">⚙️</button>
+  <h1>Animals of Southern Africa</h1>
+  <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
 </header>
 <main id="app"></main>
 
 <nav>
-  <button id="nav-guide" onclick="go('guide')"><span class="i">📖</span>Guide</button>
-  <button id="nav-log" onclick="go('log')"><span class="i">➕</span>Log</button>
-  <button id="nav-dex" onclick="go('dex')"><span class="i">🗺️</span>My Sightings</button>
+  <button id="nav-guide" onclick="go('guide')">Guide</button>
+  <button id="nav-log" onclick="go('log')">Log</button>
+  <button id="nav-dex" onclick="go('dex')">My Sightings</button>
 </nav>
 <div class="toast" id="toast"></div>
 
 <script>
 /* ---------- Species catalog (facts + our own short blurbs) ---------- */
 const CATEGORIES = [
-  {id:'mammals',  name:'Mammals',  emoji:'🦁'},
-  {id:'birds',    name:'Birds',    emoji:'🦅'},
+  {id:'mammals',  name:'Mammals'},
+  {id:'birds',    name:'Birds'},
 ];
+const SUBCATEGORIES = {
+  mammals: ["Cats","Canids & hyenas","Other carnivores","Elephants & hyraxes",
+    "Rhinos & horses","Antelope & other ungulates","Pigs & hippos","Primates",
+    "Rodents & small mammals","Bats & shrews","Other"],
+  birds: ["Raptors","Owls & nightjars","Gamebirds","Waterfowl","Waders",
+    "Herons, storks & ibises","Bustards & secretary bird",
+    "Kingfishers, bee-eaters & rollers","Hornbills, hoopoes & woodpeckers",
+    "Pigeons, parrots & cuckoos","Larks & pipits","Other large/medium passerines",
+    "Weavers, bishops & finches","Sunbirds & other small passerines","Other"],
+};
 let SPECIES = [];
 let speciesById = {};
 
@@ -136,6 +150,7 @@ async function loadSpeciesData(){
   SPECIES = raw.map(r => ({
     id: r.id,
     cat: r.category,
+    subcat: r.subcategory || 'Other',
     name: r.common_name,
     sci: r.scientific_name,
     blurb: r.description || '',
@@ -164,6 +179,7 @@ function render(){
   const n=view.name;
   if(n==='guide') return renderGuide();
   if(n==='category') return renderCategory(view.arg);
+  if(n==='subcategory') return renderSubcategory(view.arg);
   if(n==='species') return renderSpecies(view.arg);
   if(n==='log') return renderLog(view.arg);
   if(n==='dex') return renderDex();
@@ -173,41 +189,90 @@ function render(){
 function renderGuide(){
   setNav('guide');
   const seen=seenIds();
-  let h='<h2>Browse the guide</h2><div class="grid">';
+  let catsHtml='<div class="grid">';
   for(const c of CATEGORIES){
     const total=SPECIES.filter(s=>s.cat===c.id).length;
     const got=SPECIES.filter(s=>s.cat===c.id && seen.has(s.id)).length;
-    h+=`<button class="card cat" onclick="go('category','${c.id}')">
-      <span class="emoji">${c.emoji}</span>
+    catsHtml+=`<button class="card cat" onclick="go('category','${c.id}')">
       <span class="name">${c.name}</span>
       <span class="count">${got}/${total} seen</span>
     </button>`;
   }
+  catsHtml+='</div>';
+  app.innerHTML=`
+    <input type="search" class="search" id="guide-search" placeholder="Search species by name…" oninput="onGuideSearch(this.value)" autocomplete="off">
+    <div id="guide-search-results"></div>
+    <div id="guide-categories"><h2>Browse the guide</h2>${catsHtml}</div>
+  `;
+}
+
+function onGuideSearch(q){
+  const resultsEl=document.getElementById('guide-search-results');
+  const catsEl=document.getElementById('guide-categories');
+  const needle=q.trim();
+  if(!needle){ resultsEl.innerHTML=''; catsEl.style.display=''; return; }
+  catsEl.style.display='none';
+  const matches=speciesSearchMatches(needle);
+  const shown=matches.slice(0,40);
+  let h=`<h2>${matches.length} match${matches.length===1?'':'es'}</h2><div class="search-results">`;
+  if(!shown.length){
+    h+=`<p class="empty">No species match "${escapeHtml(q)}".</p>`;
+  } else {
+    for(const s of shown) h+=speciesRow(s, s.sci, sightingsFor(s.id).length || '');
+    if(matches.length>shown.length) h+=`<div class="search-result hint">…and ${matches.length-shown.length} more — keep typing to narrow it down</div>`;
+  }
   h+='</div>';
-  app.innerHTML=h;
+  resultsEl.innerHTML=h;
+}
+
+function speciesSearchMatches(q){
+  const needle=q.trim().toLowerCase();
+  if(!needle) return [];
+  return SPECIES.filter(s=> s.name.toLowerCase().includes(needle) || s.sci.toLowerCase().includes(needle));
 }
 
 function renderCategory(catId){
   setNav('guide');
   const c=CATEGORIES.find(x=>x.id===catId);
   const seen=seenIds();
-  let h=`<button class="back" onclick="go('guide')">‹ Guide</button><h2>${c.emoji} ${c.name}</h2>`;
-  for(const s of SPECIES.filter(x=>x.cat===catId)){
-    const count=sightingsFor(s.id).length;
-    h+=`<button class="row" onclick="go('species','${s.id}')">
-      ${rowThumb(s)}
-      <span class="info"><div class="n">${s.name}</div><div class="s">${s.sci}</div></span>
-      ${count?`<span class="badge">✓ ${count}</span>`:''}
-      <span class="chev">›</span>
+  let h=`<button class="back" onclick="go('guide')">‹ Guide</button><h2>${c.name}</h2><div class="grid">`;
+  for(const sc of SUBCATEGORIES[catId]){
+    const inSub=SPECIES.filter(x=>x.cat===catId && x.subcat===sc);
+    if(!inSub.length) continue;
+    const got=inSub.filter(s=>seen.has(s.id)).length;
+    h+=`<button class="card cat" onclick="go('subcategory',{cat:'${catId}',subcat:'${sc}'})">
+      <span class="name">${sc}</span>
+      <span class="count">${got}/${inSub.length} seen</span>
     </button>`;
   }
+  h+='</div>';
   app.innerHTML=h;
+}
+
+function renderSubcategory(arg){
+  setNav('guide');
+  const {cat:catId, subcat}=arg;
+  const c=CATEGORIES.find(x=>x.id===catId);
+  let h=`<button class="back" onclick="go('category','${catId}')">‹ ${c.name}</button><h2>${subcat}</h2>`;
+  for(const s of SPECIES.filter(x=>x.cat===catId && x.subcat===subcat)){
+    h+=speciesRow(s, s.sci, sightingsFor(s.id).length || '');
+  }
+  app.innerHTML=h;
+}
+
+function speciesRow(s, subtitle, badge){
+  return `<button class="row" onclick="go('species','${s.id}')">
+    ${rowThumb(s)}
+    <span class="info"><div class="n">${s.name}</div><div class="s">${subtitle}</div></span>
+    ${badge?`<span class="badge">${badge}</span>`:''}
+    <span class="chev">›</span>
+  </button>`;
 }
 
 function rowThumb(s){
   const file = s.images && s.images.primary && s.images.primary.file;
   if(file) return `<div class="thumb"><img src="${file}" alt="" loading="lazy"></div>`;
-  return `<div class="thumb placeholder">🖼</div>`;
+  return `<div class="thumb placeholder"></div>`;
 }
 
 function photoCredit(img){
@@ -233,9 +298,9 @@ function renderSpecies(id){
   const c=CATEGORIES.find(x=>x.id===s.cat);
   const mine=sightingsFor(id);
   const imgs=s.images||{};
-  let h=`<button class="back" onclick="go('category','${s.cat}')">‹ ${c.name}</button>
+  let h=`<button class="back" onclick="go('subcategory',{cat:'${s.cat}',subcat:'${s.subcat}'})">‹ ${s.subcat}</button>
     <div class="hero"><div><div class="n">${s.name}</div><div class="s">${s.sci}</div></div></div>
-    <div><span class="pill">${c.emoji} ${c.name}</span>${mine.length?`<span class="pill">✓ Seen ${mine.length}×</span>`:''}</div>`;
+    <div><span class="pill">${c.name} · ${s.subcat}</span>${mine.length?`<span class="pill">Seen ${mine.length}×</span>`:''}</div>`;
 
   if(imgs.primary || imgs.secondary){
     h+=`<div class="photo-row">
@@ -258,7 +323,7 @@ function renderSpecies(id){
     </div>`;
   }
 
-  h+=`<button class="btn" onclick="go('log','${id}')">➕ Log a sighting of this</button>
+  h+=`<button class="btn" onclick="go('log','${id}')">Log a sighting of this</button>
     <h2>My sightings</h2>`;
   if(!mine.length){
     h+='<p class="empty">You haven’t logged this one yet.</p>';
@@ -271,7 +336,7 @@ function renderSpecies(id){
 function sightingCard(g, showName){
   const s=speciesById[g.speciesId];
   const d=new Date(g.date);
-  const loc = g.lat!=null ? `📍 ${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : '📍 no location';
+  const loc = g.lat!=null ? `${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : 'No location';
   const maplink = g.lat!=null ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
   return `<div class="sighting">
     <div class="meta">
@@ -291,12 +356,15 @@ function renderLog(preId){
   draft={lat:null,lng:null,acc:null,photo:null};
   const opts=SPECIES.map(s=>`<option value="${s.id}" ${preId===s.id?'selected':''}>${s.name} — ${s.sci}</option>`).join('');
   app.innerHTML=`<h2>Log a sighting</h2>
+    <label>Search species</label>
+    <input type="search" class="search" id="log-search" placeholder="Type a common or scientific name…" oninput="onLogSearch(this.value)" autocomplete="off">
+    <div id="log-search-results"></div>
     <label>Species</label>
     <select id="f-species">${opts}</select>
     <label>Location</label>
     <div class="gps">
       <div class="val" id="gps-val">Not captured yet</div>
-      <button class="btn" style="width:auto;margin:0;padding:12px 16px" onclick="grabGPS()">📍 Get GPS</button>
+      <button class="btn" style="width:auto;margin:0;padding:12px 16px" onclick="grabGPS()">Get GPS</button>
     </div>
     <small class="note">GPS works offline — the map link needs signal, but the coordinates are saved either way.</small>
     <label>Date &amp; time</label>
@@ -309,6 +377,22 @@ function renderLog(preId){
   const dt=new Date(); dt.setMinutes(dt.getMinutes()-dt.getTimezoneOffset());
   document.getElementById('f-date').value=dt.toISOString().slice(0,16);
 }
+function onLogSearch(q){
+  const el=document.getElementById('log-search-results');
+  const needle=q.trim();
+  if(!needle){ el.innerHTML=''; return; }
+  const matches=speciesSearchMatches(needle).slice(0,8);
+  if(!matches.length){ el.innerHTML='<div class="search-result hint">No matches</div>'; return; }
+  el.innerHTML=matches.map(s=>
+    `<button type="button" class="search-result" onclick="pickLogSpecies('${s.id}')">
+      <span class="n">${s.name}</span><span class="s">${s.sci}</span>
+    </button>`).join('');
+}
+function pickLogSpecies(id){
+  document.getElementById('f-species').value=id;
+  document.getElementById('log-search').value='';
+  document.getElementById('log-search-results').innerHTML='';
+}
 function grabGPS(){
   const el=document.getElementById('gps-val');
   el.textContent='Locating…';
@@ -316,7 +400,7 @@ function grabGPS(){
   navigator.geolocation.getCurrentPosition(p=>{
     draft.lat=p.coords.latitude; draft.lng=p.coords.longitude; draft.acc=p.coords.accuracy;
     el.className='val ok';
-    el.textContent=`📍 ${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)} (±${Math.round(draft.acc)}m)`;
+    el.textContent=`${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)} (±${Math.round(draft.acc)}m)`;
   }, err=>{ el.textContent='Could not get location: '+err.message; }, {enableHighAccuracy:true, timeout:15000, maximumAge:0});
 }
 function grabPhoto(e){
@@ -343,7 +427,7 @@ function saveSighting(){
   const arr=loadSightings();
   arr.push({id:'s'+Date.now(), speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
   saveSightings(arr);
-  toast('Sighting saved ✓');
+  toast('Sighting saved');
   go('species', sp);
 }
 function delSighting(id){
@@ -358,18 +442,14 @@ function renderDex(){
   const seen=[...new Set(all.map(s=>s.speciesId))];
   let h=`<h2>My sightings</h2>`;
   if(!all.length){
-    h+=`<div class="empty"><span class="big">🗺️</span>No sightings yet.<br>Head to the Guide or tap <b>Log</b> to record your first one.</div>`;
+    h+=`<div class="empty">No sightings yet.<br>Head to the Guide or tap <b>Log</b> to record your first one.</div>`;
     app.innerHTML=h; return;
   }
   h+=`<div style="margin-bottom:14px"><span class="pill">${seen.length} species</span><span class="pill">${all.length} sightings</span></div>`;
   h+='<h2>Species seen</h2>';
   for(const id of seen){
     const s=speciesById[id]; const list=sightingsFor(id); const last=new Date(list[0].date);
-    h+=`<button class="row" onclick="go('species','${id}')">
-      ${rowThumb(s)}
-      <span class="info"><div class="n">${s.name}</div><div class="s">Last seen ${last.toLocaleDateString()}</div></span>
-      <span class="badge">${list.length}</span><span class="chev">›</span>
-    </button>`;
+    h+=speciesRow(s, 'Last seen '+last.toLocaleDateString(), list.length);
   }
   h+='<h2>Recent log</h2>';
   for(const g of all.slice(0,20)) h+=sightingCard(g,true);
@@ -380,7 +460,7 @@ function renderSettings(){
   app.innerHTML=`<button class="back" onclick="go('guide')">‹ Back</button>
     <h2>Settings &amp; backup</h2>
     <p class="blurb">Your sightings are stored on this device. Export a backup regularly, and to move to a new phone.</p>
-    <button class="btn" onclick="exportData()">⬇︎ Export backup (.json)</button>
+    <button class="btn" onclick="exportData()">Export backup (.json)</button>
     <label>Import a backup</label>
     <input type="file" accept="application/json" id="imp" onchange="importData(event)">
     <button class="btn ghost" onclick="wipe()" style="margin-top:24px;color:var(--danger)">Erase all sightings</button>
@@ -412,7 +492,7 @@ function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg
 
 app.innerHTML='<p class="empty">Loading species guide…</p>';
 loadSpeciesData().then(render).catch(err=>{
-  app.innerHTML=`<div class="empty"><span class="big">⚠️</span>Couldn't load species.json.<br>
+  app.innerHTML=`<div class="empty">Couldn't load species.json.<br>
     <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/wildlog.html</small></div>`;
 });
 </script>
