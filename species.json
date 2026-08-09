@@ -6970,19 +6970,14 @@
     },
     "description": "A tiny, secretive insectivore rather than a rodent, with a long pointed snout, velvety greyish-brown fur and small eyes, closely tied to reedbeds, marshes and vegetation fringing water. Almost never seen in the open, being mostly nocturnal and active in dense cover, and detected more often by its musky scent or high-pitched squeaks than by sight. About 6-8cm in body length, with a tail nearly as long again.",
     "images": {
-      "primary": {
-        "license": "CC BY-SA 3.0",
-        "creator": "Chermundy",
-        "source": "https://commons.wikimedia.org/wiki/File:Swamp_Musk_Shrew_area.png",
-        "publisher": "Wikimedia Commons",
-        "file": "images/swamp-musk-shrew/primary.jpg"
-      },
       "map": {
         "file": "images/swamp-musk-shrew/map.png",
         "occurrence_count": 188
       }
     },
-    "flags": []
+    "flags": [
+      "no licensed photo found (Wikipedia or GBIF)"
+    ]
   },
   {
     "id": "short-snouted-sengi-elephant-shrew",

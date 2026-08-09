@@ -43,6 +43,12 @@
     border:1px solid var(--line); border-radius:14px; margin-bottom:10px; cursor:pointer; width:100%; text-align:left; color:inherit;
   }
   .row:active{background:var(--card2)}
+  .row .thumb{
+    width:40px; height:40px; border-radius:9px; overflow:hidden; flex-shrink:0;
+    background:var(--card2); display:flex; align-items:center; justify-content:center;
+  }
+  .row .thumb img{width:100%; height:100%; object-fit:cover; transform:scale(2); transform-origin:center; display:block}
+  .row .thumb.placeholder{color:var(--muted); font-size:16px; opacity:.6}
   .row .info{flex:1; min-width:0}
   .row .info .n{font-weight:600}
   .row .info .s{font-size:12.5px; color:var(--muted); font-style:italic}
@@ -189,12 +195,19 @@ function renderCategory(catId){
   for(const s of SPECIES.filter(x=>x.cat===catId)){
     const count=sightingsFor(s.id).length;
     h+=`<button class="row" onclick="go('species','${s.id}')">
+      ${rowThumb(s)}
       <span class="info"><div class="n">${s.name}</div><div class="s">${s.sci}</div></span>
       ${count?`<span class="badge">✓ ${count}</span>`:''}
       <span class="chev">›</span>
     </button>`;
   }
   app.innerHTML=h;
+}
+
+function rowThumb(s){
+  const file = s.images && s.images.primary && s.images.primary.file;
+  if(file) return `<div class="thumb"><img src="${file}" alt="" loading="lazy"></div>`;
+  return `<div class="thumb placeholder">🖼</div>`;
 }
 
 function photoCredit(img){
@@ -353,6 +366,7 @@ function renderDex(){
   for(const id of seen){
     const s=speciesById[id]; const list=sightingsFor(id); const last=new Date(list[0].date);
     h+=`<button class="row" onclick="go('species','${id}')">
+      ${rowThumb(s)}
       <span class="info"><div class="n">${s.name}</div><div class="s">Last seen ${last.toLocaleDateString()}</div></span>
       <span class="badge">${list.length}</span><span class="chev">›</span>
     </button>`;

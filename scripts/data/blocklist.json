@@ -2,5 +2,8 @@
   "_comment": "GBIF media identifiers (photo URLs) to never use, found during manual review. Correctly identified to the species but a bad choice as an ID photo (e.g. the animal is barely visible / not the subject) -- there is no metadata signal that would exclude these automatically.",
   "https://inaturalist-open-data.s3.amazonaws.com/photos/604457254/original.jpg": "leopard primary candidate -- shows a person pointing from a safari vehicle, not the leopard",
   "http://houses.dicombe.com/gbifpictures/INBAC/AvifaunaQuicama/Birds_QNP-26.jpg": "dark-capped bulbul primary candidate -- dead link, host no longer serves the image",
-  "https://inaturalist-open-data.s3.amazonaws.com/photos/618922880/original.jpg": "mountain reedbuck female candidate -- shows an empty grassy hillside, no animal visible"
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/618922880/original.jpg": "mountain reedbuck female candidate -- shows an empty grassy hillside, no animal visible",
+  "https://commons.wikimedia.org/wiki/File:Swamp_Musk_Shrew_area.png": "swamp musk shrew's Wikipedia lead image is a distribution map, not a photo",
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/509214210/original.jpg": "swamp musk shrew's only GBIF photo record -- shows the animal dead/predated on barbed wire",
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/509214261/original.jpg": "swamp musk shrew's only GBIF photo record (second image, same observation) -- same dead/predated animal"
 }

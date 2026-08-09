@@ -612,6 +612,10 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
     # roles) so a failed download doesn't leave "primary" claimed-but-empty
     # and short-circuit the GBIF fallback paths below.
     wiki = fetch_wikipedia_photo(sci_clean, common)
+    if wiki and wiki["source"] in blocklist:
+        # not every species article's lead image is actually a photo -- e.g.
+        # some obscure species only have a distribution-map lead image
+        wiki = None
     if wiki:
         wiki_bytes = download_bytes(wiki["url"])
         wiki_dest = IMAGES_DIR / sid / "primary.jpg"
