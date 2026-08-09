@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Build species.json + images/ for WildLog from species.csv, using only the
-public GBIF API (api.gbif.org) for taxon matching, photos, and occurrence
-coordinates for distribution maps.
+"""Build species.json + images/ for WildLog from species.csv, using the
+public GBIF API (api.gbif.org) for taxon matching and occurrence coordinates
+(distribution maps, spoor/droppings), and Wikipedia/Wikimedia Commons as the
+primary photo source (GBIF/iNaturalist occurrence photos as fallback, and
+for the dimorphic male/female pair) -- GBIF occurrence photos include things
+like roadkill and hunting-trophy shots with no metadata flagging them as
+such, whereas a Wikipedia species article's lead image is community-curated
+specifically to be a clear, live, well-composed reference photo.
 
 Usage:
     .venv/bin/python scripts/build_species.py --limit 20
@@ -21,6 +26,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 from io import BytesIO
 from pathlib import Path
 
@@ -32,6 +38,7 @@ CSV_PATH = ROOT / "species.csv"
 IMAGES_DIR = ROOT / "images"
 OUT_PATH = ROOT / "species.json"
 CACHE_DIR = ROOT / "cache" / "gbif"
+WIKI_CACHE_DIR = ROOT / "cache" / "wiki"
 DATA_DIR = Path(__file__).resolve().parent / "data"
 DESCRIPTIONS_PATH = DATA_DIR / "descriptions.json"
 DIMORPHIC_PATH = DATA_DIR / "dimorphic.json"
@@ -40,6 +47,9 @@ BLOCKLIST_PATH = DATA_DIR / "blocklist.json"
 NAME_CORRECTIONS_PATH = DATA_DIR / "name_corrections.json"
 
 GBIF_API = "https://api.gbif.org/v1"
+WIKIPEDIA_SUMMARY_API = "https://en.wikipedia.org/api/rest_v1/page/summary"
+WIKIPEDIA_ACTION_API = "https://en.wikipedia.org/w/api.php"
+COMMONS_ACTION_API = "https://commons.wikimedia.org/w/api.php"
 USER_AGENT = "WildLog-hobby-app/0.1 (personal, non-commercial; contact: boazbrunsting@gmail.com)"
 MIN_REQUEST_INTERVAL = 0.4  # seconds, be polite to GBIF
 MAX_IMAGE_DIM = 480
@@ -64,6 +74,7 @@ DROPPINGS_TEXT_SAFE_KEYWORDS = DROPPINGS_KEYWORDS
 DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
+WIKI_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 IMAGES_DIR.mkdir(parents=True, exist_ok=True)
 
 session = requests.Session()
@@ -77,10 +88,9 @@ def _cache_key(url, params):
     return hashlib.sha1(raw.encode()).hexdigest()
 
 
-def gbif_get(path, params=None, timeout=20):
-    url = f"{GBIF_API}{path}"
+def _cached_get_json(url, params, cache_dir, label, timeout=20):
     key = _cache_key(url, params)
-    cache_file = CACHE_DIR / f"{key}.json"
+    cache_file = cache_dir / f"{key}.json"
     if cache_file.exists():
         return json.loads(cache_file.read_text())
 
@@ -93,6 +103,8 @@ def gbif_get(path, params=None, timeout=20):
         try:
             resp = session.get(url, params=params, timeout=timeout)
             _last_request_t[0] = time.time()
+            if resp.status_code == 404:
+                return None
             if resp.status_code == 429 or resp.status_code >= 500:
                 time.sleep(1.5 * (attempt + 1))
                 continue
@@ -103,8 +115,16 @@ def gbif_get(path, params=None, timeout=20):
         except requests.RequestException as e:
             last_err = e
             time.sleep(1.0 * (attempt + 1))
-    print(f"    ! GBIF request failed after retries: {path} {params} ({last_err})", file=sys.stderr)
+    print(f"    ! {label} request failed after retries: {url} {params} ({last_err})", file=sys.stderr)
     return None
+
+
+def gbif_get(path, params=None, timeout=20):
+    return _cached_get_json(f"{GBIF_API}{path}", params, CACHE_DIR, "GBIF", timeout)
+
+
+def wiki_get(url, params=None, timeout=20):
+    return _cached_get_json(url, params, WIKI_CACHE_DIR, "Wikipedia/Commons", timeout)
 
 
 def download_bytes(url, max_bytes=8_000_000, timeout=20):
@@ -354,6 +374,102 @@ def build_credit(media, rec):
     }
 
 
+# ---------------------------------------------------------------- Wikipedia/Commons logic
+def _strip_html(s):
+    return re.sub(r"<[^>]+>", "", s or "").strip()
+
+
+def _wiki_file_title_from_url(url):
+    """Recover the Commons file title from an image URL, which may be a
+    /thumb/.../NNNpx-Name.jpg thumbnail rather than the original filename."""
+    last = url.split("?")[0].rstrip("/").split("/")[-1]
+    m = re.match(r"^\d+px-(.+)$", last)
+    if m:
+        last = m.group(1)
+    return urllib.parse.unquote(last)
+
+
+WIKI_LICENSE_OK_SUBSTRINGS = ["cc0", "cc by", "public domain", "creative commons", "pd-"]
+WIKI_LICENSE_BAD_SUBSTRINGS = ["all rights reserved", "copyrighted", "fair use", "non-free"]
+
+
+def wiki_license_is_open(license_short_name):
+    if not license_short_name:
+        return False
+    low = license_short_name.lower()
+    if any(p in low for p in WIKI_LICENSE_BAD_SUBSTRINGS):
+        return False
+    return any(p in low for p in WIKI_LICENSE_OK_SUBSTRINGS)
+
+
+def resolve_wikipedia_title(name):
+    """Fuzzy-resolves a name to its Wikipedia article title (handles typos,
+    redirects, and scientific-name-vs-common-name mismatches reasonably well)."""
+    data = wiki_get(WIKIPEDIA_ACTION_API, {
+        "action": "opensearch", "search": name, "limit": 1, "namespace": 0, "format": "json",
+    })
+    if data and len(data) > 1 and data[1]:
+        return data[1][0]
+    return None
+
+
+def commons_imageinfo(file_title, thumb_width=900):
+    # Wikipedia's "originalimage" can be a full-res upload tens of MB in
+    # size (wasteful bandwidth when we're resizing down to ~480px anyway,
+    # and can exceed download_bytes' size cap outright) -- request a
+    # properly-sized rendition via iiurlwidth instead of the original.
+    data = wiki_get(COMMONS_ACTION_API, {
+        "action": "query", "titles": f"File:{file_title}", "prop": "imageinfo",
+        "iiprop": "extmetadata|url", "iiurlwidth": thumb_width, "format": "json",
+    })
+    if not data:
+        return None
+    for page in data.get("query", {}).get("pages", {}).values():
+        infos = page.get("imageinfo")
+        if not infos:
+            continue
+        info = infos[0]
+        meta = info.get("extmetadata", {})
+        return {
+            "url": info.get("thumburl") or info.get("url"),
+            "descriptionurl": info.get("descriptionurl"),
+            "license": meta.get("LicenseShortName", {}).get("value"),
+            "artist": meta.get("Artist", {}).get("value"),
+        }
+    return None
+
+
+def fetch_wikipedia_photo(scientific_name, common_name):
+    """The species' Wikipedia article lead image, if the article exists and
+    the image is openly licensed (which in practice is essentially always,
+    since Wikipedia doesn't host non-free lead images). This is a much more
+    reliable "clear, live, centred" photo source than raw GBIF/iNaturalist
+    occurrence records, which include roadkill and hunting-trophy shots with
+    no metadata distinguishing them from a normal sighting photo."""
+    title = resolve_wikipedia_title(scientific_name) or resolve_wikipedia_title(common_name)
+    if not title:
+        return None
+    summary = wiki_get(f"{WIKIPEDIA_SUMMARY_API}/{urllib.parse.quote(title)}")
+    if not summary:
+        return None
+    img = summary.get("originalimage") or summary.get("thumbnail")
+    if not img or not img.get("source"):
+        return None
+    file_title = _wiki_file_title_from_url(img["source"])
+    info = commons_imageinfo(file_title)
+    if not info or not info.get("url"):
+        return None
+    if not wiki_license_is_open(info.get("license")):
+        return None
+    return {
+        "url": info["url"],
+        "license": info["license"],
+        "creator": _strip_html(info.get("artist")) or "Unknown",
+        "source": info.get("descriptionurl") or f"https://en.wikipedia.org/wiki/{urllib.parse.quote(title)}",
+        "publisher": "Wikimedia Commons",
+    }
+
+
 def fetch_map_points(taxon_key, limit=300):
     data = gbif_get("/occurrence/search", {
         "taxonKey": taxon_key,
@@ -487,19 +603,52 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
     is_dimorphic = sci_raw in dimorphic
 
     exclude = set(blocklist)
+
+    # Wikipedia first: a species article's lead image is community-curated
+    # to be a clear, live, well-composed reference photo, unlike raw GBIF
+    # occurrence photos which can be roadkill or a hunting trophy with
+    # nothing in the metadata to say so. Download it right away (rather than
+    # deferring to the batch download loop below, like the GBIF-sourced
+    # roles) so a failed download doesn't leave "primary" claimed-but-empty
+    # and short-circuit the GBIF fallback paths below.
+    wiki = fetch_wikipedia_photo(sci_clean, common)
+    if wiki:
+        wiki_bytes = download_bytes(wiki["url"])
+        wiki_dest = IMAGES_DIR / sid / "primary.jpg"
+        if wiki_bytes and save_thumbnail(wiki_bytes, wiki_dest):
+            images["primary"] = {"license": wiki["license"], "creator": wiki["creator"],
+                                  "source": wiki["source"], "publisher": wiki["publisher"],
+                                  "file": str(wiki_dest.relative_to(ROOT))}
+            exclude.add(wiki["url"])
+        else:
+            flags.append("Wikipedia photo found but failed to download; fell back to GBIF")
+
     if is_dimorphic:
-        male = fetch_photo_role(taxon_key, sex="Male")
-        female = fetch_photo_role(taxon_key, sex="Female")
-        if male:
-            images["primary"] = {**build_credit(male["media"], male["record"]),
-                                  "sex": "male", "note": dimorphic[sci_raw]}
-            role_sources["primary"] = male["media"]["identifier"]
-            exclude.add(male["media"]["identifier"])
-        if female and (not male or female["media"]["identifier"] != male["media"]["identifier"]):
-            images["secondary"] = {**build_credit(female["media"], female["record"]),
-                                    "sex": "female", "note": dimorphic[sci_raw]}
-            role_sources["secondary"] = female["media"]["identifier"]
-            exclude.add(female["media"]["identifier"])
+        male = fetch_photo_role(taxon_key, sex="Male", exclude_identifiers=exclude)
+        female = fetch_photo_role(taxon_key, sex="Female", exclude_identifiers=exclude)
+        if "primary" not in images:
+            if male:
+                images["primary"] = {**build_credit(male["media"], male["record"]),
+                                      "sex": "male", "note": dimorphic[sci_raw]}
+                role_sources["primary"] = male["media"]["identifier"]
+                exclude.add(male["media"]["identifier"])
+            if female and (not male or female["media"]["identifier"] != male["media"]["identifier"]):
+                images["secondary"] = {**build_credit(female["media"], female["record"]),
+                                        "sex": "female", "note": dimorphic[sci_raw]}
+                role_sources["secondary"] = female["media"]["identifier"]
+                exclude.add(female["media"]["identifier"])
+        else:
+            # primary already covered by Wikipedia's single lead photo --
+            # use whichever GBIF sex-tagged shot is available as a
+            # contrasting second photo (prefer female, since a wiki lead
+            # image typically already leans toward showing the male when a
+            # species is strongly dimorphic)
+            chosen, chosen_sex = (female, "female") if female else (male, "male") if male else (None, None)
+            if chosen:
+                images["secondary"] = {**build_credit(chosen["media"], chosen["record"]),
+                                        "sex": chosen_sex, "note": dimorphic[sci_raw]}
+                role_sources["secondary"] = chosen["media"]["identifier"]
+                exclude.add(chosen["media"]["identifier"])
 
     if "primary" not in images:
         generic = fetch_photo_role(taxon_key, exclude_identifiers=exclude)
@@ -509,7 +658,7 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
             exclude.add(generic["media"]["identifier"])
 
     if "primary" not in images:
-        flags.append("no licensed photo found on GBIF")
+        flags.append("no licensed photo found (Wikipedia or GBIF)")
 
     # Restricted to mammals: manual review found this reliable for mammals
     # (every mammal spoor/droppings photo checked was genuinely a track/scat

@@ -1,5 +1,6 @@
 {
   "_comment": "GBIF media identifiers (photo URLs) to never use, found during manual review. Correctly identified to the species but a bad choice as an ID photo (e.g. the animal is barely visible / not the subject) -- there is no metadata signal that would exclude these automatically.",
   "https://inaturalist-open-data.s3.amazonaws.com/photos/604457254/original.jpg": "leopard primary candidate -- shows a person pointing from a safari vehicle, not the leopard",
-  "http://houses.dicombe.com/gbifpictures/INBAC/AvifaunaQuicama/Birds_QNP-26.jpg": "dark-capped bulbul primary candidate -- dead link, host no longer serves the image"
+  "http://houses.dicombe.com/gbifpictures/INBAC/AvifaunaQuicama/Birds_QNP-26.jpg": "dark-capped bulbul primary candidate -- dead link, host no longer serves the image",
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/618922880/original.jpg": "mountain reedbuck female candidate -- shows an empty grassy hillside, no animal visible"
 }
