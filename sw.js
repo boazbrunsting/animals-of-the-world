@@ -13,7 +13,7 @@
  * Bump CACHE_VERSION on any deploy that changes cached files; old-versioned
  * caches are removed on activate.
  */
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const PHOTO_CACHE = `wildlog-photos-${CACHE_VERSION}`;
 
