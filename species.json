@@ -1199,6 +1199,18 @@
           "file": "images/barn-swallow-european-swallow/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Sunbirds & other small passerines",
+        "common_name": "Barn Swallow",
+        "note": "Most barn swallows in India are winter visitors; some breed in the Himalaya.",
+        "note_source": "https://en.wikipedia.org/wiki/Barn_swallow",
+        "map": {
+          "file": "images/barn-swallow-european-swallow/map-india.webp",
+          "occurrence_count": 262605,
+          "inat_observations": 2630,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -1306,6 +1318,18 @@
         "map": {
           "file": "images/bearded-vulture-lammergeier/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Raptors",
+        "common_name": "Bearded Vulture",
+        "note": "In India it lives only in the high Himalaya, where it is often seen gliding along slopes in places like Ladakh and Spiti.",
+        "note_source": "https://en.wikipedia.org/wiki/Bearded_vulture",
+        "map": {
+          "file": "images/bearded-vulture-lammergeier/map-india.webp",
+          "occurrence_count": 6819,
+          "inat_observations": 218,
+          "inat_hidden": 0
         }
       }
     }
@@ -1488,6 +1512,17 @@
           "file": "images/black-kite/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Raptors",
+        "note": "One of the most common birds of prey in Indian towns, often circling in numbers over markets and rubbish dumps.",
+        "note_source": "https://en.wikipedia.org/wiki/Black_kite",
+        "map": {
+          "file": "images/black-kite/map-india.webp",
+          "occurrence_count": 768160,
+          "inat_observations": 11143,
+          "inat_hidden": 3
+        }
       }
     }
   },
@@ -1633,6 +1668,15 @@
         "map": {
           "file": "images/black-crowned-night-heron/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/black-crowned-night-heron/map-india.webp",
+          "occurrence_count": 123428,
+          "inat_observations": 2889,
+          "inat_hidden": 0
         }
       }
     }
@@ -3005,6 +3049,17 @@
           "file": "images/common-greenshank/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Waders",
+        "note": "In India it is a winter visitor to marshes, lake shores and mudflats.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_greenshank",
+        "map": {
+          "file": "images/common-greenshank/map-india.webp",
+          "occurrence_count": 68230,
+          "inat_observations": 1856,
+          "inat_hidden": 1
+        }
       }
     }
   },
@@ -3077,6 +3132,16 @@
           "file": "images/common-moorhen/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Other",
+        "common_name": "Eurasian Moorhen",
+        "map": {
+          "file": "images/common-moorhen/map-india.webp",
+          "occurrence_count": 164746,
+          "inat_observations": 3520,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -3112,6 +3177,17 @@
         "map": {
           "file": "images/common-myna/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Other large/medium passerines",
+        "note": "The Common Myna is at home in India: this is where it comes from, and people have taken it to other parts of the world, southern Africa included.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_myna",
+        "map": {
+          "file": "images/common-myna/map-india.webp",
+          "occurrence_count": 1232228,
+          "inat_observations": 12694,
+          "inat_hidden": 0
         }
       }
     }
@@ -3230,6 +3306,17 @@
         "map": {
           "file": "images/common-sandpiper/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Waders",
+        "note": "In India it is a winter visitor to the edges of all kinds of water; some breed along Himalayan streams.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_sandpiper",
+        "map": {
+          "file": "images/common-sandpiper/map-india.webp",
+          "occurrence_count": 206444,
+          "inat_observations": 3140,
+          "inat_hidden": 0
         }
       }
     }
@@ -4101,6 +4188,15 @@
           "file": "images/great-egret/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/great-egret/map-india.webp",
+          "occurrence_count": 238116,
+          "inat_observations": 4301,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -4173,6 +4269,17 @@
           "file": "images/great-white-pelican/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Other",
+        "note": "In India it is mostly a winter visitor to large lakes, mainly in the north and west.",
+        "note_source": "https://en.wikipedia.org/wiki/Great_white_pelican",
+        "map": {
+          "file": "images/great-white-pelican/map-india.webp",
+          "occurrence_count": 13372,
+          "inat_observations": 460,
+          "inat_hidden": 3
+        }
       }
     }
   },
@@ -4208,6 +4315,15 @@
         "map": {
           "file": "images/greater-flamingo/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Other",
+        "map": {
+          "file": "images/greater-flamingo/map-india.webp",
+          "occurrence_count": 31561,
+          "inat_observations": 1488,
+          "inat_hidden": 9
         }
       }
     }
@@ -4425,6 +4541,16 @@
           "file": "images/green-backed-heron-striated-heron/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "common_name": "Striated Heron",
+        "map": {
+          "file": "images/green-backed-heron-striated-heron/map-india.webp",
+          "occurrence_count": 118,
+          "inat_observations": 1057,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -4578,6 +4704,15 @@
         "map": {
           "file": "images/grey-heron/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/grey-heron/map-india.webp",
+          "occurrence_count": 267180,
+          "inat_observations": 6184,
+          "inat_hidden": 2
         }
       }
     }
@@ -4905,6 +5040,18 @@
           "file": "images/jacobin-cuckoo/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Pigeons, parrots & cuckoos",
+        "common_name": "Pied Cuckoo",
+        "note": "In much of India this cuckoo arrives just before the rains and is a traditional sign of the coming monsoon.",
+        "note_source": "https://en.wikipedia.org/wiki/Jacobin_cuckoo",
+        "map": {
+          "file": "images/jacobin-cuckoo/map-india.webp",
+          "occurrence_count": 76690,
+          "inat_observations": 1837,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -5022,6 +5169,15 @@
         "map": {
           "file": "images/knob-billed-duck/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Waterfowl",
+        "map": {
+          "file": "images/knob-billed-duck/map-india.webp",
+          "occurrence_count": 46151,
+          "inat_observations": 1057,
+          "inat_hidden": 0
         }
       }
     }
@@ -5311,6 +5467,18 @@
           "file": "images/egyptian-vulture/map.png",
           "occurrence_count": 68
         }
+      },
+      "india": {
+        "subcategory": "Raptors",
+        "note": "Birds that breed in India are slightly smaller and have a pale or yellowish bill. Those that arrive from the north-west have a dark grey tip to it.",
+        "note_source": "https://en.wikipedia.org/wiki/Egyptian_vulture",
+        "map": {
+          "file": "images/egyptian-vulture/map-india.webp",
+          "occurrence_count": 34025,
+          "inat_observations": 1086,
+          "inat_hidden": 1086,
+          "approximate": true
+        }
       }
     }
   },
@@ -5506,6 +5674,16 @@
           "file": "images/little-grebe-dabchick/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Other",
+        "common_name": "Little Grebe",
+        "map": {
+          "file": "images/little-grebe-dabchick/map-india.webp",
+          "occurrence_count": 197403,
+          "inat_observations": 3754,
+          "inat_hidden": 1
+        }
       }
     }
   },
@@ -5541,6 +5719,15 @@
         "map": {
           "file": "images/little-swift/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Other",
+        "map": {
+          "file": "images/little-swift/map-india.webp",
+          "occurrence_count": 201510,
+          "inat_observations": 1199,
+          "inat_hidden": 0
         }
       }
     }
@@ -6459,6 +6646,17 @@
         "map": {
           "file": "images/pied-kingfisher/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Kingfishers, bee-eaters & rollers",
+        "note": "In India it lives mainly along slow rivers, lakes and ponds of the plains. On fast Himalayan rivers it is replaced by the larger, shaggy-crested Crested Kingfisher.",
+        "note_source": "https://en.wikipedia.org/wiki/Pied_kingfisher",
+        "map": {
+          "file": "images/pied-kingfisher/map-india.webp",
+          "occurrence_count": 146882,
+          "inat_observations": 2871,
+          "inat_hidden": 0
         }
       }
     }
@@ -8762,6 +8960,18 @@
           "file": "images/western-osprey/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Raptors",
+        "common_name": "Osprey",
+        "note": "In India it is a winter visitor to rivers, large lakes and the coast.",
+        "note_source": "https://en.wikipedia.org/wiki/Osprey",
+        "map": {
+          "file": "images/western-osprey/map-india.webp",
+          "occurrence_count": 37616,
+          "inat_observations": 984,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -8798,6 +9008,17 @@
           "file": "images/western-yellow-wagtail/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Larks, pipits & wagtails",
+        "note": "In India it is a winter visitor to wet meadows and the edges of water.",
+        "note_source": "https://en.wikipedia.org/wiki/Western_yellow_wagtail",
+        "map": {
+          "file": "images/western-yellow-wagtail/map-india.webp",
+          "occurrence_count": 93211,
+          "inat_observations": 3079,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -8833,6 +9054,15 @@
         "map": {
           "file": "images/whiskered-tern/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/whiskered-tern/map-india.webp",
+          "occurrence_count": 80201,
+          "inat_observations": 2788,
+          "inat_hidden": 4
         }
       }
     }
@@ -9432,6 +9662,15 @@
           "file": "images/zitting-cisticola/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Sunbirds & other small passerines",
+        "map": {
+          "file": "images/zitting-cisticola/map-india.webp",
+          "occurrence_count": 100287,
+          "inat_observations": 1395,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -9950,6 +10189,16 @@
         "map": {
           "file": "images/house-rat/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "common_name": "Black Rat",
+        "map": {
+          "file": "images/house-rat/map-india.webp",
+          "occurrence_count": 278,
+          "inat_observations": 800,
+          "inat_hidden": 18
         }
       }
     }
@@ -11178,6 +11427,17 @@
           "file": "images/caracal/map.png",
           "occurrence_count": 300
         }
+      },
+      "india": {
+        "subcategory": "Cats",
+        "note": "Very rare in India, where perhaps fewer than a hundred remain, in dry scrub and ravines of Rajasthan and Gujarat.",
+        "note_source": "https://en.wikipedia.org/wiki/Caracal",
+        "map": {
+          "file": "images/caracal/map-india.webp",
+          "occurrence_count": 1,
+          "inat_observations": 1814,
+          "inat_hidden": 0
+        }
       }
     }
   },
@@ -11231,6 +11491,18 @@
         "map": {
           "file": "images/african-wild-cat/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Cats",
+        "common_name": "Asiatic Wildcat",
+        "note": "The wildcat of north-western India looks different from the African one: pale sandy, with many small dark spots instead of faint stripes, and a thin tail with a few rings and a black tip. It lives in the dry scrub and desert of Rajasthan and Gujarat.",
+        "note_source": "https://en.wikipedia.org/wiki/African_wildcat",
+        "map": {
+          "file": "images/african-wild-cat/map-india.webp",
+          "occurrence_count": 33,
+          "inat_observations": 2889,
+          "inat_hidden": 48
         }
       }
     }
@@ -15333,5 +15605,3703 @@
     "description": "A pencil-thin, bright grass-green snake with a long, sharply pointed snout and a thin white line along each side of the belly. Its large eyes have sideways pupils, a good mark of a vine snake. Active by day in bushes, hedges and trees, where it sways and holds still like a twig while hunting lizards and frogs. Lives in the drier lowlands of the peninsula, including villages and parks. Mildly venomous: a bite can cause pain, swelling and numbness for a few days. Can pass 1.5m in length.",
     "description_source": "https://en.wikipedia.org/wiki/Ahaetulla_oxyrhyncha",
     "venomous": "mild"
+  },
+  {
+    "id": "jungle-babbler",
+    "category": "birds",
+    "common_name": "Jungle Babbler",
+    "scientific_name": "Argya striata",
+    "gbif": {
+      "taxon_key": 11013964,
+      "match_type": "EXACT",
+      "matched_name": "Argya striata (Dumont, 1823)",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dr. Raju Kasambe",
+        "source": "https://commons.wikimedia.org/wiki/File:Jungle_Babbler_Turdoides_striata_by_Dr._Raju_Kasambe_DSCN7472_(10).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/jungle-babbler/primary.webp"
+      },
+      "thumb": {
+        "file": "images/jungle-babbler/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/jungle-babbler/map-india.webp",
+          "occurrence_count": 439123,
+          "inat_observations": 7108,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A scruffy brownish-grey bird that is nearly always in a noisy party of six to ten, hopping about under trees and gardens and turning over leaves. The bill is yellow, the eye pale, and the dark patch between bill and eye gives it a cross expression. Best told from the Yellow-billed Babbler by the crown, which is no paler than the back. About 25cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Jungle_babbler"
+  },
+  {
+    "id": "yellow-billed-babbler",
+    "category": "birds",
+    "common_name": "Yellow-billed Babbler",
+    "scientific_name": "Argya affinis",
+    "gbif": {
+      "taxon_key": 10947797,
+      "match_type": "EXACT",
+      "matched_name": "Argya affinis (Jerdon, 1845)",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow-billed_babbler_(Argya_affinis_taprobanus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/yellow-billed-babbler/primary.webp"
+      },
+      "thumb": {
+        "file": "images/yellow-billed-babbler/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/yellow-billed-babbler/map-india.webp",
+          "occurrence_count": 262870,
+          "inat_observations": 3419,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A garden babbler of southern India that moves in chattering groups. Grey-brown above with a grey, mottled throat and a pale belly, a yellow bill and a bluish-white eye. In most of its range the whitish crown stands out against the darker back, which the Jungle Babbler never shows; in the far south the crown is greyer. The calls are thinner and more squeaky. About 23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow-billed_babbler"
+  },
+  {
+    "id": "large-grey-babbler",
+    "category": "birds",
+    "common_name": "Large Grey Babbler",
+    "scientific_name": "Argya malcolmi",
+    "gbif": {
+      "taxon_key": 9936400,
+      "match_type": "EXACT",
+      "matched_name": "Argya malcolmi (Sykes, 1832)",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Large_grey_babbler_(Turdoides_malcolmi).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/large-grey-babbler/primary.webp"
+      },
+      "thumb": {
+        "file": "images/large-grey-babbler/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/large-grey-babbler/map-india.webp",
+          "occurrence_count": 124979,
+          "inat_observations": 1708,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, long-tailed babbler of dry scrub and open farmland. The body is grey-brown, the forehead grey with fine white streaks, the eye yellow. As it flutters off low over the ground, the white outer tail feathers show clearly, which sets it apart from other babblers. The loud, nasal, complaining call often gives a group away. About 28cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Large_grey_babbler"
+  },
+  {
+    "id": "puff-throated-babbler",
+    "category": "birds",
+    "common_name": "Puff-throated Babbler",
+    "scientific_name": "Pellorneum ruficeps",
+    "gbif": {
+      "taxon_key": 2493248,
+      "match_type": "EXACT",
+      "matched_name": "Pellorneum ruficeps Swainson, 1832",
+      "rank": "SPECIES",
+      "family": "Pellorneidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Pellorneum_ruficeps_-_Khao_Yai.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/puff-throated-babbler/primary.webp"
+      },
+      "thumb": {
+        "file": "images/puff-throated-babbler/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/puff-throated-babbler/map-india.webp",
+          "occurrence_count": 83397,
+          "inat_observations": 1097,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small forest-floor babbler that creeps through leaf litter and is heard more than seen. Look for the chestnut cap, long buff eyebrow and white underparts with heavy brown streaks; the white throat is sometimes puffed out. The clear whistled song, often written as \"pretty sweet\", carries far through the undergrowth. About 15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Puff-throated_babbler"
+  },
+  {
+    "id": "yellow-eyed-babbler",
+    "category": "birds",
+    "common_name": "Yellow-eyed Babbler",
+    "scientific_name": "Chrysomma sinense",
+    "gbif": {
+      "taxon_key": 5231393,
+      "match_type": "EXACT",
+      "matched_name": "Chrysomma sinense (Gmelin, 1789)",
+      "rank": "SPECIES",
+      "family": "Sylviidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow-eyed_babbler_(Chrysomma_sinense)_Photograph_by_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/yellow-eyed-babbler/primary.webp"
+      },
+      "thumb": {
+        "file": "images/yellow-eyed-babbler/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/yellow-eyed-babbler/map-india.webp",
+          "occurrence_count": 66782,
+          "inat_observations": 1096,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A long-tailed brown bird of tall grass and thorny scrub. The orange-yellow ring around the eye is the thing to look for, together with a white patch in front of the eye, a white throat and breast, a stout black bill and cinnamon wings. Small groups work through the grass, now and then climbing up a stem to sing. About 18cm, half of it tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow-eyed_babbler"
+  },
+  {
+    "id": "rufous-sibia",
+    "category": "birds",
+    "common_name": "Rufous Sibia",
+    "scientific_name": "Heterophasia capistrata",
+    "gbif": {
+      "taxon_key": 2493392,
+      "match_type": "EXACT",
+      "matched_name": "Heterophasia capistrata (Vigors, 1831)",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Rufous_sibia_(Heterophasia_capistrata_nigriceps)_Phulchowki.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rufous-sibia/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rufous-sibia/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/rufous-sibia/map-india.webp",
+          "occurrence_count": 38036,
+          "inat_observations": 848,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A lively orange-brown bird of Himalayan forest, with a neat black cap that it often raises into a crest. The tail is long, with a dark band near the tip, and the wings show grey and black. Pairs and small groups search mossy branches for insects and berries, and the clear, ringing song is one of the common sounds of the hills. About 21cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rufous_sibia"
+  },
+  {
+    "id": "nilgiri-laughingthrush",
+    "category": "birds",
+    "common_name": "Nilgiri Laughingthrush",
+    "scientific_name": "Montecincla cachinnans",
+    "gbif": {
+      "taxon_key": 9404787,
+      "match_type": "EXACT",
+      "matched_name": "Montecincla cachinnans (Jerdon, 1839)",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sidharth Srinivasan",
+        "source": "https://commons.wikimedia.org/wiki/File:NilgiriLaughingthursh_Kothagiri.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilgiri-laughingthrush/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilgiri-laughingthrush/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/nilgiri-laughingthrush/map-india.webp",
+          "occurrence_count": 2934,
+          "inat_observations": 104,
+          "inat_hidden": 104,
+          "approximate": true
+        }
+      }
+    },
+    "description": "Found only in the high hills of the Nilgiris and nearby Wayanad, in forest above about 1,200m. Olive-brown above and rufous below, with a broad white eyebrow edged in black and a black throat. Small parties keep low in thick cover, but their loud, laughing calls make them easy to find. About 24cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nilgiri_laughingthrush"
+  },
+  {
+    "id": "fire-tailed-myzornis",
+    "category": "birds",
+    "common_name": "Fire-tailed Myzornis",
+    "scientific_name": "Myzornis pyrrhoura",
+    "gbif": {
+      "taxon_key": 2492938,
+      "match_type": "EXACT",
+      "matched_name": "Myzornis pyrrhoura Blyth, 1843",
+      "rank": "SPECIES",
+      "family": "Sylviidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Fire-tailed_Myzornis_Old_Silk_Route,_Sikkim,_India_17_April_2015.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/fire-tailed-myzornis/primary.webp"
+      },
+      "thumb": {
+        "file": "images/fire-tailed-myzornis/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/fire-tailed-myzornis/map-india.webp",
+          "occurrence_count": 1919,
+          "inat_observations": 74,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny, jewel-like bird of the eastern Himalaya. Bright green all over with a black mask, a streak of red in the black-and-white wing and red sides to the tail. The thin bill is slightly curved, for taking nectar as well as insects. Look for it at flowering rhododendrons and mossy trunks at high altitude. 11-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Fire-tailed_myzornis"
+  },
+  {
+    "id": "black-breasted-parrotbill",
+    "category": "birds",
+    "common_name": "Black-breasted Parrotbill",
+    "scientific_name": "Paradoxornis flavirostris",
+    "gbif": {
+      "taxon_key": 2493520,
+      "match_type": "EXACT",
+      "matched_name": "Paradoxornis flavirostris Gould, 1836",
+      "rank": "SPECIES",
+      "family": "Sylviidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Gadajignesh",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-breasted_parrotbill.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-breasted-parrotbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-breasted-parrotbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/black-breasted-parrotbill/map-india.webp",
+          "occurrence_count": 1397,
+          "inat_observations": 40,
+          "inat_hidden": 40,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A chunky brown bird with a very thick yellow bill, living in tall grass and reeds on the plains of the Brahmaputra. The black patches on the cheeks and throat run together into a broad black area on the upper breast, with plain rufous-buff below. The Spot-breasted Parrotbill has arrow-shaped spots there instead. Rare and local. About 19cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-breasted_parrotbill"
+  },
+  {
+    "id": "bugun-liocichla",
+    "category": "birds",
+    "common_name": "Bugun Liocichla",
+    "scientific_name": "Liocichla bugunorum",
+    "gbif": {
+      "taxon_key": 5789018,
+      "match_type": "EXACT",
+      "matched_name": "Liocichla bugunorum Athreya, 2006",
+      "rank": "SPECIES",
+      "family": "Leiothrichidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Muk.Seh",
+        "source": "https://commons.wikimedia.org/wiki/File:Bugun_Loichichla.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bugun-liocichla/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bugun-liocichla/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Babblers & laughingthrushes",
+        "map": {
+          "file": "images/bugun-liocichla/map-india.webp",
+          "occurrence_count": 1144,
+          "inat_observations": 29,
+          "inat_hidden": 29,
+          "approximate": true
+        }
+      }
+    },
+    "description": "One of India's rarest birds, only described in 2006 and known from a small area around Eaglenest in Arunachal Pradesh, near 2,000m. Olive-grey with a black cap, a bright orange-yellow spot in front of the eye, and yellow, red and white patches in the wing. The black tail has red tips. Keeps to shrubby hillsides, where the fluty song gives it away. About 20cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bugun_liocichla"
+  },
+  {
+    "id": "bengal-florican",
+    "category": "birds",
+    "common_name": "Bengal Florican",
+    "scientific_name": "Houbaropsis bengalensis",
+    "gbif": {
+      "taxon_key": 2474855,
+      "match_type": "EXACT",
+      "matched_name": "Houbaropsis bengalensis (Gmelin, 1789)",
+      "rank": "SPECIES",
+      "family": "Otididae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Nejib Ahmed",
+        "source": "https://commons.wikimedia.org/wiki/File:Bengal_Florican_Houbaropsis_bengalensis_bengalensis_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bengal-florican/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bengal-florican/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bustards",
+        "map": {
+          "file": "images/bengal-florican/map-india.webp",
+          "occurrence_count": 1505,
+          "inat_observations": 69,
+          "inat_hidden": 69,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A rare bustard of tall, wet grassland in the Terai and Assam. The male is black from head to belly, with a long crest and plumes on the neck, and in flight the wings look entirely white with dark tips. The female is larger, sandy brown and streaked, and very hard to see. In spring males leap above the grass to display. 66-68cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bengal_florican"
+  },
+  {
+    "id": "lesser-florican",
+    "category": "birds",
+    "common_name": "Lesser Florican",
+    "scientific_name": "Sypheotides indicus",
+    "gbif": {
+      "taxon_key": 2474868,
+      "match_type": "EXACT",
+      "matched_name": "Sypheotides indicus (J.F.Miller, 1782)",
+      "rank": "SPECIES",
+      "family": "Otididae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Angad Achappa",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_Lesser_Florican_(crop).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/lesser-florican/primary.webp"
+      },
+      "thumb": {
+        "file": "images/lesser-florican/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bustards",
+        "map": {
+          "file": "images/lesser-florican/map-india.webp",
+          "occurrence_count": 44,
+          "inat_observations": 33,
+          "inat_hidden": 33,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest bustard. A breeding male is black below with a white throat, white patches on the wing, and a few long, ribbon-like plumes with paddle-shaped tips curling up from behind the ears. Females and winter males are buff with black streaks. During the monsoon the male gives itself away by leaping again and again above tall grass. About 46-51cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Lesser_florican"
+  },
+  {
+    "id": "oriental-magpie-robin",
+    "category": "birds",
+    "common_name": "Oriental Magpie-Robin",
+    "scientific_name": "Copsychus saularis",
+    "gbif": {
+      "taxon_key": 2492680,
+      "match_type": "EXACT",
+      "matched_name": "Copsychus saularis (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis_ceylonensis)_male.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/oriental-magpie-robin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/oriental-magpie-robin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/oriental-magpie-robin/map-india.webp",
+          "occurrence_count": 706305,
+          "inat_observations": 9597,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A familiar garden songster with a long tail that is often cocked upright. The male is glossy black above and on the breast, with a white belly and a long white bar on the wing; in the female the black is replaced by grey. The rich, varied song is given from rooftops and bare branches, often before sunrise. About 19cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Oriental_magpie-robin"
+  },
+  {
+    "id": "indian-robin",
+    "category": "birds",
+    "common_name": "Indian Robin",
+    "scientific_name": "Copsychus fulicatus",
+    "gbif": {
+      "taxon_key": 7341809,
+      "match_type": "EXACT",
+      "matched_name": "Copsychus fulicatus (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shino jacob koottanad",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_Robin_(Copsychus_fulicatus),_Koottanad,_Palakkad_district,_Kerala_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-robin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-robin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/indian-robin/map-india.webp",
+          "occurrence_count": 421042,
+          "inat_observations": 6310,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A small bird of dry, stony ground, scrub and villages that constantly flicks its tail upright, showing a chestnut patch under it. The male is glossy black with a white shoulder patch, and has a brown back in the north and a black back in the south. The female is brown above and greyish below, without the white. About 16cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_robin"
+  },
+  {
+    "id": "pied-bushchat",
+    "category": "birds",
+    "common_name": "Pied Bushchat",
+    "scientific_name": "Saxicola caprata",
+    "gbif": {
+      "taxon_key": 2492519,
+      "match_type": "EXACT",
+      "matched_name": "Saxicola caprata (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Pied_Bushchat_in_Bhigwan_August_2025_by_Tisha_Mukherjee_01_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pied-bushchat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/pied-bushchat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/pied-bushchat/map-india.webp",
+          "occurrence_count": 271517,
+          "inat_observations": 5529,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, upright bird that sits in the open on bushes, fences and grass stems and drops to the ground for insects. The male is black with a white rump, white lower belly and a white patch on the wing. The female is plain dark brown and faintly streaked, with a rusty rump. About 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Pied_bush_chat"
+  },
+  {
+    "id": "indian-paradise-flycatcher",
+    "category": "birds",
+    "common_name": "Indian Paradise-Flycatcher",
+    "scientific_name": "Terpsiphone paradisi",
+    "gbif": {
+      "taxon_key": 2486687,
+      "match_type": "EXACT",
+      "matched_name": "Terpsiphone paradisi (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Monarchidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Drashokk",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_paradise_flycatcher_(2018).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-paradise-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-paradise-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/indian-paradise-flycatcher/map-india.webp",
+          "occurrence_count": 152125,
+          "inat_observations": 3880,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The adult male is unforgettable: a glossy black, crested head and two tail streamers up to 30cm long that trail behind it like ribbons. The body is either white or rich rufous. Females and young males are rufous above and greyish below with a short tail. Look for it in shady woodland and gardens, often near water. 19-22cm without the streamers.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_paradise_flycatcher"
+  },
+  {
+    "id": "siberian-stonechat",
+    "category": "birds",
+    "common_name": "Siberian Stonechat",
+    "scientific_name": "Saxicola maurus",
+    "gbif": {
+      "taxon_key": 5846290,
+      "match_type": "EXACT",
+      "matched_name": "Saxicola maurus (Pallas, 1773)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Koushik Ranjan Das",
+        "source": "https://commons.wikimedia.org/wiki/File:Siberian_stonechat_at_Mukkumath,_Uttarakhand,_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/siberian-stonechat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/siberian-stonechat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/siberian-stonechat/map-india.webp",
+          "occurrence_count": 114178,
+          "inat_observations": 3605,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A small, upright winter visitor to open fields and scrub, perching on top of plants and flicking its wings and tail. The male has a dark head, a bold white patch on the side of the neck, a white rump and an orange breast. Females and winter birds are streaked brown with a peachy rump. The call sounds like two pebbles knocked together. About 12-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Siberian_stonechat"
+  },
+  {
+    "id": "tickell-s-blue-flycatcher",
+    "category": "birds",
+    "common_name": "Tickell's Blue Flycatcher",
+    "scientific_name": "Cyornis tickelliae",
+    "gbif": {
+      "taxon_key": 2492428,
+      "match_type": "EXACT",
+      "matched_name": "Cyornis tickelliae Blyth, 1843",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Tickell%27s_blue_flycatcher_(Cyornis_tickelliae)_Photograph_By_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/tickell-s-blue-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/tickell-s-blue-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/tickell-s-blue-flycatcher/map-india.webp",
+          "occurrence_count": 137194,
+          "inat_observations": 3071,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small flycatcher that sits upright in shady undergrowth, bamboo and gardens. The male is bright blue above with an orange throat and breast that shade into a white belly. The female is duller, with paler orange. The song is a short, metallic, tinkling phrase of about six notes, repeated often. 11-12cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Tickell's_blue_flycatcher"
+  },
+  {
+    "id": "brown-rock-chat",
+    "category": "birds",
+    "common_name": "Brown Rock Chat",
+    "scientific_name": "Oenanthe fusca",
+    "gbif": {
+      "taxon_key": 6100845,
+      "match_type": "EXACT",
+      "matched_name": "Oenanthe fusca (Blyth, 1851)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brown_Rock-chat_(Cercomela_fusca)_at_Hodal_Iws_IMG_1011.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-rock-chat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brown-rock-chat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/brown-rock-chat/map-india.webp",
+          "occurrence_count": 78749,
+          "inat_observations": 1906,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A plain rufous-brown bird of old forts, ruins and rocky hills in northern and central India, tame around buildings. It slowly raises and spreads its darker tail. It is larger than a female Indian Robin and lacks that bird's chestnut under the tail. The sexes look the same. About 17cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown_rock_chat"
+  },
+  {
+    "id": "verditer-flycatcher",
+    "category": "birds",
+    "common_name": "Verditer Flycatcher",
+    "scientific_name": "Eumyias thalassinus",
+    "gbif": {
+      "taxon_key": 7341536,
+      "match_type": "EXACT",
+      "matched_name": "Eumyias thalassinus (Swainson, 1838)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sanjoykumar99",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0_%E0%A6%9A%E0%A7%81%E0%A6%9F%E0%A6%95%E0%A6%BF_-_Verditer_flycatcher_(Eumyias_thalassinus),_Naogaon,_Bangladesh.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/verditer-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/verditer-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/verditer-flycatcher/map-india.webp",
+          "occurrence_count": 62065,
+          "inat_observations": 1885,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small bird that is copper-sulphate blue all over, with a black patch between the bill and the eye. The female is paler and greyer. Unlike most flycatchers it sits out in the open, on wires and bare treetop twigs, and flies out after insects. Breeds in the Himalaya and spends the winter further south. About 15-17cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Verditer_flycatcher"
+  },
+  {
+    "id": "grey-bushchat",
+    "category": "birds",
+    "common_name": "Grey Bushchat",
+    "scientific_name": "Saxicola ferreus",
+    "gbif": {
+      "taxon_key": 5788854,
+      "match_type": "EXACT",
+      "matched_name": "Saxicola ferreus J.E.Gray & G.R.Gray, 1847",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Grey_Bushchat_(male)_I_IMG_6728.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-bushchat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grey-bushchat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/grey-bushchat/map-india.webp",
+          "occurrence_count": 48780,
+          "inat_observations": 1698,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A chat of Himalayan hillsides, usually on top of a bush at the edge of forest or fields. The male is grey with dark streaks above, with a black mask below a white eyebrow, and a white throat. The female is brown with a rufous rump and tail sides and also has a pale eyebrow and throat. About 15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Grey_bush_chat"
+  },
+  {
+    "id": "spot-breasted-fantail",
+    "category": "birds",
+    "common_name": "Spot-breasted Fantail",
+    "scientific_name": "Rhipidura albogularis",
+    "gbif": {
+      "taxon_key": 6087954,
+      "match_type": "EXACT",
+      "matched_name": "Rhipidura albogularis (Lesson, 1831)",
+      "rank": "SPECIES",
+      "family": "Rhipiduridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Spot-breasted_Fantail_in_Saswad_August_2025_by_Tisha_Mukherjee_02.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/spot-breasted-fantail/primary.webp"
+      },
+      "thumb": {
+        "file": "images/spot-breasted-fantail/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/spot-breasted-fantail/map-india.webp",
+          "occurrence_count": 106823,
+          "inat_observations": 1545,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A restless little bird that keeps fanning its dark, white-tipped tail and swinging from side to side as it moves through low cover. Slate grey above with a black mask, white eyebrow and white throat; the grey band across the breast is sprinkled with white spots. Lives in forest, scrub and gardens of southern and central India. About 19cm.",
+    "description_source": "https://en.wikipedia.org/wiki/White-spotted_fantail"
+  },
+  {
+    "id": "blue-whistling-thrush",
+    "category": "birds",
+    "common_name": "Blue Whistling Thrush",
+    "scientific_name": "Myophonus caeruleus",
+    "gbif": {
+      "taxon_key": 7341196,
+      "match_type": "EXACT",
+      "matched_name": "Myophonus caeruleus (Scopoli, 1786)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Whistling_Thrush_(Myophonus_caeruleus)_at_Jayanti,_Duars,_West_Bengal_W_Picture_465.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blue-whistling-thrush/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blue-whistling-thrush/thumb.webp"
+      }
+    },
+    "flags": [
+      "iNaturalist found 60 observations for this name, the CSV says 1453; set inat_name"
+    ],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/blue-whistling-thrush/map-india.webp",
+          "occurrence_count": 85547,
+          "inat_observations": 60,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, dark thrush of rocky Himalayan streams. It looks black in poor light, but in the sun it is deep violet-blue and sprinkled with small shining spots. In India the bill is yellow. It bounds over boulders, stops, and fans its tail. The high, whistled song and piercing call carry over the noise of the water. 29-35cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow-billed_whistling_thrush"
+  },
+  {
+    "id": "black-redstart",
+    "category": "birds",
+    "common_name": "Black Redstart",
+    "scientific_name": "Phoenicurus ochruros",
+    "gbif": {
+      "taxon_key": 5739315,
+      "match_type": "EXACT",
+      "matched_name": "Phoenicurus ochruros (S.G.Gmelin, 1774)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "El Golli Mohamed",
+        "source": "https://commons.wikimedia.org/wiki/File:Rougequeue_noir_ichkeul058_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-redstart/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-redstart/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/black-redstart/map-india.webp",
+          "occurrence_count": 70541,
+          "inat_observations": 1388,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, upright winter visitor to open country, villages and stony ground that keeps shivering its orange-red tail. The male that visits India is blackish on the head, back and breast with an orange belly. The female is plain grey-brown with the same orange rump and tail. Often bobs on a wall or low perch. 13-14.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black_redstart"
+  },
+  {
+    "id": "black-naped-monarch",
+    "category": "birds",
+    "common_name": "Black-naped Monarch",
+    "scientific_name": "Hypothymis azurea",
+    "gbif": {
+      "taxon_key": 2486625,
+      "match_type": "EXACT",
+      "matched_name": "Hypothymis azurea (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Monarchidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Hypothymis_azurea_-_Kaeng_Krachan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-naped-monarch/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-naped-monarch/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/black-naped-monarch/map-india.webp",
+          "occurrence_count": 80440,
+          "inat_observations": 1377,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slim azure-blue flycatcher of shady forest. The male has a small black patch on the back of the head and a thin black line across the throat, like a necklace. The female is duller, with a blue head and grey-brown back and wings and no black marks. Always on the move, often with other small birds, and it fans its tail. About 16cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-naped_monarch"
+  },
+  {
+    "id": "asian-brown-flycatcher",
+    "category": "birds",
+    "common_name": "Asian Brown Flycatcher",
+    "scientific_name": "Muscicapa dauurica",
+    "gbif": {
+      "taxon_key": 2492577,
+      "match_type": "EXACT",
+      "matched_name": "Muscicapa dauurica Pallas, 1811",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Asian_brown_flycatcher_(Muscicapa_dauurica_siamensis)_Angkor_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-brown-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-brown-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/asian-brown-flycatcher/map-india.webp",
+          "occurrence_count": 37662,
+          "inat_observations": 1267,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A quiet, plain little flycatcher that sits still on a bare twig in open woodland. Grey-brown above and whitish below, with a clear pale ring around a large dark eye and a pale base to the lower half of the bill. It has no strong streaks or colours, and that plainness is the best clue. About 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_brown_flycatcher"
+  },
+  {
+    "id": "grey-headed-canary-flycatcher",
+    "category": "birds",
+    "common_name": "Grey-headed Canary-Flycatcher",
+    "scientific_name": "Culicicapa ceylonensis",
+    "gbif": {
+      "taxon_key": 2492634,
+      "match_type": "EXACT",
+      "matched_name": "Culicicapa ceylonensis (Swainson, 1820)",
+      "rank": "SPECIES",
+      "family": "Stenostiridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Culicicapa_ceylonensis_-_Mae_Wong.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-headed-canary-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grey-headed-canary-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/grey-headed-canary-flycatcher/map-india.webp",
+          "occurrence_count": 74168,
+          "inat_observations": 1234,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very active little flycatcher with a square grey head, a bright yellow belly and a yellowish-green back. It sits upright and dashes out after insects again and again, often returning to the same shady perch. Usually joins groups of other small forest birds, and has a lively, high, rising song. 12-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Grey-headed_canary-flycatcher"
+  },
+  {
+    "id": "taiga-flycatcher",
+    "category": "birds",
+    "common_name": "Taiga Flycatcher",
+    "scientific_name": "Ficedula albicilla",
+    "gbif": {
+      "taxon_key": 5788886,
+      "match_type": "EXACT",
+      "matched_name": "Ficedula albicilla (Pallas, 1811)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Arunshank",
+        "source": "https://commons.wikimedia.org/wiki/File:Taiga_Flycatcher.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/taiga-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/taiga-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/taiga-flycatcher/map-india.webp",
+          "occurrence_count": 54317,
+          "inat_observations": 1107,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small winter visitor to groves and gardens that keeps flicking up its blackish tail, showing white on both sides near the base. Brown above and whitish below. A male in breeding plumage has a small orange throat patch with a grey border all round it; in the similar Red-breasted Flycatcher the orange runs down onto the breast. The dry, rattling call is a good clue. About 11-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Taiga_flycatcher"
+  },
+  {
+    "id": "plumbeous-water-redstart",
+    "category": "birds",
+    "common_name": "Plumbeous Water Redstart",
+    "scientific_name": "Phoenicurus fuliginosus",
+    "gbif": {
+      "taxon_key": 7340992,
+      "match_type": "EXACT",
+      "matched_name": "Phoenicurus fuliginosus Vigors, 1831",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhyacornis_fuliginosus_-_Doi_Inthanon.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/plumbeous-water-redstart/primary.webp"
+      },
+      "thumb": {
+        "file": "images/plumbeous-water-redstart/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/plumbeous-water-redstart/map-india.webp",
+          "occurrence_count": 27614,
+          "inat_observations": 1082,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Lives along fast Himalayan rivers, on boulders in the middle of the rushing water. The male is dark slate-blue with a rusty-red tail, which it keeps opening and closing. The female is grey with fine pale scales below, and has a white rump and base to the tail. It flutters out from its rock to snatch insects. About 14cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Plumbeous_water_redstart"
+  },
+  {
+    "id": "bluethroat",
+    "category": "birds",
+    "common_name": "Bluethroat",
+    "scientific_name": "Luscinia svecica",
+    "gbif": {
+      "taxon_key": 4408732,
+      "match_type": "EXACT",
+      "matched_name": "Luscinia svecica (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Bluethroat_(Luscinia_svecica_svecica)_male_Oppdal.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bluethroat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bluethroat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/bluethroat/map-india.webp",
+          "occurrence_count": 39013,
+          "inat_observations": 1038,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A shy winter visitor that runs about under reeds and wet bushes and is best seen early in the day. The male has a bright blue throat, often with a chestnut spot, bordered below by black and rust; it is partly hidden in fresh autumn plumage. The female has a pale throat with a dark necklace. All have a white eyebrow and rusty patches at the base of the tail. About 14cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bluethroat"
+  },
+  {
+    "id": "white-rumped-shama",
+    "category": "birds",
+    "common_name": "White-rumped Shama",
+    "scientific_name": "Copsychus malabaricus",
+    "gbif": {
+      "taxon_key": 2492675,
+      "match_type": "EXACT",
+      "matched_name": "Copsychus malabaricus (Scopoli, 1786)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Koshy Koshy from Faridabad, Haryana, India",
+        "source": "https://commons.wikimedia.org/wiki/File:White-rumped_Shama_(14503818154).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-rumped-shama/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-rumped-shama/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/white-rumped-shama/map-india.webp",
+          "occurrence_count": 44280,
+          "inat_observations": 1038,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A shy forest bird with one of India's finest songs. The male is glossy black with a chestnut belly, a bright white rump and a long black tail with white outer feathers. The female is greyer and shorter-tailed. It stays low in shady undergrowth, so look for the white rump as it slips away. 23-28cm, including the tail.",
+    "description_source": "https://en.wikipedia.org/wiki/White-rumped_shama"
+  },
+  {
+    "id": "blue-capped-rock-thrush",
+    "category": "birds",
+    "common_name": "Blue-capped Rock-Thrush",
+    "scientific_name": "Monticola cinclorhyncha",
+    "gbif": {
+      "taxon_key": 5231007,
+      "match_type": "FUZZY",
+      "matched_name": "Monticola cinclorhynchus (Vigors, 1832)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.5",
+        "creator": "Unknown",
+        "source": "https://commons.wikimedia.org/wiki/File:Monticola_cinclorhynchus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blue-capped-rock-thrush/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blue-capped-rock-thrush/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/blue-capped-rock-thrush/map-india.webp",
+          "occurrence_count": 20359,
+          "inat_observations": 909,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A quiet forest thrush that breeds in the Himalaya and spends the winter in the hills of southern India. The male has a blue head and throat, a black mask and back, a chestnut breast and rump, and a white patch on the wing. The female is olive-brown above and heavily scaled below. Sits very still in shady trees. About 16-19cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blue-capped_rock_thrush"
+  },
+  {
+    "id": "malabar-whistling-thrush",
+    "category": "birds",
+    "common_name": "Malabar Whistling-Thrush",
+    "scientific_name": "Myophonus horsfieldii",
+    "gbif": {
+      "taxon_key": 5789039,
+      "match_type": "EXACT",
+      "matched_name": "Myophonus horsfieldii Vigors, 1831",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+        "source": "https://commons.wikimedia.org/wiki/File:Back_Whistling_Thrush_Sheikalmudi_Feb26_A7CR_10052.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-whistling-thrush/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-whistling-thrush/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/malabar-whistling-thrush/map-india.webp",
+          "occurrence_count": 52386,
+          "inat_observations": 652,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, dark thrush of shady streams in the Western Ghats and nearby hills. It looks black until the light catches the shining blue patches on the forehead and shoulders. Best known for its song before dawn: a slow, wandering whistle, so human that it has been nicknamed the whistling schoolboy. 25-30cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_whistling_thrush"
+  },
+  {
+    "id": "white-bellied-sholakili",
+    "category": "birds",
+    "common_name": "White-bellied Sholakili",
+    "scientific_name": "Sholicola albiventris",
+    "gbif": {
+      "taxon_key": 9465431,
+      "match_type": "EXACT",
+      "matched_name": "Sholicola albiventris (Blanford, 1868)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5 in",
+        "creator": "N A Nazeer",
+        "source": "https://commons.wikimedia.org/wiki/File:White-bellied_Blue_Robin_by_N.A._Nazeer.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-bellied-sholakili/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-bellied-sholakili/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/white-bellied-sholakili/map-india.webp",
+          "occurrence_count": 2609,
+          "inat_observations": 93,
+          "inat_hidden": 93,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A long-legged, short-tailed little bird that hops on the floor of high-altitude forest patches in the southern Western Ghats. Slaty blue with a black mask, a short whitish eyebrow, grey flanks and a white belly. The Nilgiri Sholakili, which lives further north, has rufous flanks. Best seen at dawn or dusk along forest paths. About 15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/White-bellied_blue_robin"
+  },
+  {
+    "id": "grandala",
+    "category": "birds",
+    "common_name": "Grandala",
+    "scientific_name": "Grandala coelicolor",
+    "gbif": {
+      "taxon_key": 2492673,
+      "match_type": "EXACT",
+      "matched_name": "Grandala coelicolor Hodgson, 1843",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Solundir",
+        "source": "https://commons.wikimedia.org/wiki/File:Grandalas_in_Nepal.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grandala/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grandala/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/grandala/map-india.webp",
+          "occurrence_count": 1003,
+          "inat_observations": 69,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A bird of the highest Himalayan slopes, often in large flocks that wheel over the rocks like starlings. The male is brilliant deep blue all over, with blacker wings and tail. The female is grey-brown with fine white streaks and a white patch in the wing. Comes a little lower in winter to feed on berries. 19-23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Grandala"
+  },
+  {
+    "id": "nilgiri-sholakili",
+    "category": "birds",
+    "common_name": "Nilgiri Sholakili",
+    "scientific_name": "Sholicola major",
+    "gbif": {
+      "taxon_key": 9586221,
+      "match_type": "EXACT",
+      "matched_name": "Sholicola major (Jerdon, 1841)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Nilnetrus",
+        "source": "https://commons.wikimedia.org/wiki/File:Nilgiri_Blue_Robin.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilgiri-sholakili/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilgiri-sholakili/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/nilgiri-sholakili/map-india.webp",
+          "occurrence_count": 1623,
+          "inat_observations": 50,
+          "inat_hidden": 50,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A long-legged, short-tailed little bird of forest floors in the Nilgiris and nearby hills. Dark slaty blue above and on the breast, with black in front of the eye, only a faint bluish eyebrow, and rufous flanks around a pale belly. The flanks separate it from the White-bellied Sholakili further south. Shy, and best looked for at dawn. About 15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nilgiri_blue_robin"
+  },
+  {
+    "id": "kashmir-flycatcher",
+    "category": "birds",
+    "common_name": "Kashmir Flycatcher",
+    "scientific_name": "Ficedula subrubra",
+    "gbif": {
+      "taxon_key": 5231269,
+      "match_type": "EXACT",
+      "matched_name": "Ficedula subrubra (Hartert & F.Steinbacher, 1934)",
+      "rank": "SPECIES",
+      "family": "Muscicapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Shiv's fotografia",
+        "source": "https://commons.wikimedia.org/wiki/File:Kashmir_Flycatcher_a_Vulnerable_Himalayan_Species_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kashmir-flycatcher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kashmir-flycatcher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Flycatchers & chats",
+        "map": {
+          "file": "images/kashmir-flycatcher/map-india.webp",
+          "occurrence_count": 858,
+          "inat_observations": 39,
+          "inat_hidden": 39,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small flycatcher that breeds only in the north-western Himalaya, mostly Kashmir, and spends the winter mainly in Sri Lanka. The male is grey-brown above with orange-red from the throat to the flanks, edged in black on the sides of the throat and breast. The female is browner with a faint pink wash. Flicks its tail up, showing white at the base. About 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Kashmir_flycatcher"
+  },
+  {
+    "id": "grey-francolin",
+    "category": "birds",
+    "common_name": "Grey Francolin",
+    "scientific_name": "Ortygornis pondicerianus",
+    "gbif": {
+      "taxon_key": 11273070,
+      "match_type": "EXACT",
+      "matched_name": "Ortygornis pondicerianus (J.F.Gmelin, 1789)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Grey_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-francolin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grey-francolin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/grey-francolin/map-india.webp",
+          "occurrence_count": 295680,
+          "inat_observations": 2020,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A greyish-brown partridge of dry scrub and farmland, finely barred all over. The pale buff throat is edged by a thin black line. It runs rather than flies, and when pushed it bursts up with whirring wings and a chestnut tail. The loud, ringing \"ka-tee-tar\" call is a typical morning sound of the plains. 26-34cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Grey_francolin"
+  },
+  {
+    "id": "red-junglefowl",
+    "category": "birds",
+    "common_name": "Red Junglefowl",
+    "scientific_name": "Gallus gallus",
+    "gbif": {
+      "taxon_key": 9326020,
+      "match_type": "EXACT",
+      "matched_name": "Gallus gallus (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Subramanya C K",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_jungle_fowl.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-junglefowl/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-junglefowl/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/red-junglefowl/map-india.webp",
+          "occurrence_count": 54235,
+          "inat_observations": 2588,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "The wild ancestor of the farm chicken. The cock has long golden-orange neck feathers, a red comb and wattles, a dark, arched tail and a white patch at the base of the tail. The hen is brown with a streaked yellowish neck. Lives in forest edge and bamboo in the north and east, and is far more wary than any village chicken. The crow is short and ends abruptly.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_junglefowl"
+  },
+  {
+    "id": "grey-junglefowl",
+    "category": "birds",
+    "common_name": "Grey Junglefowl",
+    "scientific_name": "Gallus sonneratii",
+    "gbif": {
+      "taxon_key": 5227765,
+      "match_type": "EXACT",
+      "matched_name": "Gallus sonneratii Temminck, 1813",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin S Krishnappa",
+        "source": "https://commons.wikimedia.org/wiki/File:Gallus_sonneratii_(Bandipur),_crop.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-junglefowl/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grey-junglefowl/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/grey-junglefowl/map-india.webp",
+          "occurrence_count": 83159,
+          "inat_observations": 846,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The wild chicken of southern and western India. The cock is finely patterned in grey, with a black neck cape covered in small pale, waxy spots, a glossy, sickle-shaped tail and red legs. The hen is brown above with a boldly white-streaked breast and yellow legs. Often feeds on forest roads at dawn. The loud, broken crow sounds quite unlike a farm cock.",
+    "description_source": "https://en.wikipedia.org/wiki/Grey_junglefowl"
+  },
+  {
+    "id": "kalij-pheasant",
+    "category": "birds",
+    "common_name": "Kalij Pheasant",
+    "scientific_name": "Lophura leucomelanos",
+    "gbif": {
+      "taxon_key": 5227993,
+      "match_type": "EXACT",
+      "matched_name": "Lophura leucomelanos (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Mprasannak",
+        "source": "https://commons.wikimedia.org/wiki/File:Kalij_pheasant_Prasanna_Mamidala.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kalij-pheasant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kalij-pheasant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/kalij-pheasant/map-india.webp",
+          "occurrence_count": 32003,
+          "inat_observations": 841,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A pheasant of Himalayan forest and forest edge, often seen scratching beside tracks. The male is glossy blue-black with bare red skin around the eye, a backswept crest and a drooping, arched tail; western birds have a white crest and pale underparts. The female is brown with paler scaling and also has the red face. Male 63-74cm, female 50-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Kalij_pheasant"
+  },
+  {
+    "id": "red-spurfowl",
+    "category": "birds",
+    "common_name": "Red Spurfowl",
+    "scientific_name": "Galloperdix spadicea",
+    "gbif": {
+      "taxon_key": 2473696,
+      "match_type": "EXACT",
+      "matched_name": "Galloperdix spadicea (J.F.Gmelin, 1789)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Subramanya C K",
+        "source": "https://commons.wikimedia.org/wiki/File:RED_SPURFOWL_NHOLE.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-spurfowl/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-spurfowl/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/red-spurfowl/map-india.webp",
+          "occurrence_count": 28714,
+          "inat_observations": 445,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A reddish-brown, partridge-like bird with a fairly long tail, found only in India. Both sexes have bare red skin around the eye and red legs; the male has a greyer head and neck, the female is more boldly marked with black. Pairs or small groups scurry through undergrowth in hilly forest and prefer to run rather than fly. About 35-38cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_spurfowl"
+  },
+  {
+    "id": "painted-spurfowl",
+    "category": "birds",
+    "common_name": "Painted Spurfowl",
+    "scientific_name": "Galloperdix lunulata",
+    "gbif": {
+      "taxon_key": 2473700,
+      "match_type": "EXACT",
+      "matched_name": "Galloperdix lunulata (Valenciennes, 1825)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sumeet Moghe",
+        "source": "https://commons.wikimedia.org/wiki/File:Painted_Spurfowl.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/painted-spurfowl/primary.webp"
+      },
+      "thumb": {
+        "file": "images/painted-spurfowl/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/painted-spurfowl/map-india.webp",
+          "occurrence_count": 8895,
+          "inat_observations": 402,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A bird of rocky, thorny hills in the peninsula. The male is chestnut above and ochre below, sprinkled with black-edged white spots, and has a black head with a green gloss and fine white spots. The female is plain dark brown with a rufous eyebrow and pale throat. Unlike the Red Spurfowl, it has no bare red skin on the face. About 32cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Painted_spurfowl"
+  },
+  {
+    "id": "himalayan-monal",
+    "category": "birds",
+    "common_name": "Himalayan Monal",
+    "scientific_name": "Lophophorus impejanus",
+    "gbif": {
+      "taxon_key": 5227747,
+      "match_type": "EXACT",
+      "matched_name": "Lophophorus impejanus (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Pratap Gurung",
+        "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_at_Sagarmatha_National_Park,_Nepal.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-monal/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-monal/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/himalayan-monal/map-india.webp",
+          "occurrence_count": 5149,
+          "inat_observations": 296,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A heavy pheasant of high Himalayan slopes, often seen digging in open meadows. The male shines green, copper, purple and blue, with a wiry metallic crest, a rufous tail and a white rump that flashes as it flies downhill. The female is brown and streaked with a white throat and blue skin around the eye. About 60-76cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Himalayan_monal"
+  },
+  {
+    "id": "swamp-francolin",
+    "category": "birds",
+    "common_name": "Swamp Francolin",
+    "scientific_name": "Ortygornis gularis",
+    "gbif": {
+      "taxon_key": 11279063,
+      "match_type": "EXACT",
+      "matched_name": "Ortygornis gularis (Temminck, 1815)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Tristan Jobin",
+        "source": "https://commons.wikimedia.org/wiki/File:Swamp_Francolin_(Ortygornis_gularis)_photographed_in_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/swamp-francolin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/swamp-francolin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/swamp-francolin/map-india.webp",
+          "occurrence_count": 4735,
+          "inat_observations": 76,
+          "inat_hidden": 76,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large, long-legged partridge of tall, wet grass and reeds in the Terai and along the Ganges and Brahmaputra. Brown with fine buff bars above, boldly streaked white below, with a rust-red throat. The streaked underparts and red throat separate it from the Grey Francolin. Usually heard first, giving loud cackles from cover. About 37cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Swamp_francolin"
+  },
+  {
+    "id": "cheer-pheasant",
+    "category": "birds",
+    "common_name": "Cheer Pheasant",
+    "scientific_name": "Catreus wallichii",
+    "gbif": {
+      "taxon_key": 5227753,
+      "match_type": "EXACT",
+      "matched_name": "Catreus wallichii (Hardwicke, 1827)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shiv's fotografia",
+        "source": "https://commons.wikimedia.org/wiki/File:Cheer_Pheasant_the_Silver_King_of_the_Himalayas_07.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/cheer-pheasant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/cheer-pheasant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/cheer-pheasant/map-india.webp",
+          "occurrence_count": 2142,
+          "inat_observations": 71,
+          "inat_hidden": 71,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A buff-grey pheasant without bright colours, but with a long, thin, swept-back crest, red skin around the eye and a very long barred tail. Lives on steep, grassy Himalayan hillsides with scrub and cliffs. Small groups call loudly at dawn and dusk, which is the best way to find them. Male up to about 1.2m including the tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Cheer_pheasant"
+  },
+  {
+    "id": "blood-pheasant",
+    "category": "birds",
+    "common_name": "Blood Pheasant",
+    "scientific_name": "Ithaginis cruentus",
+    "gbif": {
+      "taxon_key": 2474060,
+      "match_type": "EXACT",
+      "matched_name": "Ithaginis cruentus (Hardwicke, 1821)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Blood_Pheasant_Phrumsingla_National_Park_Bhutan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blood-pheasant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blood-pheasant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/blood-pheasant/map-india.webp",
+          "occurrence_count": 951,
+          "inat_observations": 48,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, round pheasant of high Himalayan forest near the snow line, tame and usually in groups. The male is grey above with fine white streaks, apple-green below, and stained with crimson on the throat, breast and under the tail. The female is plain rufous-brown. Both have a short crest and red legs. About 40-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blood_pheasant"
+  },
+  {
+    "id": "himalayan-snowcock",
+    "category": "birds",
+    "common_name": "Himalayan Snowcock",
+    "scientific_name": "Tetraogallus himalayensis",
+    "gbif": {
+      "taxon_key": 2473455,
+      "match_type": "EXACT",
+      "matched_name": "Tetraogallus himalayensis G.R.Gray, 1843",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ikshan Ganpathi",
+        "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Snowcock_from_Ladakh.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-snowcock/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-snowcock/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/himalayan-snowcock/map-india.webp",
+          "occurrence_count": 1375,
+          "inat_observations": 46,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very large, grey, partridge-like bird of steep alpine slopes in Ladakh and the western Himalaya. The white throat and sides of the head are outlined by dark chestnut bands, and the flanks are streaked with rufous. In flight the wings show much white. It walks uphill and glides far down across valleys, with a loud, rising whistle. 55-74cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Himalayan_snowcock"
+  },
+  {
+    "id": "satyr-tragopan",
+    "category": "birds",
+    "common_name": "Satyr Tragopan",
+    "scientific_name": "Tragopan satyra",
+    "gbif": {
+      "taxon_key": 2473539,
+      "match_type": "EXACT",
+      "matched_name": "Tragopan satyra (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Omkar S Damle",
+        "source": "https://www.gbif.org/occurrence/6130948538",
+        "publisher": "iNaturalist",
+        "file": "images/satyr-tragopan/primary.webp"
+      },
+      "thumb": {
+        "file": "images/satyr-tragopan/thumb.webp"
+      }
+    },
+    "flags": [
+      "no Wikimedia photo; used a GBIF photo"
+    ],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/satyr-tragopan/map-india.webp",
+          "occurrence_count": 768,
+          "inat_observations": 42,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stocky pheasant of damp oak and rhododendron forest in the central and eastern Himalaya. The male is deep crimson below, covered in small white spots edged with black, with a black head and blue face skin. When displaying it raises two blue horns and drops a bright bib. The female is mottled brown. Usually heard, with a loud wailing call at dawn in spring. Male about 70cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Satyr_tragopan"
+  },
+  {
+    "id": "blyth-s-tragopan",
+    "category": "birds",
+    "common_name": "Blyth's Tragopan",
+    "scientific_name": "Tragopan blythii",
+    "gbif": {
+      "taxon_key": 2473540,
+      "match_type": "EXACT",
+      "matched_name": "Tragopan blythii (Jerdon, 1870)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
+        "source": "https://commons.wikimedia.org/wiki/File:Tragopan_blythii01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blyth-s-tragopan/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blyth-s-tragopan/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/blyth-s-tragopan/map-india.webp",
+          "occurrence_count": 1431,
+          "inat_observations": 33,
+          "inat_hidden": 33,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large tragopan of the hill forests of north-east India, such as Nagaland and Arunachal Pradesh. The male has a rusty-red head and neck, bare yellow skin on the face, white spots over the back and a plain smoky-grey belly, which separates it from the Satyr Tragopan. The female is mottled brown. Very shy, keeping to dense undergrowth. About 65-70cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blyth's_tragopan"
+  },
+  {
+    "id": "mrs-hume-s-pheasant",
+    "category": "birds",
+    "common_name": "Mrs. Hume's Pheasant",
+    "scientific_name": "Syrmaticus humiae",
+    "gbif": {
+      "taxon_key": 2473479,
+      "match_type": "EXACT",
+      "matched_name": "Syrmaticus humiae (Hume, 1881)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Christoph Moning",
+        "source": "https://commons.wikimedia.org/wiki/File:Syrmaticus_humiae_104702127.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/mrs-hume-s-pheasant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/mrs-hume-s-pheasant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/mrs-hume-s-pheasant/map-india.webp",
+          "occurrence_count": 114,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A rare pheasant of steep, open forest in Manipur, Mizoram and Nagaland. The male is chestnut with a blue-glossed neck, bare red face, white bars on the wing and a very long, pale grey tail with dark bars. The female is brown with a white-tipped tail. Shy; best looked for early in the morning on grassy slopes. Male up to 90cm, mostly tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Mrs._Hume's_pheasant"
+  },
+  {
+    "id": "nicobar-megapode",
+    "category": "birds",
+    "common_name": "Nicobar Megapode",
+    "scientific_name": "Megapodius nicobariensis",
+    "gbif": {
+      "taxon_key": 2482115,
+      "match_type": "EXACT",
+      "matched_name": "Megapodius nicobariensis Blyth, 1846",
+      "rank": "SPECIES",
+      "family": "Megapodiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dr jishnu",
+        "source": "https://commons.wikimedia.org/wiki/File:NICOBAR_MEGAPOD_.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nicobar-megapode/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nicobar-megapode/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/nicobar-megapode/map-india.webp",
+          "occurrence_count": 161,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "Found only in the Nicobar Islands. A brown, chicken-like bird with very large, strong feet, a short tail and bare reddish skin on a greyish head. It scratches along the forest floor close to the coast, usually in pairs. It does not sit on its eggs, but buries them in a large mound of sand and leaves that warms them. About 43cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nicobar_megapode"
+  },
+  {
+    "id": "western-tragopan",
+    "category": "birds",
+    "common_name": "Western Tragopan",
+    "scientific_name": "Tragopan melanocephalus",
+    "gbif": {
+      "taxon_key": 2473543,
+      "match_type": "EXACT",
+      "matched_name": "Tragopan melanocephalus (J.E.Gray, 1829)",
+      "rank": "SPECIES",
+      "family": "Phasianidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "PJeganathan",
+        "source": "https://commons.wikimedia.org/wiki/File:Captive_Tragopan_melanocephalus_(male)_at_Sarahan_Pheasantry_Himachal_Pradesh_JEG8457_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/western-tragopan/primary.webp"
+      },
+      "thumb": {
+        "file": "images/western-tragopan/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gamebirds",
+        "map": {
+          "file": "images/western-tragopan/map-india.webp",
+          "occurrence_count": 215,
+          "inat_observations": 2,
+          "inat_hidden": 2,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A rare pheasant of the western Himalaya, from Kashmir to Uttarakhand. The male is dark grey and black, covered in white spots, with a crimson patch on the neck, red skin on the face and a blue throat. The female is mottled grey-brown. Lives in dense forest between about 2,400m and 3,600m, and calls at dawn in spring. About 55-70cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Western_tragopan"
+  },
+  {
+    "id": "brown-headed-gull",
+    "category": "birds",
+    "common_name": "Brown-headed Gull",
+    "scientific_name": "Chroicocephalus brunnicephalus",
+    "gbif": {
+      "taxon_key": 6065809,
+      "match_type": "EXACT",
+      "matched_name": "Chroicocephalus brunnicephalus (Jerdon, 1840)",
+      "rank": "SPECIES",
+      "family": "Laridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Mvshreeram",
+        "source": "https://commons.wikimedia.org/wiki/File:Brown-headed_Gull._in_breeding_plumage.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-headed-gull/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brown-headed-gull/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/brown-headed-gull/map-india.webp",
+          "occurrence_count": 35013,
+          "inat_observations": 2148,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A winter visitor to coasts and large lakes, often in noisy flocks around boats and harbours. In winter it has a white head with a dark spot behind the eye; before leaving in spring it grows a pale brown hood. The best mark is in flight: black wingtips with a clear white spot in them. The bill and legs are red and the eye is pale. About 41-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown-headed_gull"
+  },
+  {
+    "id": "river-tern",
+    "category": "birds",
+    "common_name": "River Tern",
+    "scientific_name": "Sterna aurantia",
+    "gbif": {
+      "taxon_key": 5229239,
+      "match_type": "EXACT",
+      "matched_name": "Sterna aurantia J.E.Gray, 1831",
+      "rank": "SPECIES",
+      "family": "Laridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:River_tern_(Sterna_aurantia).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/river-tern/primary.webp"
+      },
+      "thumb": {
+        "file": "images/river-tern/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/river-tern/map-india.webp",
+          "occurrence_count": 105005,
+          "inat_observations": 2073,
+          "inat_hidden": 2073,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tern of rivers and lakes, seldom of the coast. Pale grey above and white below, with a stout, bright yellow bill, red legs and a deeply forked tail with long streamers. The cap is black in the breeding season and patchy grey in winter. Patrols up and down over the water and plunges for fish. 38-46cm.",
+    "description_source": "https://en.wikipedia.org/wiki/River_tern"
+  },
+  {
+    "id": "lesser-black-backed-gull",
+    "category": "birds",
+    "common_name": "Lesser Black-backed Gull",
+    "scientific_name": "Larus fuscus",
+    "gbif": {
+      "taxon_key": 2481174,
+      "match_type": "EXACT",
+      "matched_name": "Larus fuscus Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Laridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Andreas Trepte",
+        "source": "https://commons.wikimedia.org/wiki/File:Larus-fuscus-taxbox.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/lesser-black-backed-gull/primary.webp"
+      },
+      "thumb": {
+        "file": "images/lesser-black-backed-gull/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/lesser-black-backed-gull/map-india.webp",
+          "occurrence_count": 13026,
+          "inat_observations": 1058,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large winter gull of the coast and some big inland lakes. The adult has a dark grey back and wings, white head and underparts, yellow legs and a yellow bill with a red spot. In winter the head is streaked with brown. Young birds are mottled brown and take four years to look adult. Much larger than the Brown-headed Gull. 51-64cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Lesser_black-backed_gull"
+  },
+  {
+    "id": "indian-skimmer",
+    "category": "birds",
+    "common_name": "Indian Skimmer",
+    "scientific_name": "Rynchops albicollis",
+    "gbif": {
+      "taxon_key": 2481207,
+      "match_type": "EXACT",
+      "matched_name": "Rynchops albicollis Swainson, 1838",
+      "rank": "SPECIES",
+      "family": "Laridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_skimmer_bird_(2016)_1361.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-skimmer/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-skimmer/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/indian-skimmer/map-india.webp",
+          "occurrence_count": 1883,
+          "inat_observations": 257,
+          "inat_hidden": 257,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A bird of large sandy rivers such as the Chambal. Black above and white below with a white collar, and an odd, heavy orange bill of which the lower half is clearly longer than the upper. It feeds by flying low with the bill open and the lower tip slicing through the water. Rests in groups on sandbars. 40-43cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_skimmer"
+  },
+  {
+    "id": "black-bellied-tern",
+    "category": "birds",
+    "common_name": "Black-bellied Tern",
+    "scientific_name": "Sterna acuticauda",
+    "gbif": {
+      "taxon_key": 5229261,
+      "match_type": "EXACT",
+      "matched_name": "Sterna acuticauda J.E.Gray, 1831",
+      "rank": "SPECIES",
+      "family": "Laridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Godbolemandar",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Bellied_Tern.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-bellied-tern/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-bellied-tern/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Gulls & terns",
+        "map": {
+          "file": "images/black-bellied-tern/map-india.webp",
+          "occurrence_count": 2280,
+          "inat_observations": 130,
+          "inat_hidden": 130,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A slim, now very rare tern of big rivers. In the breeding season it has a black cap and a grey breast that darkens to a black belly, with an orange bill and legs and a deeply forked tail. In winter the belly is whitish and the bill has a dark tip. Smaller than the River Tern, which never has a dark belly. 32-35cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-bellied_tern"
+  },
+  {
+    "id": "indian-pond-heron",
+    "category": "birds",
+    "common_name": "Indian Pond-Heron",
+    "scientific_name": "Ardeola grayii",
+    "gbif": {
+      "taxon_key": 2480905,
+      "match_type": "EXACT",
+      "matched_name": "Ardeola grayii (Sykes, 1832)",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_pond_heron_(Ardeola_grayii)_non_breeding.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-pond-heron/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-pond-heron/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/indian-pond-heron/map-india.webp",
+          "occurrence_count": 766349,
+          "inat_observations": 13262,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A small, hunched heron found at almost every pond and rice field. At rest it is a dull, streaky brown and easily overlooked, but the moment it flies the wings, rump and tail flash pure white. In the breeding season the back turns maroon and the head and neck plain yellowish-buff. Often lets people come very close before flying. About 45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_pond_heron"
+  },
+  {
+    "id": "eastern-cattle-egret",
+    "category": "birds",
+    "common_name": "Eastern Cattle-Egret",
+    "scientific_name": "Bubulcus coromandus",
+    "gbif": {
+      "taxon_key": 6066393,
+      "match_type": "EXACT",
+      "matched_name": "Bubulcus coromandus (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Hari K  Patibanda",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Cattle_Egret_Balancing_on_a_Goat_(50126917227).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/eastern-cattle-egret/primary.webp"
+      },
+      "thumb": {
+        "file": "images/eastern-cattle-egret/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/eastern-cattle-egret/map-india.webp",
+          "occurrence_count": 96,
+          "inat_observations": 10163,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A small, stocky white heron that walks among cattle and buffalo or behind ploughs, catching the insects they disturb. The bill is yellow and the neck short and thick. In the breeding season the head, neck and back turn golden-orange. The Little Egret is slimmer, with a black bill. In the evening flocks fly to shared roosts. 46-56cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Eastern_cattle_egret"
+  },
+  {
+    "id": "little-egret",
+    "category": "birds",
+    "common_name": "Little Egret",
+    "scientific_name": "Egretta garzetta",
+    "gbif": {
+      "taxon_key": 2480876,
+      "match_type": "EXACT",
+      "matched_name": "Egretta garzetta (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_Photograph_by_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/little-egret/primary.webp"
+      },
+      "thumb": {
+        "file": "images/little-egret/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/little-egret/map-india.webp",
+          "occurrence_count": 457027,
+          "inat_observations": 7569,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A slim white heron with a thin black bill, black legs and bright yellow toes, which are the best clue. When breeding it has two long, thin plumes on the back of the head and lacy feathers on the back and breast. It hunts actively in shallow water, running about and stirring the mud with its feet. 55-65cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Little_egret"
+  },
+  {
+    "id": "painted-stork",
+    "category": "birds",
+    "common_name": "Painted Stork",
+    "scientific_name": "Mycteria leucocephala",
+    "gbif": {
+      "taxon_key": 2481938,
+      "match_type": "EXACT",
+      "matched_name": "Mycteria leucocephala (Pennant, 1769)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Swardeepak",
+        "source": "https://commons.wikimedia.org/wiki/File:P-Stork-Sandeep.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/painted-stork/primary.webp"
+      },
+      "thumb": {
+        "file": "images/painted-stork/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/painted-stork/map-india.webp",
+          "occurrence_count": 163662,
+          "inat_observations": 6346,
+          "inat_hidden": 7
+        }
+      }
+    },
+    "description": "A tall white stork with a heavy yellow bill that droops at the tip and bare orange skin on the head. The black and white band across the breast and the soft pink feathers over the tail are unmistakable. It wades with its bill open under water and sweeps it from side to side. Nests in noisy colonies in trees. 93-102cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Painted_stork"
+  },
+  {
+    "id": "asian-openbill",
+    "category": "birds",
+    "common_name": "Asian Openbill",
+    "scientific_name": "Anastomus oscitans",
+    "gbif": {
+      "taxon_key": 5229410,
+      "match_type": "EXACT",
+      "matched_name": "Anastomus oscitans (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Asian_openbill_(Anastomus_oscitans)_Pearaing.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-openbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-openbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/asian-openbill/map-india.webp",
+          "occurrence_count": 213648,
+          "inat_observations": 5640,
+          "inat_hidden": 5
+        }
+      }
+    },
+    "description": "A small grey or white stork with glossy black flight feathers and tail. The bill explains the name: when it is closed, a gap stays open between the two halves, which can be seen from surprisingly far. Young birds do not have the gap yet. Feeds mainly on large snails in marshes and rice fields. About 68cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_openbill"
+  },
+  {
+    "id": "black-headed-ibis",
+    "category": "birds",
+    "common_name": "Black-headed Ibis",
+    "scientific_name": "Threskiornis melanocephalus",
+    "gbif": {
+      "taxon_key": 2480767,
+      "match_type": "EXACT",
+      "matched_name": "Threskiornis melanocephalus (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Threskiornithidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Hari Krishnan",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-headed_Ibis_(Threskiornis_melanocephalus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-headed-ibis/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-headed-ibis/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/black-headed-ibis/map-india.webp",
+          "occurrence_count": 238788,
+          "inat_observations": 4668,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A white wading bird with a bare, black head and neck and a long, down-curved black bill. Nothing else in India has that combination; the Glossy and Red-naped Ibis are dark all over. Walks in marshes, wet fields and sometimes at rubbish tips, probing the mud, often in groups. 65-76cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-headed_ibis"
+  },
+  {
+    "id": "purple-heron",
+    "category": "birds",
+    "common_name": "Purple Heron",
+    "scientific_name": "Ardea purpurea",
+    "gbif": {
+      "taxon_key": 2480934,
+      "match_type": "EXACT",
+      "matched_name": "Ardea purpurea Linnaeus, 1766",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Pierre Dalous",
+        "source": "https://commons.wikimedia.org/wiki/File:Ardpur2_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/purple-heron/primary.webp"
+      },
+      "thumb": {
+        "file": "images/purple-heron/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/purple-heron/map-india.webp",
+          "occurrence_count": 243070,
+          "inat_observations": 4592,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slim, dark heron that prefers to hide in reeds. The long, snake-like neck is rusty with black stripes, the back is dark slate-purple and the crown is black. Smaller, darker and thinner than the Grey Heron. In flight the neck makes a deep, angular bulge and the feet look large. 78-97cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Purple_heron"
+  },
+  {
+    "id": "glossy-ibis",
+    "category": "birds",
+    "common_name": "Glossy Ibis",
+    "scientific_name": "Plegadis falcinellus",
+    "gbif": {
+      "taxon_key": 2480773,
+      "match_type": "EXACT",
+      "matched_name": "Plegadis falcinellus (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Threskiornithidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Chuck Homler, Focus On Wildlife",
+        "source": "https://commons.wikimedia.org/wiki/File:Glossy_ibis.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/glossy-ibis/primary.webp"
+      },
+      "thumb": {
+        "file": "images/glossy-ibis/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/glossy-ibis/map-india.webp",
+          "occurrence_count": 145036,
+          "inat_observations": 3590,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slender ibis that looks black at a distance, but in good light is deep chestnut with shining green and purple wings. The long, down-curved bill and long legs separate it from herons. Flocks feed in shallow marshes and wet fields and fly in lines with their necks stretched out. 48-66cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Glossy_ibis"
+  },
+  {
+    "id": "medium-egret",
+    "category": "birds",
+    "common_name": "Medium Egret",
+    "scientific_name": "Ardea intermedia",
+    "gbif": {
+      "taxon_key": 4352345,
+      "match_type": "EXACT",
+      "matched_name": "Ardea intermedia Wagler, 1829",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Rison Thumboor from Thrissur, India",
+        "source": "https://commons.wikimedia.org/wiki/File:Intermediate_Egret_(23385032726).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/medium-egret/primary.webp"
+      },
+      "thumb": {
+        "file": "images/medium-egret/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/medium-egret/map-india.webp",
+          "occurrence_count": 255117,
+          "inat_observations": 3428,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A white egret, as the name says, of middle size. Compared with the Great Egret it has a shorter, thicker yellow bill and a rounder head, and the line of the gape stops below the eye instead of running behind it. The Little Egret has a black bill and yellow feet. The bill turns black during breeding. Stalks slowly in marshes and wet fields. 56-72cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Medium_egret"
+  },
+  {
+    "id": "red-naped-ibis",
+    "category": "birds",
+    "common_name": "Red-naped Ibis",
+    "scientific_name": "Pseudibis papillosa",
+    "gbif": {
+      "taxon_key": 2480778,
+      "match_type": "EXACT",
+      "matched_name": "Pseudibis papillosa (Temminck, 1824)",
+      "rank": "SPECIES",
+      "family": "Threskiornithidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Pair_of_Red-naped_ibis_(Pseudibis_papillosa).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-naped-ibis/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-naped-ibis/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/red-naped-ibis/map-india.webp",
+          "occurrence_count": 139771,
+          "inat_observations": 3034,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A dark ibis of dry fields and open land, less tied to water than the others. Look for the patch of warty red skin on the back of the head and the white patch on the shoulder. The bill is long and curved, the legs are reddish. The loud, nasal scream, often given in flight, carries far. About 60-68cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Red-naped_ibis"
+  },
+  {
+    "id": "asian-woolly-necked-stork",
+    "category": "birds",
+    "common_name": "Asian Woolly-necked Stork",
+    "scientific_name": "Ciconia episcopus",
+    "gbif": {
+      "taxon_key": 2481918,
+      "match_type": "EXACT",
+      "matched_name": "Ciconia episcopus (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Woolly-necked_Stork_(Ciconia_episcopus)_Photograph_By_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-woolly-necked-stork/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-woolly-necked-stork/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/asian-woolly-necked-stork/map-india.webp",
+          "occurrence_count": 77384,
+          "inat_observations": 2195,
+          "inat_hidden": 2195,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A glossy black stork with a fluffy white neck and a black skullcap, so it seems to wear a white scarf. The belly and undertail are white, the legs red and the bill dark. Usually alone or in pairs, walking slowly through marshes, wet meadows and fields. 75-92cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_woolly-necked_stork"
+  },
+  {
+    "id": "eurasian-spoonbill",
+    "category": "birds",
+    "common_name": "Eurasian Spoonbill",
+    "scientific_name": "Platalea leucorodia",
+    "gbif": {
+      "taxon_key": 2480801,
+      "match_type": "EXACT",
+      "matched_name": "Platalea leucorodia Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Threskiornithidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Andreas Trepte",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill-2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/eurasian-spoonbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/eurasian-spoonbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/eurasian-spoonbill/map-india.webp",
+          "occurrence_count": 60528,
+          "inat_observations": 1674,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A tall white bird that is easy to name once the bill is seen: long, black and flattened into a spoon with a yellow tip. In the breeding season it has a crest and a yellowish patch on the breast. Flocks feed by sweeping the half-open bill from side to side through shallow water. Flies with the neck stretched out, unlike an egret. 80-90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Eurasian_spoonbill"
+  },
+  {
+    "id": "western-reef-heron",
+    "category": "birds",
+    "common_name": "Western Reef Heron",
+    "scientific_name": "Egretta gularis",
+    "gbif": {
+      "taxon_key": 2480898,
+      "match_type": "EXACT",
+      "matched_name": "Egretta gularis (Bosc, 1792)",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Western_reef_egret_(Egretta_gularis_schistacea)_dark_morph.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/western-reef-heron/primary.webp"
+      },
+      "thumb": {
+        "file": "images/western-reef-heron/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/western-reef-heron/map-india.webp",
+          "occurrence_count": 28015,
+          "inat_observations": 1238,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A heron of the seashore, mostly along the west coast. It comes in two colours: dark slate-grey with a white throat, or all white. The white form looks like a Little Egret but has a thicker, yellowish to brownish bill with a slightly curved outline. Feeds very actively on tidal flats and rocks. 55-65cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Western_reef_heron"
+  },
+  {
+    "id": "lesser-adjutant",
+    "category": "birds",
+    "common_name": "Lesser Adjutant",
+    "scientific_name": "Leptoptilos javanicus",
+    "gbif": {
+      "taxon_key": 2481947,
+      "match_type": "EXACT",
+      "matched_name": "Leptoptilos javanicus (Horsfield, 1821)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Irothu",
+        "source": "https://commons.wikimedia.org/wiki/File:Lesser_Adjutant_,Yala_National_Park_.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/lesser-adjutant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/lesser-adjutant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/lesser-adjutant/map-india.webp",
+          "occurrence_count": 23498,
+          "inat_observations": 942,
+          "inat_hidden": 942,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tall stork with a nearly naked head and neck and a huge, pale bill. The wings and back are uniformly dark and glossy, the belly white. It is smaller than the Greater Adjutant and never has a hanging throat pouch or a pale band on the wing. Usually alone, in marshes and wet fields near forest. 110-120cm tall.",
+    "description_source": "https://en.wikipedia.org/wiki/Lesser_adjutant"
+  },
+  {
+    "id": "black-necked-stork",
+    "category": "birds",
+    "common_name": "Black-necked Stork",
+    "scientific_name": "Ephippiorhynchus asiaticus",
+    "gbif": {
+      "taxon_key": 2481905,
+      "match_type": "EXACT",
+      "matched_name": "Ephippiorhynchus asiaticus (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-necked_Stork_-112_Nightcliff.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-necked-stork/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-necked-stork/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/black-necked-stork/map-india.webp",
+          "occurrence_count": 17620,
+          "inat_observations": 569,
+          "inat_hidden": 569,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A very tall, elegant stork with a glossy blue-black head, neck and bill, white body and bright red legs. In flight the wings are white with one broad black band down the middle. The female has a yellow eye, the male a dark one. Usually seen in pairs in large, undisturbed wetlands. 110-137cm tall.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-necked_stork"
+  },
+  {
+    "id": "greater-adjutant",
+    "category": "birds",
+    "common_name": "Greater Adjutant",
+    "scientific_name": "Leptoptilos dubius",
+    "gbif": {
+      "taxon_key": 2481945,
+      "match_type": "EXACT",
+      "matched_name": "Leptoptilos dubius (Gmelin, 1789)",
+      "rank": "SPECIES",
+      "family": "Ciconiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin S Krishnappa",
+        "source": "https://commons.wikimedia.org/wiki/File:Leptoptilos_dubius_(Assam,_2007).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/greater-adjutant/primary.webp"
+      },
+      "thumb": {
+        "file": "images/greater-adjutant/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/greater-adjutant/map-india.webp",
+          "occurrence_count": 5517,
+          "inat_observations": 346,
+          "inat_hidden": 346,
+          "approximate": true
+        }
+      }
+    },
+    "description": "One of the largest storks in the world, now rare and mostly found in Assam and Bihar. The head and neck are bare and pinkish, the bill is huge, and a loose, reddish pouch hangs from the neck. A pale grey band shows on the dark wing. Often gathers at rubbish dumps as well as marshes. 145-150cm tall.",
+    "description_source": "https://en.wikipedia.org/wiki/Greater_adjutant"
+  },
+  {
+    "id": "white-bellied-heron",
+    "category": "birds",
+    "common_name": "White-bellied Heron",
+    "scientific_name": "Ardea insignis",
+    "gbif": {
+      "taxon_key": 2480930,
+      "match_type": "EXACT",
+      "matched_name": "Ardea insignis Hume, 1878",
+      "rank": "SPECIES",
+      "family": "Ardeidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rohit Naniwadekar",
+        "source": "https://commons.wikimedia.org/wiki/File:White-Bellied_Heron_DSCN1518_06,_crop.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-bellied-heron/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-bellied-heron/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Herons, storks & ibises",
+        "map": {
+          "file": "images/white-bellied-heron/map-india.webp",
+          "occurrence_count": 217,
+          "inat_observations": 20,
+          "inat_hidden": 20,
+          "approximate": true
+        }
+      }
+    },
+    "description": "One of the rarest herons in the world, found along clear forest rivers in Arunachal Pradesh and Assam. Very large and evenly dark grey, with a clear white belly and long silvery plumes on the neck. The Grey Heron is smaller and paler, with a white neck. In flight the wing is dark above and white below in front. About 1.3m.",
+    "description_source": "https://en.wikipedia.org/wiki/White-bellied_heron"
+  },
+  {
+    "id": "coppersmith-barbet",
+    "category": "birds",
+    "common_name": "Coppersmith Barbet",
+    "scientific_name": "Psilopogon haemacephalus",
+    "gbif": {
+      "taxon_key": 7691806,
+      "match_type": "EXACT",
+      "matched_name": "Psilopogon haemacephalus (P.L.S.M\u00fcller, 1776)",
+      "rank": "SPECIES",
+      "family": "Megalaimidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Coppersmith_Barbet_(Megalaima_haemacephala)_by_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/coppersmith-barbet/primary.webp"
+      },
+      "thumb": {
+        "file": "images/coppersmith-barbet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/coppersmith-barbet/map-india.webp",
+          "occurrence_count": 414876,
+          "inat_observations": 4594,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stout, sparrow-sized green bird that is heard all day long in towns and gardens: a steady, metallic \"tuk, tuk, tuk\", like a small hammer on copper. The forehead and breast patch are crimson, the throat and area around the eye yellow, and the pale belly has green streaks. Often sits on a bare treetop in the morning sun. 15-17cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Coppersmith_barbet"
+  },
+  {
+    "id": "black-rumped-flameback",
+    "category": "birds",
+    "common_name": "Black-rumped Flameback",
+    "scientific_name": "Dinopium benghalense",
+    "gbif": {
+      "taxon_key": 5228816,
+      "match_type": "EXACT",
+      "matched_name": "Dinopium benghalense (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Picidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Swardeepak",
+        "source": "https://commons.wikimedia.org/wiki/File:BR-FlamebackM-Sandeep.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-rumped-flameback/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-rumped-flameback/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/black-rumped-flameback/map-india.webp",
+          "occurrence_count": 294310,
+          "inat_observations": 4477,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The common golden-backed woodpecker of gardens and groves. The black throat with fine white marks, the black rump and the lack of a double moustache line tell it from larger flamebacks, which have a red rump. The male has a fully red crest; in the female the front of the crown is black with white dots. Flies with a loud, laughing rattle. 26-29cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-rumped_flameback"
+  },
+  {
+    "id": "indian-grey-hornbill",
+    "category": "birds",
+    "common_name": "Indian Grey Hornbill",
+    "scientific_name": "Ocyceros birostris",
+    "gbif": {
+      "taxon_key": 2475923,
+      "match_type": "EXACT",
+      "matched_name": "Ocyceros birostris (Scopoli, 1786)",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_Grey_Hornbill_I_IMG_4051.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-grey-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-grey-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/indian-grey-hornbill/map-india.webp",
+          "occurrence_count": 196719,
+          "inat_observations": 3731,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "The only hornbill commonly seen in towns and gardens across the plains. Brownish-grey all over, with a pale belly, a long tail with a dark band and a white tip, and a curved, dark bill topped by a small, pointed casque. Pairs or small groups glide between fruiting fig trees, with a shrill, kite-like call. About 61cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_grey_hornbill"
+  },
+  {
+    "id": "common-hoopoe",
+    "category": "birds",
+    "common_name": "Common Hoopoe",
+    "scientific_name": "Upupa epops",
+    "gbif": {
+      "taxon_key": 2498415,
+      "match_type": "EXACT",
+      "matched_name": "Upupa epops Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Upupidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Greg Schechter from San Francisco, USA",
+        "source": "https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_(6497645007).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-hoopoe/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-hoopoe/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/common-hoopoe/map-india.webp",
+          "occurrence_count": 161890,
+          "inat_observations": 3450,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Impossible to confuse in India: sandy-pink with bold black and white bars on the wings, a long, thin, curved bill and a crest of black-tipped feathers that opens like a fan. Walks on lawns and open ground, probing for insects. The flight is floppy and butterfly-like. Calls a soft \"hoop-hoop-hoop\". 25-32cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Common_hoopoe"
+  },
+  {
+    "id": "white-cheeked-barbet",
+    "category": "birds",
+    "common_name": "White-cheeked Barbet",
+    "scientific_name": "Psilopogon viridis",
+    "gbif": {
+      "taxon_key": 7796884,
+      "match_type": "EXACT",
+      "matched_name": "Psilopogon viridis (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Megalaimidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rehman Abubakr",
+        "source": "https://commons.wikimedia.org/wiki/File:White-cheeked_barbet_Christ_University_-_Birdwalk_(2).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-cheeked-barbet/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-cheeked-barbet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/white-cheeked-barbet/map-india.webp",
+          "occurrence_count": 442795,
+          "inat_observations": 2979,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A green barbet of southern India's gardens and hills, with a brown head streaked with white and a broad white stripe on the cheek. The bill is pale pink. The loud \"kot-roo, kot-roo\" goes on for most of the day, while the bird sits still and is hard to find in the leaves. Smaller than the Brown-headed Barbet, which has yellow around the eye. 16.5-18.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/White-cheeked_barbet"
+  },
+  {
+    "id": "malabar-grey-hornbill",
+    "category": "birds",
+    "common_name": "Malabar Grey Hornbill",
+    "scientific_name": "Ocyceros griseus",
+    "gbif": {
+      "taxon_key": 2475924,
+      "match_type": "EXACT",
+      "matched_name": "Ocyceros griseus (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "derivative work: Snowmanradio (talk)\nOcyceros_griseus_-India-6.jpg: Lip Kee Yap",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocyceros_griseus_-India-6-4c.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-grey-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-grey-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/malabar-grey-hornbill/map-india.webp",
+          "occurrence_count": 52196,
+          "inat_observations": 1265,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A hornbill found only in the Western Ghats. Grey-brown with a broad pale eyebrow running down to the neck and a dark tail with white tips. The bill is orange-yellow and, unlike in other hornbills, has no casque on top. Its loud, cackling laugh is one of the typical sounds of these forests. 45-58cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_grey_hornbill"
+  },
+  {
+    "id": "brown-headed-barbet",
+    "category": "birds",
+    "common_name": "Brown-headed Barbet",
+    "scientific_name": "Psilopogon zeylanicus",
+    "gbif": {
+      "taxon_key": 7760921,
+      "match_type": "EXACT",
+      "matched_name": "Psilopogon zeylanicus (J.F.Gmelin, 1788)",
+      "rank": "SPECIES",
+      "family": "Megalaimidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Brown-headed_barbet_(Psilopogon_zeylanicus_zeylanicus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-headed-barbet/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brown-headed-barbet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/brown-headed-barbet/map-india.webp",
+          "occurrence_count": 159444,
+          "inat_observations": 1225,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large green barbet with a brown head, neck and breast marked with pale streaks. The big patch of bare yellow-orange skin around the eye and the heavy reddish bill identify it. It calls a loud, repeated \"kutroo, kutroo\", and others soon join in. Common in wooded gardens, wherever there are fig trees. About 27cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown-headed_barbet"
+  },
+  {
+    "id": "blue-throated-barbet",
+    "category": "birds",
+    "common_name": "Blue-throated Barbet",
+    "scientific_name": "Psilopogon asiaticus",
+    "gbif": {
+      "taxon_key": 7528533,
+      "match_type": "EXACT",
+      "matched_name": "Psilopogon asiaticus (Latham, 1790)",
+      "rank": "SPECIES",
+      "family": "Megalaimidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Timothy A. Gonsalves",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue-throated_Barbet_Sasatgre_West_Garo_crop_Oct24_A7CR_03684.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blue-throated-barbet/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blue-throated-barbet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/blue-throated-barbet/map-india.webp",
+          "occurrence_count": 81839,
+          "inat_observations": 1111,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stocky green barbet of the Himalayan foothills and the north-east, also in Kolkata's gardens. The face, throat and upper neck are pale blue, and the red crown is crossed by a black band. Sits quietly among leaves and gives itself away with a loud, three-note call repeated over and over. 19-22cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blue-throated_barbet"
+  },
+  {
+    "id": "great-hornbill",
+    "category": "birds",
+    "common_name": "Great Hornbill",
+    "scientific_name": "Buceros bicornis",
+    "gbif": {
+      "taxon_key": 2476012,
+      "match_type": "EXACT",
+      "matched_name": "Buceros bicornis Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/great-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/great-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/great-hornbill/map-india.webp",
+          "occurrence_count": 12095,
+          "inat_observations": 748,
+          "inat_hidden": 748,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A huge black and white forest bird with an enormous yellow bill and a flat, yellow casque on top. The neck is yellowish, there is a broad pale bar across the wing, and the white tail has a black band. The wingbeats are so loud that you often hear it before you see it. Look at fruiting fig trees in the Western Ghats and the Himalayan foothills. 95-130cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Great_hornbill"
+  },
+  {
+    "id": "malabar-pied-hornbill",
+    "category": "birds",
+    "common_name": "Malabar Pied Hornbill",
+    "scientific_name": "Anthracoceros coronatus",
+    "gbif": {
+      "taxon_key": 2475988,
+      "match_type": "EXACT",
+      "matched_name": "Anthracoceros coronatus (Boddaert, 1783)",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_male.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-pied-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-pied-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/malabar-pied-hornbill/map-india.webp",
+          "occurrence_count": 20251,
+          "inat_observations": 710,
+          "inat_hidden": 710,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A black hornbill with a white belly and a yellow bill with a large, mostly black casque. The outer tail feathers are completely white, which is the best way to tell it from the Oriental Pied Hornbill, whose black tail has only white tips. Found in forest with big fig trees in central and western India. About 65cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_pied_hornbill"
+  },
+  {
+    "id": "oriental-pied-hornbill",
+    "category": "birds",
+    "common_name": "Oriental Pied Hornbill",
+    "scientific_name": "Anthracoceros albirostris",
+    "gbif": {
+      "taxon_key": 2475991,
+      "match_type": "EXACT",
+      "matched_name": "Anthracoceros albirostris (Shaw, 1808)",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Oriental_pied_hornbill_(Anthracoceros_albirostris)_male_(l)_female_(r).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/oriental-pied-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/oriental-pied-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/oriental-pied-hornbill/map-india.webp",
+          "occurrence_count": 19342,
+          "inat_observations": 531,
+          "inat_hidden": 9
+        }
+      }
+    },
+    "description": "A black hornbill with a white belly and a pale yellow bill and casque with some black on it. The tail is black with white tips only, while the Malabar Pied Hornbill has completely white outer tail feathers. Lives in the Himalayan foothills, the north-east and nearby plains, often in noisy groups at fig trees. 55-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Oriental_pied_hornbill"
+  },
+  {
+    "id": "malabar-flameback",
+    "category": "birds",
+    "common_name": "Malabar Flameback",
+    "scientific_name": "Chrysocolaptes socialis",
+    "gbif": {
+      "taxon_key": 11746102,
+      "match_type": "EXACT",
+      "matched_name": "Chrysocolaptes socialis Koelz, 1939",
+      "rank": "SPECIES",
+      "family": "Picidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shino jacob koottanad",
+        "source": "https://commons.wikimedia.org/wiki/File:Greater_flameback_woodpecker_male.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-flameback/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-flameback/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/malabar-flameback/map-india.webp",
+          "occurrence_count": 33599,
+          "inat_observations": 481,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large golden-backed woodpecker of the Western Ghats. The red rump, the double black moustache line and a white patch on the back of the neck separate it from the Black-rumped Flameback. The male's crest is red, the female's black with white spots. It has a long, pale bill and works on large trunks in good forest. About 30cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_flameback"
+  },
+  {
+    "id": "rufous-necked-hornbill",
+    "category": "birds",
+    "common_name": "Rufous-necked Hornbill",
+    "scientific_name": "Aceros nipalensis",
+    "gbif": {
+      "taxon_key": 5228459,
+      "match_type": "EXACT",
+      "matched_name": "Aceros nipalensis (Hodgson, 1829)",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Rufous-necked_Hornbill_Mahananda_Wildlife_Sanctuary_West_Bengal_India_06.12.2015.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rufous-necked-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rufous-necked-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/rufous-necked-hornbill/map-india.webp",
+          "occurrence_count": 3980,
+          "inat_observations": 154,
+          "inat_hidden": 154,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large hornbill of hill forest in the north-east, most easily seen in Arunachal Pradesh. The male has a rufous head, neck and underparts; the female is black. Both have a tail with a white outer half, blue skin around the eye, a red throat pouch and dark ridges on the upper bill, which has no real casque. 90-120cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rufous-necked_hornbill"
+  },
+  {
+    "id": "andaman-woodpecker",
+    "category": "birds",
+    "common_name": "Andaman Woodpecker",
+    "scientific_name": "Dryocopus hodgei",
+    "gbif": {
+      "taxon_key": 5228837,
+      "match_type": "EXACT",
+      "matched_name": "Dryocopus hodgei (Blyth, 1860)",
+      "rank": "SPECIES",
+      "family": "Picidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "suhasanand",
+        "source": "https://commons.wikimedia.org/wiki/File:Andaman_Woodpecker_(Dryocopus_hodgei)_on_a_tree.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/andaman-woodpecker/primary.webp"
+      },
+      "thumb": {
+        "file": "images/andaman-woodpecker/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/andaman-woodpecker/map-india.webp",
+          "occurrence_count": 3221,
+          "inat_observations": 78,
+          "inat_hidden": 78,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large, dark woodpecker found only in the Andaman Islands, in tall, open forest. Slate-black all over with a bright red crest and a pale yellow eye. The male also has a red forehead and cheek stripe. No other large black woodpecker lives on the islands. Usually in pairs, calling loudly. About 38cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Andaman_woodpecker"
+  },
+  {
+    "id": "narcondam-hornbill",
+    "category": "birds",
+    "common_name": "Narcondam Hornbill",
+    "scientific_name": "Rhyticeros narcondami",
+    "gbif": {
+      "taxon_key": 7559341,
+      "match_type": "EXACT",
+      "matched_name": "Rhyticeros narcondami Hume, 1873",
+      "rank": "SPECIES",
+      "family": "Bucerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Rohit Naniwadekar",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhyticeros_narcondami_-_Rohit_Naniwadekar_-_61708581.jpeg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/narcondam-hornbill/primary.webp"
+      },
+      "thumb": {
+        "file": "images/narcondam-hornbill/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Hornbills, hoopoes & woodpeckers",
+        "map": {
+          "file": "images/narcondam-hornbill/map-india.webp",
+          "occurrence_count": 228,
+          "inat_observations": 37,
+          "inat_hidden": 37,
+          "approximate": true
+        }
+      }
+    },
+    "description": "Lives only on Narcondam, a small volcanic island in the Andaman Sea, where a few hundred to about a thousand birds remain. The male has a rufous head and neck and a black body with a green gloss; the female is all black. Both have a white tail, a bluish-white throat and a pale bill with a few folds at the base. About 66cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Narcondam_hornbill"
+  },
+  {
+    "id": "white-throated-kingfisher",
+    "category": "birds",
+    "common_name": "White-throated Kingfisher",
+    "scientific_name": "Halcyon smyrnensis",
+    "gbif": {
+      "taxon_key": 5228328,
+      "match_type": "EXACT",
+      "matched_name": "Halcyon smyrnensis (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Alcedinidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_(Halcyon_smyrnensis)_Galle.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-throated-kingfisher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-throated-kingfisher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Kingfishers, bee-eaters & rollers",
+        "map": {
+          "file": "images/white-throated-kingfisher/map-india.webp",
+          "occurrence_count": 917847,
+          "inat_observations": 12401,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A large, bright kingfisher that is common far from water, often on wires over fields and gardens. The back and wings are brilliant blue, the head and belly chocolate brown, the throat and breast white, and the heavy bill red. White patches flash in the wings as it flies. The loud, laughing call carries far. 27-28cm.",
+    "description_source": "https://en.wikipedia.org/wiki/White-throated_kingfisher"
+  },
+  {
+    "id": "asian-green-bee-eater",
+    "category": "birds",
+    "common_name": "Asian Green Bee-eater",
+    "scientific_name": "Merops orientalis",
+    "gbif": {
+      "taxon_key": 2475410,
+      "match_type": "EXACT",
+      "matched_name": "Merops orientalis Latham, 1801",
+      "rank": "SPECIES",
+      "family": "Meropidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_bee-eater_(Merops_orientalis)_with_blue_pansy_4_Jojawar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-green-bee-eater/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-green-bee-eater/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Kingfishers, bee-eaters & rollers",
+        "map": {
+          "file": "images/asian-green-bee-eater/map-india.webp",
+          "occurrence_count": 613743,
+          "inat_observations": 9994,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A slim, grass-green bird with a thin, curved bill, a black line through the eye and two long, thin feathers in the middle of the tail. The crown is washed with golden rufous. Sits on wires, fences and low twigs, sails out after an insect and returns to the same perch to beat it. 16-18cm, plus up to 7cm of tail streamers.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_green_bee-eater"
+  },
+  {
+    "id": "common-kingfisher",
+    "category": "birds",
+    "common_name": "Common Kingfisher",
+    "scientific_name": "Alcedo atthis",
+    "gbif": {
+      "taxon_key": 2475532,
+      "match_type": "EXACT",
+      "matched_name": "Alcedo atthis (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Alcedinidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Tony Wood",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-kingfisher/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-kingfisher/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Kingfishers, bee-eaters & rollers",
+        "map": {
+          "file": "images/common-kingfisher/map-india.webp",
+          "occurrence_count": 242336,
+          "inat_observations": 4868,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A sparrow-sized kingfisher with a large head and dagger-like bill. Bright greenish-blue above and orange below, with an orange patch on the cheek and a white mark on the neck. Often only seen as a blue streak shooting low over the water with a sharp whistle. The lower half of the bill is red in females. About 16cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Common_kingfisher"
+  },
+  {
+    "id": "blue-tailed-bee-eater",
+    "category": "birds",
+    "common_name": "Blue-tailed Bee-eater",
+    "scientific_name": "Merops philippinus",
+    "gbif": {
+      "taxon_key": 2475452,
+      "match_type": "EXACT",
+      "matched_name": "Merops philippinus Linnaeus, 1767",
+      "rank": "SPECIES",
+      "family": "Meropidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/blue-tailed-bee-eater/primary.webp"
+      },
+      "thumb": {
+        "file": "images/blue-tailed-bee-eater/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Kingfishers, bee-eaters & rollers",
+        "map": {
+          "file": "images/blue-tailed-bee-eater/map-india.webp",
+          "occurrence_count": 190168,
+          "inat_observations": 4266,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large green bee-eater with a blue rump and tail, usually near water. The face has a black stripe through the eye with thin blue edges, and the throat is yellowish turning to rusty brown. Clearly bigger than the Asian Green Bee-eater. Hunts in graceful sweeps, often in flocks, and nests in holes in sandy banks. About 29cm, including the streamers.",
+    "description_source": "https://en.wikipedia.org/wiki/Blue-tailed_bee-eater"
   }
 ]
