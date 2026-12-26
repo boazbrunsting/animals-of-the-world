@@ -18,7 +18,7 @@
  * or basemap is therefore never re-fetched once saved, so when replacing an
  * existing one, give the new one a new filename.
  */
-const CACHE_VERSION = 'v11';
+const CACHE_VERSION = 'v12';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = 'wildlog-images'; // same names as in index.html
 const STATE_CACHE = 'wildlog-state';

@@ -19,6 +19,7 @@ scripts/data/<region>_facts.json, this script
   * marks the map "approximate" if iNaturalist hides the exact locations of
     most of its records of the species there.
 
+New pictures are saved as WebP, at most 480 pixels and under 50 KB each.
 Then it refreshes the download sizes in regions.json.
 
     python3 scripts/build_region.py india               # everything not built yet
@@ -35,11 +36,13 @@ import argparse
 import csv
 import functools
 import hashlib
+import io
 import json
 import sys
 import time
 
-from PIL import Image
+import requests
+from PIL import Image, ImageOps
 
 import build_species as bs
 
@@ -62,6 +65,7 @@ TILE = 45               # degrees covered by one map tile, 4096 units wide
 CELL = 64               # units per square on the map, 0.7 degrees
 SEA_LIMIT = 3.4         # degrees, about 200 nautical miles
 SINCE = 1980            # older records say little about where a species lives now
+MAX_BYTES = 50_000      # per photo
 PHOTO_ROLES = ("primary", "secondary", "spoor", "droppings", "thumb")
 
 
@@ -72,7 +76,13 @@ def read_json(path, default=None):
 def get_patiently(url, params=None):
     """GET that waits as long as the server asks when it is rate limiting."""
     for attempt in range(10):
-        resp = bs.session.get(url, params=params, timeout=30)
+        try:
+            resp = bs.session.get(url, params=params, timeout=60)
+        except requests.RequestException:
+            if attempt == 9:
+                raise
+            time.sleep(5)
+            continue
         if resp.status_code != 429 and resp.status_code < 500:
             return resp
         wait = min(int(resp.headers.get("retry-after") or 5 * (attempt + 1)), 120)
@@ -103,6 +113,17 @@ def follow(query, title):
     return title
 
 
+def resized_url(info):
+    """Address of a resized copy. For a picture that is only little wider than
+    500 pixels, or smaller, Commons gives the original, and it blocks shared
+    addresses that fetch originals; the next standard size down is fine."""
+    url = info["thumburl"].split("?")[0]
+    if "/thumb/" in url:
+        return url
+    folder, name = url.split("/commons/")[1].rsplit("/", 1)
+    return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{folder}/{name}/330px-{name}"
+
+
 def find_photos(rows, facts):
     """{scientific name: photo info} using a few batched queries."""
     files = {r["scientific_name"]: facts[r["scientific_name"]].get("photo") for r in rows}
@@ -120,7 +141,7 @@ def find_photos(rows, facts):
     for i in range(0, len(names), 25):
         batch = names[i:i + 25]
         q = wiki_query(bs.COMMONS_ACTION_API, titles="|".join("File:" + files[n] for n in batch),
-                       prop="imageinfo", iiprop="extmetadata|url", iiurlwidth=960,
+                       prop="imageinfo", iiprop="extmetadata|url", iiurlwidth=500,
                        iiextmetadatafilter="LicenseShortName|Artist")
         by_title = {p["title"]: p.get("imageinfo") for p in q.get("pages", {}).values()}
         for name in batch:
@@ -132,7 +153,7 @@ def find_photos(rows, facts):
             if not bs.wiki_license_is_open(licence):
                 continue
             photos[name] = {
-                "url": info.get("thumburl") or info["url"],
+                "url": resized_url(info),
                 "credit": {
                     "license": licence,
                     "creator": bs._strip_html(meta.get("Artist", {}).get("value")) or "Unknown",
@@ -143,10 +164,34 @@ def find_photos(rows, facts):
     return photos
 
 
+def save_webp(im, dest, max_dim, quality):
+    """Save at most max_dim pixels wide or high and under MAX_BYTES."""
+    im = im.convert("RGB")
+    im.thumbnail((max_dim, max_dim), Image.LANCZOS)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    while True:
+        im.save(dest, "WEBP", quality=quality, method=6)
+        if dest.stat().st_size < MAX_BYTES:
+            return
+        quality -= 5
+
+
 def save_from_url(url, dest, max_dim, quality):
     time.sleep(1)
     resp = get_patiently(url)
-    return resp.ok and bs.save_thumbnail(resp.content, dest, max_dim=max_dim, quality=quality)
+    if not resp.ok:
+        return False
+    try:
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(resp.content)))
+        if min(im.size) < 80:
+            return False
+        if "A" in im.getbands() or "transparency" in im.info:
+            im = im.convert("RGBA")
+            im = Image.alpha_composite(Image.new("RGBA", im.size, (15, 26, 18, 255)), im)
+        save_webp(im, dest, max_dim, quality)
+    except OSError:
+        return False
+    return True
 
 
 def gbif_photo(taxon_key, country, exclude, **filters):
@@ -170,15 +215,15 @@ def build_images(row, sid, fact, photo, taxon_key, cfg, blocklist, flags):
     images, folder = {}, IMAGES_DIR / sid
     exclude = set(blocklist)
 
-    def add(role, url, credit, max_dim=bs.MAX_IMAGE_DIM, quality=76, **extra):
-        dest = folder / f"{role}.jpg"
+    def add(role, url, credit, max_dim=bs.MAX_IMAGE_DIM, quality=74, **extra):
+        dest = folder / f"{role}.webp"
         if save_from_url(url, dest, max_dim, quality):
             images[role] = {**credit, **extra, "file": str(dest.relative_to(ROOT))}
         else:
             flags.append(f"could not download/save {role} image")
 
     if photo and photo["credit"]["source"] not in exclude:
-        add("primary", photo["url"], photo["credit"], quality=bs.JPEG_QUALITY,
+        add("primary", photo["url"], photo["credit"], quality=78,
             **({"sex": fact["photo_sex"]} if fact.get("photo_sex") else {}))
     if "primary" not in images:
         found = gbif_photo(taxon_key, cfg["country"], exclude)
@@ -208,10 +253,8 @@ def build_images(row, sid, fact, photo, taxon_key, cfg, blocklist, flags):
                 add(role, *found, max_dim=360)
 
     if "primary" in images:
-        im = Image.open(folder / "primary.jpg")
-        im.thumbnail((120, 120), Image.LANCZOS)
-        im.save(folder / "thumb.jpg", "JPEG", quality=62, optimize=True)
-        images["thumb"] = {"file": f"images/{sid}/thumb.jpg"}
+        save_webp(Image.open(folder / "primary.webp"), folder / "thumb.webp", 120, 62)
+        images["thumb"] = {"file": f"images/{sid}/thumb.webp"}
     return images
 
 
@@ -284,10 +327,11 @@ def render_map(region, cells, dest):
     ax.set_aspect(1.08)                # 1/cos(latitude) in the middle of India
     ax.axis("off")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(dest, bbox_inches="tight", pad_inches=0.02, facecolor=fig.get_facecolor())
+    drawn = io.BytesIO()
+    fig.savefig(drawn, bbox_inches="tight", pad_inches=0.02, facecolor=fig.get_facecolor())
     plt.close(fig)
-    im = Image.open(dest).convert("RGB").quantize(colors=48, method=Image.MEDIANCUT)
-    im.save(dest, "PNG", optimize=True)
+    im = Image.open(drawn).convert("RGB").quantize(colors=48, method=Image.MEDIANCUT)
+    im.convert("RGB").save(dest, "WEBP", lossless=True, method=6)
 
 
 def inat_counts(name, cfg):
@@ -308,7 +352,7 @@ def build_map(row, region, sid, fact, taxon_key, cfg, flags):
         w, s, e, n = fact["map_bounds"]
         cells = [c for c in cells if w <= c[0] + c[2] / 2 <= e and s <= c[1] + c[2] / 2 <= n]
     records = sum(c[3] for c in cells)
-    dest = IMAGES_DIR / sid / f"map-{region}.png"
+    dest = IMAGES_DIR / sid / f"map-{region}.webp"
     render_map(region, cells, dest)
     result = {"file": str(dest.relative_to(ROOT)), "occurrence_count": records}
     total, hidden = inat_counts(fact.get("inat_name", row["scientific_name"]), cfg)

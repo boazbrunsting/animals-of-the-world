@@ -1,7 +1,7 @@
 # Animals of the World
 
 A wildlife sighting logbook — a Progressive Web App (PWA) for identifying and
-recording wildlife, region by region (Southern Africa, and India as a trial). Think "field guide + personal
+recording wildlife, region by region (Southern Africa and India). Think "field guide + personal
 Pokédex." Built to work fully offline in the bush and to be shared with friends.
 
 ## What it does
@@ -41,12 +41,14 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   level (some names include a subspecies). **Never change an existing `id`**: stored
   sightings and backups refer to it.
 - `images/` — bundled, resized images (photos, thumbnails, distribution maps:
-  `map.png` for Southern Africa, `map-<region>.png` for others).
+  `map.png` for Southern Africa, `map-<region>.png` or `.webp` for others). New ones are
+  **WebP, at most 480 px and under 50 KB**; older JPEG/PNG ones stay as they are.
 - `scripts/build_species.py` — Southern Africa: reads species.csv, builds from
   Wikimedia Commons (main photos) and GBIF (taxonomy, maps, other photos).
 - `scripts/build_region.py` — other regions: reads e.g. species_india.csv and
   `scripts/data/india_facts.json` (researched texts with their source URL and
-  `venomous` flag; a species is only built once it is in there). `--texts`, `--maps`
+  `venomous` flag; a species is only built once it is in there; `unsure` says what
+  should be double-checked). `--texts`, `--maps`
   and `--sizes` redo just that part. Maps are marked `approximate` when iNaturalist
   hides the exact locations of most records.
 - `maps/<region>.json` — offline vector basemaps for Map View, built from
@@ -101,8 +103,8 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 ## Scope & roadmap
 - Southern Africa: **birds and mammals** (370 species). Reptiles, insects and
   plants to be added later by expanding `species.csv` and re-running the build.
-- India: a **trial of 20 species** in four classes. The other species in
-  `species_india.csv` (593 in total) are built only after Boaz approves the trial.
+- India: **birds, mammals, reptiles and amphibians**, all 593 species of
+  `species_india.csv`.
 - **Next major feature**: friends following each other — a social "feed" tab to the
   right of My Sightings, showing friends' recent sightings. This needs a backend
   (accounts + database + sync), e.g. Supabase or Firebase. It changes the app from
