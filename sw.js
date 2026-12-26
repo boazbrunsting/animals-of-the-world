@@ -15,7 +15,7 @@
  * is therefore never re-fetched once saved, so when replacing an existing
  * image, give the new one a new filename.
  */
-const CACHE_VERSION = 'v8';
+const CACHE_VERSION = 'v9';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = 'wildlog-images'; // same name as in index.html
 
