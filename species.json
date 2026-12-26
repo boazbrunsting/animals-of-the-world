@@ -23607,5 +23607,3865 @@
     },
     "description": "A pale brown vulture that breeds on cliffs and old forts, for example in Rajasthan and Madhya Pradesh. The head and long neck are dark and almost bare, the bill pale, and there is a white ruff at the base of the neck. The White-rumped Vulture is darker with a white lower back. Numbers fell by more than 90% after the cattle drug diclofenac came into use. 89-103cm.",
     "description_source": "https://en.wikipedia.org/wiki/Indian_vulture"
+  },
+  {
+    "id": "mugger-crocodile",
+    "category": "reptiles",
+    "common_name": "Mugger Crocodile",
+    "scientific_name": "Crocodylus palustris",
+    "gbif": {
+      "taxon_key": 2441350,
+      "match_type": "EXACT",
+      "matched_name": "Crocodylus palustris (Lesson, 1831)",
+      "rank": "SPECIES",
+      "family": "Crocodylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mugger_crocodile_(Crocodylus_palustris)_Gal_Oya.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/mugger-crocodile/primary.webp"
+      },
+      "thumb": {
+        "file": "images/mugger-crocodile/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Crocodiles & gharials",
+        "map": {
+          "file": "images/mugger-crocodile/map-india.webp",
+          "occurrence_count": 1758,
+          "inat_observations": 2043,
+          "inat_hidden": 2043,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The common freshwater crocodile of rivers, reservoirs and ponds. Dark olive to grey-brown with a broad, blunt snout and four large raised scales on the neck. The Gharial has a very thin snout; the Saltwater Crocodile, near the coast, has a longer snout with two ridges and hardly any large scales behind the head. Lies on the bank with its mouth open. Dangerous to people. Mostly 2-4m.",
+    "description_source": "https://en.wikipedia.org/wiki/Mugger_crocodile"
+  },
+  {
+    "id": "saltwater-crocodile",
+    "category": "reptiles",
+    "common_name": "Saltwater Crocodile",
+    "scientific_name": "Crocodylus porosus",
+    "gbif": {
+      "taxon_key": 2441333,
+      "match_type": "EXACT",
+      "matched_name": "Crocodylus porosus Schneider, 1801",
+      "rank": "SPECIES",
+      "family": "Crocodylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm",
+        "source": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile(%27Maximo%27).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/saltwater-crocodile/primary.webp"
+      },
+      "thumb": {
+        "file": "images/saltwater-crocodile/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Crocodiles & gharials",
+        "map": {
+          "file": "images/saltwater-crocodile/map-india.webp",
+          "occurrence_count": 188,
+          "inat_observations": 258,
+          "inat_hidden": 16
+        }
+      }
+    },
+    "description": "The largest living reptile, found in the mangroves and river mouths of the east coast, such as Bhitarkanika and the Sundarbans, and in the Andamans and Nicobars. The head is long and heavy, with two ridges running from the eyes down the snout. Also swims in the sea. Extremely dangerous, so stay well away from the water's edge. Males often 4-5m, sometimes more.",
+    "description_source": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+  },
+  {
+    "id": "northern-house-gecko",
+    "category": "reptiles",
+    "common_name": "Northern House Gecko",
+    "scientific_name": "Hemidactylus flaviviridis",
+    "gbif": {
+      "taxon_key": 5960045,
+      "match_type": "EXACT",
+      "matched_name": "Hemidactylus flaviviridis R\u00fcppell, 1835",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Muhammad Sharif Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Hemidactylus_flaviviridis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/northern-house-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/northern-house-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/northern-house-gecko/map-india.webp",
+          "occurrence_count": 509,
+          "inat_observations": 1951,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The large, smooth gecko on house walls in northern and central India, usually beside a lamp at night. Pale grey to yellowish with faint darker bands, and a yellow belly. The skin is smooth, without the rows of bumps seen in Brook's House Gecko. It eats insects and is completely harmless. Up to about 18cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hemidactylus_flaviviridis"
+  },
+  {
+    "id": "common-house-gecko",
+    "category": "reptiles",
+    "common_name": "Common House Gecko",
+    "scientific_name": "Hemidactylus frenatus",
+    "gbif": {
+      "taxon_key": 9537238,
+      "match_type": "EXACT",
+      "matched_name": "Hemidactylus frenatus Dum\u00e9ril & Bibron, 1836",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Basile Morin",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_House_Gecko_with_open_mouth,_in_Laos.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-house-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-house-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/common-house-gecko/map-india.webp",
+          "occurrence_count": 705,
+          "inat_observations": 1814,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slim, pale gecko of houses in southern and eastern India, best known for its loud \"chuck-chuck-chuck\" call at night. Greyish to light brown, darker by day, with small spines along the sides of the tail. Waits near lamps for insects. Harmless, although many people wrongly believe it to be poisonous. 7.5-15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Common_house_gecko"
+  },
+  {
+    "id": "bark-gecko",
+    "category": "reptiles",
+    "common_name": "Bark Gecko",
+    "scientific_name": "Hemidactylus leschenaultii",
+    "gbif": {
+      "taxon_key": 5960023,
+      "match_type": "EXACT",
+      "matched_name": "Hemidactylus leschenaultii Dum\u00e9ril & Bibron, 1836",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Pradeep717",
+        "source": "https://commons.wikimedia.org/wiki/File:Hemidactylus_Leschenaultii.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bark-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bark-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/bark-gecko/map-india.webp",
+          "occurrence_count": 366,
+          "inat_observations": 1311,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large gecko of tree trunks, especially in dry country, and sometimes of houses. Grey with darker wavy crossbars or diamond shapes on the back, which match the bark very well, and white below. At night it hangs head-down on a trunk waiting for insects. Harmless. Up to about 17cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Leschenault's_leaf-toed_gecko"
+  },
+  {
+    "id": "spotted-house-gecko",
+    "category": "reptiles",
+    "common_name": "Spotted House Gecko",
+    "scientific_name": "Hemidactylus parvimaculatus",
+    "gbif": {
+      "taxon_key": 5843310,
+      "match_type": "EXACT",
+      "matched_name": "Hemidactylus parvimaculatus Deraniyagala, 1953",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Gihan Jayaweera",
+        "source": "https://commons.wikimedia.org/wiki/File:Hemidactylus_parvimaculatus_from_Sri_Lanka.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/spotted-house-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/spotted-house-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/spotted-house-gecko/map-india.webp",
+          "occurrence_count": 221,
+          "inat_observations": 1102,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small gecko of houses, walls and stones in the south. Light grey to tan with three rows of dark blotches down the back, many small bumps on the skin and rings of little spines on the tail. The belly is pinkish cream. Active at night and harmless. Very like Brook's House Gecko, with which it was long confused. Up to 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hemidactylus_parvimaculatus"
+  },
+  {
+    "id": "mysore-round-eyed-gecko",
+    "category": "reptiles",
+    "common_name": "Mysore Round-eyed Gecko",
+    "scientific_name": "Cnemaspis mysoriensis",
+    "gbif": {
+      "taxon_key": 7660527,
+      "match_type": "EXACT",
+      "matched_name": "Cnemaspis mysoriensis (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:C.mysoriensis_(4).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/mysore-round-eyed-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/mysore-round-eyed-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/mysore-round-eyed-gecko/map-india.webp",
+          "occurrence_count": 331,
+          "inat_observations": 869,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny gecko that is active by day, on rocks, walls and tree trunks around Bengaluru and the nearby hills. The pupils are round instead of slit-shaped as in house geckos. Mottled in brown and grey, so it is hard to see until it moves. Has slender toes without wide pads. Only a few centimetres long.",
+    "description_source": "https://en.wikipedia.org/wiki/Mysore_day_gecko"
+  },
+  {
+    "id": "brook-s-house-gecko",
+    "category": "reptiles",
+    "common_name": "Brook's House Gecko",
+    "scientific_name": "Hemidactylus brookii",
+    "gbif": {
+      "taxon_key": 5960063,
+      "match_type": "EXACT",
+      "matched_name": "Hemidactylus brookii Gray, 1845",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Brooke%27s_house_Gecko_(Hemidactylus_brookii).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brook-s-house-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brook-s-house-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/brook-s-house-gecko/map-india.webp",
+          "occurrence_count": 128,
+          "inat_observations": 1855,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, rough-skinned gecko of walls, stones and rubbish heaps. Yellowish to greyish brown with irregular dark spots, white below, and with rows of small, pointed bumps along the back and tail. The Northern House Gecko is larger and smooth. Hunts insects at night. Harmless. Up to about 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hemidactylus_brookii"
+  },
+  {
+    "id": "tokay-gecko",
+    "category": "reptiles",
+    "common_name": "Tokay Gecko",
+    "scientific_name": "Gekko gecko",
+    "gbif": {
+      "taxon_key": 2447367,
+      "match_type": "EXACT",
+      "matched_name": "Gekko gecko (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Gerard Chartier",
+        "source": "https://commons.wikimedia.org/wiki/File:Gekko_gecko_192144834.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/tokay-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/tokay-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/tokay-gecko/map-india.webp",
+          "occurrence_count": 175,
+          "inat_observations": 250,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very large gecko of the north-east and the islands, often in old houses and big trees. Blue-grey with orange-red spots, a big head and staring yellow-green eyes. The loud call at night, \"to-kay, to-kay\", gave it its name. Not venomous, but it bites hard and does not let go. 25-30cm, sometimes 40cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Tokay_gecko"
+  },
+  {
+    "id": "indian-golden-gecko",
+    "category": "reptiles",
+    "common_name": "Indian Golden Gecko",
+    "scientific_name": "Calodactylodes aureus",
+    "gbif": {
+      "taxon_key": 2446578,
+      "match_type": "EXACT",
+      "matched_name": "Calodactylodes aureus (Beddome, 1870)",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sachinraoherps121",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gecko_Habitat.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-golden-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-golden-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/indian-golden-gecko/map-india.webp",
+          "occurrence_count": 104,
+          "inat_observations": 201,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A gecko of caves and shady rock faces in the Eastern Ghats. Breeding males are bright golden yellow, while females and young are brown with a mottled pattern. The toe tips are very wide. Groups shelter in dark cracks, often near streams, and many white eggs may be stuck together on the rock. Active mostly at night.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_golden_gecko"
+  },
+  {
+    "id": "andaman-day-gecko",
+    "category": "reptiles",
+    "common_name": "Andaman Day Gecko",
+    "scientific_name": "Phelsuma andamanensis",
+    "gbif": {
+      "taxon_key": 7761164,
+      "match_type": "EXACT",
+      "matched_name": "Phelsuma andamanensis Blyth, 1861",
+      "rank": "SPECIES",
+      "family": "Gekkonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Kalyanvarma",
+        "source": "https://commons.wikimedia.org/wiki/File:Phelsuma_andamanense_002.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/andaman-day-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/andaman-day-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/andaman-day-gecko/map-india.webp",
+          "occurrence_count": 95,
+          "inat_observations": 118,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A bright green gecko that is active by day, found only in the Andaman Islands. It has red spots and stripes on the back and a reddish-brown stripe from the nostril to the ear; the male's tail is often turquoise. The belly is yellow or off-white. Look on banana plants, palms and house walls. Harmless. About 10-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Andaman_day_gecko"
+  },
+  {
+    "id": "common-leopard-gecko",
+    "category": "reptiles",
+    "common_name": "Common Leopard Gecko",
+    "scientific_name": "Eublepharis macularius",
+    "gbif": {
+      "taxon_key": 5221283,
+      "match_type": "EXACT",
+      "matched_name": "Eublepharis macularius (Blyth, 1854)",
+      "rank": "SPECIES",
+      "family": "Eublepharidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "George Chernilevsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Eublepharis_macularius_2009_G6.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-leopard-gecko/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-leopard-gecko/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Geckos",
+        "map": {
+          "file": "images/common-leopard-gecko/map-india.webp",
+          "occurrence_count": 12,
+          "inat_observations": 72,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A thick-tailed gecko that lives on the ground in dry, rocky country in the north-west. Yellowish with many dark spots; young ones have broad dark and pale bands. Unlike most geckos it has eyelids and no sticky toe pads, so it walks rather than climbs. Often feared by local people, but harmless. 18-28cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Leopard_gecko"
+  },
+  {
+    "id": "indian-garden-lizard",
+    "category": "reptiles",
+    "common_name": "Indian Garden Lizard",
+    "scientific_name": "Calotes versicolor",
+    "gbif": {
+      "taxon_key": 9125207,
+      "match_type": "EXACT",
+      "matched_name": "Calotes versicolor (Daudin, 1802)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sifat Sharker",
+        "source": "https://commons.wikimedia.org/wiki/File:OGL.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-garden-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-garden-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/indian-garden-lizard/map-india.webp",
+          "occurrence_count": 9389,
+          "inat_observations": 17948,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "The most familiar lizard of Indian gardens, often called bloodsucker, though it does no such thing. Light brown to grey with a crest of spines along the neck and back and a very long, thin tail. In the breeding season the male's head and shoulders turn bright red with a dark patch on the throat. Bobs its head on fences and bushes. Up to 37cm, mostly tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Oriental_garden_lizard"
+  },
+  {
+    "id": "rock-dragon",
+    "category": "reptiles",
+    "common_name": "Rock Dragon",
+    "scientific_name": "Psammophilus dorsalis",
+    "gbif": {
+      "taxon_key": 5226018,
+      "match_type": "EXACT",
+      "matched_name": "Psammophilus dorsalis (Gray, 1831)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Subhash Pulikkal",
+        "source": "https://commons.wikimedia.org/wiki/File:Peninsular_Rock_agama_-psammophilus_dorsalis_from_Nilambur_IMG_8942.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rock-dragon/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rock-dragon/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/rock-dragon/map-india.webp",
+          "occurrence_count": 1280,
+          "inat_observations": 3229,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A flat-bodied lizard of bare rocks and boulders in southern India. In the breeding season the male is black on the sides with a bright red to orange back and head. Females and young are olive-brown with dark speckles and a row of pale spots along each side. Males do push-ups on top of a rock. Up to about 35cm with the tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Peninsular_rock_agama"
+  },
+  {
+    "id": "bengal-monitor",
+    "category": "reptiles",
+    "common_name": "Bengal Monitor",
+    "scientific_name": "Varanus bengalensis",
+    "gbif": {
+      "taxon_key": 2470669,
+      "match_type": "EXACT",
+      "matched_name": "Varanus bengalensis (Daudin, 1802)",
+      "rank": "SPECIES",
+      "family": "Varanidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Bengal_monitor_(Varanus_bengalensis)_Photograph_by_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bengal-monitor/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bengal-monitor/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/bengal-monitor/map-india.webp",
+          "occurrence_count": 1961,
+          "inat_observations": 2572,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A big, slow-walking lizard with a long neck, strong claws and a forked tongue that it keeps flicking out. Grey-brown to olive with small dark specks; young ones are brighter, with bands and pale spots. Lives in fields, forest and villages, climbs well and hides in holes. Bites and lashes with its tail only when cornered. Up to 175cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bengal_monitor"
+  },
+  {
+    "id": "keeled-indian-mabuya",
+    "category": "reptiles",
+    "common_name": "Keeled Indian Mabuya",
+    "scientific_name": "Eutropis carinata",
+    "gbif": {
+      "taxon_key": 2460829,
+      "match_type": "EXACT",
+      "matched_name": "Eutropis carinata (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Scincidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Keeled_Indian_Mabuya_(Eutropis_carinata).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/keeled-indian-mabuya/primary.webp"
+      },
+      "thumb": {
+        "file": "images/keeled-indian-mabuya/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/keeled-indian-mabuya/map-india.webp",
+          "occurrence_count": 1334,
+          "inat_observations": 2349,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stout, shiny lizard often heard rustling in dry leaves in gardens and scrub. Bronze-brown above with a pale line from the eye along each side and darker brown flanks; the belly is whitish to yellowish. The scales have fine ridges. Basks in the morning and dashes for cover. Harmless. Usually around 25cm, up to 37cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Eutropis_carinata"
+  },
+  {
+    "id": "roux-s-forest-lizard",
+    "category": "reptiles",
+    "common_name": "Roux's Forest Lizard",
+    "scientific_name": "Monilesaurus rouxii",
+    "gbif": {
+      "taxon_key": 9852860,
+      "match_type": "EXACT",
+      "matched_name": "Monilesaurus rouxii (Dum\u00e9ril & Bibron, 1837)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dr. Raju Kasambe",
+        "source": "https://commons.wikimedia.org/wiki/File:Forest_Calotes_Calotes_rouxii_Male_by_Dr._Raju_Kasambe_DSCN4821_(1).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/roux-s-forest-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/roux-s-forest-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/roux-s-forest-lizard/map-india.webp",
+          "occurrence_count": 804,
+          "inat_observations": 1783,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slim, long-legged lizard of forest in the Western Ghats, usually on tree trunks and low bushes. Olive-brown with a dark band along the side of the head and dark lines around the eye. In the breeding season the male's head and throat turn brick red. The limbs and toes are longer and thinner than in the Indian Garden Lizard. Up to 30cm, mostly tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Monilesaurus_rouxii"
+  },
+  {
+    "id": "indian-chameleon",
+    "category": "reptiles",
+    "common_name": "Indian Chameleon",
+    "scientific_name": "Chamaeleo zeylanicus",
+    "gbif": {
+      "taxon_key": 2449028,
+      "match_type": "EXACT",
+      "matched_name": "Chamaeleo zeylanicus Laurenti, 1768",
+      "rank": "SPECIES",
+      "family": "Chamaeleonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_chameleon_From_Kanakpura,_Karnataka.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-chameleon/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-chameleon/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/indian-chameleon/map-india.webp",
+          "occurrence_count": 846,
+          "inat_observations": 1214,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The only chameleon of India, slow and usually green, sometimes with yellow or dark spots and bands. It has a pointed helmet on the head, eyes that turn separately, toes that grip like tongs and a coiled tail. Rocks to and fro as it creeps along a branch. Harmless. Look in bushes and trees of dry country in the rainy season. About 30-37cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_chameleon"
+  },
+  {
+    "id": "dussumier-s-litter-skink",
+    "category": "reptiles",
+    "common_name": "Dussumier's Litter Skink",
+    "scientific_name": "Sphenomorphus dussumieri",
+    "gbif": {
+      "taxon_key": 2464301,
+      "match_type": "EXACT",
+      "matched_name": "Sphenomorphus dussumieri (Dum\u00e9ril & Bibron, 1839)",
+      "rank": "SPECIES",
+      "family": "Scincidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Sphenomorphus_dussumieri.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/dussumier-s-litter-skink/primary.webp"
+      },
+      "thumb": {
+        "file": "images/dussumier-s-litter-skink/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/dussumier-s-litter-skink/map-india.webp",
+          "occurrence_count": 644,
+          "inat_observations": 863,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, quick, shiny skink of leaf litter in the forests, plantations and gardens of the south-west. Bronze-brown with dark spots, a pale line from the eye along each side, and below it a broad dark band. The tail is often reddish in young animals. Hunts insects by day in damp places near streams.",
+    "description_source": "https://en.wikipedia.org/wiki/Sphenomorphus_dussumieri"
+  },
+  {
+    "id": "common-dotted-garden-skink",
+    "category": "reptiles",
+    "common_name": "Common Dotted Garden Skink",
+    "scientific_name": "Riopa punctata",
+    "gbif": {
+      "taxon_key": 5816315,
+      "match_type": "EXACT",
+      "matched_name": "Riopa punctata (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Scincidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Madhumay",
+        "source": "https://commons.wikimedia.org/wiki/File:Lygosoma_cf._punctata_juvenile.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-dotted-garden-skink/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-dotted-garden-skink/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/common-dotted-garden-skink/map-india.webp",
+          "occurrence_count": 363,
+          "inat_observations": 732,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slender, snake-like skink with tiny legs that slides through loose soil, leaves and grass. Brown with rows of small dark dots, one on each scale, which form lines along the body. Young ones have a bright red tail. Active in the evening and often found under stones and flowerpots. Harmless. About 15-18cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Riopa_punctata"
+  },
+  {
+    "id": "bronze-grass-skink",
+    "category": "reptiles",
+    "common_name": "Bronze Grass Skink",
+    "scientific_name": "Eutropis macularia",
+    "gbif": {
+      "taxon_key": 2460871,
+      "match_type": "EXACT",
+      "matched_name": "Eutropis macularia (Blyth, 1853)",
+      "rank": "SPECIES",
+      "family": "Scincidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bronze_Grass_Skink_(Mabuya_macularia)_W_IMG_9971.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bronze-grass-skink/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bronze-grass-skink/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/bronze-grass-skink/map-india.webp",
+          "occurrence_count": 331,
+          "inat_observations": 680,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small bronze-brown skink of leaf litter, plantations and rocky ground. The sides are darker with white spots, and there is a pale line along each side of the back. In the breeding season the male has a rich orange-red colour on the sides. Smaller than the Keeled Indian Mabuya. Active by day, harmless.",
+    "description_source": "https://en.wikipedia.org/wiki/Eutropis_macularia"
+  },
+  {
+    "id": "western-ghats-flying-lizard",
+    "category": "reptiles",
+    "common_name": "Western Ghats Flying Lizard",
+    "scientific_name": "Draco dussumieri",
+    "gbif": {
+      "taxon_key": 5226166,
+      "match_type": "EXACT",
+      "matched_name": "Draco dussumieri Dum\u00e9ril & Bibron, 1837",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ajith U",
+        "source": "https://commons.wikimedia.org/wiki/File:Draco_dussumieri_Nelliyampathy.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/western-ghats-flying-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/western-ghats-flying-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/western-ghats-flying-lizard/map-india.webp",
+          "occurrence_count": 423,
+          "inat_observations": 633,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A lizard that glides. Grey-brown like the bark it sits on, it is hard to see until it spreads the skin over its long ribs and sails from one trunk to the next. The male has a long, pointed yellow flap under the chin that it flicks out. Lives in the Western Ghats, also in areca and coconut plantations. About 23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Draco_dussumieri"
+  },
+  {
+    "id": "kashmir-rock-agama",
+    "category": "reptiles",
+    "common_name": "Kashmir Rock Agama",
+    "scientific_name": "Laudakia tuberculata",
+    "gbif": {
+      "taxon_key": 2465514,
+      "match_type": "EXACT",
+      "matched_name": "Laudakia tuberculata (Gray, 1827)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:Laudakia_tuberculata,_Uttarakhand,_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kashmir-rock-agama/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kashmir-rock-agama/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/kashmir-rock-agama/map-india.webp",
+          "occurrence_count": 218,
+          "inat_observations": 605,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A strong, flattened lizard with a spiny tail that suns itself on rocks, walls and road cuttings in the western Himalaya. Olive-brown with blackish specks and sometimes small yellow spots. In the breeding season the male's throat is blue with pale spots. Shy, and quick to vanish into a crack. Up to about 35cm with the tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Laudakia_tuberculata"
+  },
+  {
+    "id": "pondichery-fan-throated-lizard",
+    "category": "reptiles",
+    "common_name": "Pondich\u00e9ry Fan-throated Lizard",
+    "scientific_name": "Sitana ponticeriana",
+    "gbif": {
+      "taxon_key": 2466594,
+      "match_type": "EXACT",
+      "matched_name": "Sitana ponticeriana Cuvier, 1829",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:Sitana_side1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pondichery-fan-throated-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/pondichery-fan-throated-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/pondichery-fan-throated-lizard/map-india.webp",
+          "occurrence_count": 221,
+          "inat_observations": 451,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, slender lizard of open, sandy ground near the south-east coast. Brown with a row of dark diamond-shaped spots down the back. In the breeding season the male opens a large fan of skin under the throat, coloured blue, black and red. Runs fast, sometimes on its hind legs. Harmless. About 15-20cm with the tail.",
+    "description_source": "https://en.wikipedia.org/wiki/Sitana_ponticeriana"
+  },
+  {
+    "id": "common-water-monitor",
+    "category": "reptiles",
+    "common_name": "Common Water Monitor",
+    "scientific_name": "Varanus salvator",
+    "gbif": {
+      "taxon_key": 2470685,
+      "match_type": "EXACT",
+      "matched_name": "Varanus salvator (Laurenti, 1768)",
+      "rank": "SPECIES",
+      "family": "Varanidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Carlos Delgado",
+        "source": "https://commons.wikimedia.org/wiki/File:Varanus_salvator_-_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-water-monitor/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-water-monitor/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/common-water-monitor/map-india.webp",
+          "occurrence_count": 376,
+          "inat_observations": 443,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very large, dark monitor of mangroves, rivers and marshes in the east, north-east and Andamans. Blackish brown with rows of yellow spots or rings, brightest in young ones, a long neck and a tall, flattened tail for swimming. The Bengal Monitor is paler and less tied to water. Usually up to 1.5-2m, sometimes longer.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_water_monitor"
+  },
+  {
+    "id": "anaimalai-spiny-lizard",
+    "category": "reptiles",
+    "common_name": "Anaimalai Spiny Lizard",
+    "scientific_name": "Salea anamallayana",
+    "gbif": {
+      "taxon_key": 2466589,
+      "match_type": "EXACT",
+      "matched_name": "Salea anamallayana (Beddome, 1878)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Paulmathi Vinod",
+        "source": "https://commons.wikimedia.org/wiki/File:Salea_anamallayana_139899246.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/anaimalai-spiny-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/anaimalai-spiny-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/anaimalai-spiny-lizard/map-india.webp",
+          "occurrence_count": 117,
+          "inat_observations": 192,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A lizard of high, cool forest and hedges in the Anamalai and Palni hills. The body is flattened from side to side, greenish to brown with about four broad, dark, angled bands on the back, and the male has a crest of long spines. The side of the head is dark brown with light spots. Moves slowly and sits on bushes in the sun.",
+    "description_source": "https://en.wikipedia.org/wiki/Salea_anamallayana"
+  },
+  {
+    "id": "hardwick-s-spiny-tailed-lizard",
+    "category": "reptiles",
+    "common_name": "Hardwick's Spiny-tailed Lizard",
+    "scientific_name": "Saara hardwickii",
+    "gbif": {
+      "taxon_key": 7374453,
+      "match_type": "EXACT",
+      "matched_name": "Saara hardwickii (Gray, 1827)",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "No machine-readable author provided. Nature Loader assumed (based on copyright claims).",
+        "source": "https://commons.wikimedia.org/wiki/File:AAB004_Uromastyx_hardwickii_763.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hardwick-s-spiny-tailed-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/hardwick-s-spiny-tailed-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/hardwick-s-spiny-tailed-lizard/map-india.webp",
+          "occurrence_count": 132,
+          "inat_observations": 160,
+          "inat_hidden": 160,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A fat, sandy to olive lizard of the Thar Desert and Kutch with a thick tail covered in rings of large spines. The skin is wrinkled and there is a black spot on the front of each thigh. Lives in colonies, each animal in its own sloping burrow, and never goes far from it. Eats plants, unlike most lizards. Harmless. 40-49cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Saara_hardwickii"
+  },
+  {
+    "id": "yellow-monitor",
+    "category": "reptiles",
+    "common_name": "Yellow Monitor",
+    "scientific_name": "Varanus flavescens",
+    "gbif": {
+      "taxon_key": 2470651,
+      "match_type": "EXACT",
+      "matched_name": "Varanus flavescens (Hardwicke & Gray, 1827)",
+      "rank": "SPECIES",
+      "family": "Varanidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "KENPEI",
+        "source": "https://commons.wikimedia.org/wiki/File:Varanus_flavescens1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/yellow-monitor/primary.webp"
+      },
+      "thumb": {
+        "file": "images/yellow-monitor/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/yellow-monitor/map-india.webp",
+          "occurrence_count": 72,
+          "inat_observations": 82,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A rather small monitor of marshes, wet fields and river plains in the north and north-east. Olive to yellowish brown with irregular darker markings that often join into broad crossbars, brighter with yellow and red in the rains. The snout is short and rounded and the toes are short, unlike those of the Bengal Monitor. 45-95cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow_monitor"
+  },
+  {
+    "id": "montane-toad-headed-agama",
+    "category": "reptiles",
+    "common_name": "Montane Toad-headed Agama",
+    "scientific_name": "Phrynocephalus theobaldi",
+    "gbif": {
+      "taxon_key": 8035624,
+      "match_type": "EXACT",
+      "matched_name": "Phrynocephalus theobaldi Blyth, 1863",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "DrAmjad Hussain",
+        "source": "https://commons.wikimedia.org/wiki/File:Phrynocephalus_theobaldi_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/montane-toad-headed-agama/primary.webp"
+      },
+      "thumb": {
+        "file": "images/montane-toad-headed-agama/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/montane-toad-headed-agama/map-india.webp",
+          "occurrence_count": 38,
+          "inat_observations": 55,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, round-headed lizard of sandy and stony plains in Ladakh, one of the highest-living lizards in the world. Sandy grey with dark spots and bars that match the gravel, and a tail that it curls and waves. Digs short burrows. Active only while the sun shines. Harmless. About 10-12cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Phrynocephalus_theobaldi"
+  },
+  {
+    "id": "superb-fan-throated-lizard",
+    "category": "reptiles",
+    "common_name": "Superb Fan-throated Lizard",
+    "scientific_name": "Sarada superba",
+    "gbif": {
+      "taxon_key": 9522277,
+      "match_type": "EXACT",
+      "matched_name": "Sarada superba Deepak, Zambre, Bhosale & Giri, 2016",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ashahar alias Krishna Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Superb_large_fan-throated_lizard_Sarada_superba_by_Krishna_Khan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/superb-fan-throated-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/superb-fan-throated-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/superb-fan-throated-lizard/map-india.webp",
+          "occurrence_count": 27,
+          "inat_observations": 44,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small lizard with a great display, found on windy lateritic plateaus in Satara district, Maharashtra, such as Chalkewadi. In the breeding season, about April to June, the male unfolds a huge throat fan of shining blue, black and orange. Females are plain brown with a dark pattern on the back. Stands on a stone to show off. Harmless.",
+    "description_source": "https://en.wikipedia.org/wiki/Sarada_superba"
+  },
+  {
+    "id": "indian-kangaroo-lizard",
+    "category": "reptiles",
+    "common_name": "Indian Kangaroo Lizard",
+    "scientific_name": "Otocryptis beddomei",
+    "gbif": {
+      "taxon_key": 7809308,
+      "match_type": "EXACT",
+      "matched_name": "Otocryptis beddomei Boulenger, 1885",
+      "rank": "SPECIES",
+      "family": "Agamidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Dhaval Momaya",
+        "source": "https://commons.wikimedia.org/wiki/File:Otocryptis_beddomii.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-kangaroo-lizard/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-kangaroo-lizard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/indian-kangaroo-lizard/map-india.webp",
+          "occurrence_count": 2,
+          "inat_observations": 43,
+          "inat_hidden": 43,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A slim forest lizard of the southern Western Ghats that runs upright on its long hind legs when alarmed. Olive-brown with darker patches on the back and legs and a dark band from below the eye to the mouth. Lives in damp leaf litter, where it is nearly invisible, and may climb low trunks. Body about 4.5cm, tail about 7.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Agasthyagama_beddomii"
+  },
+  {
+    "id": "desert-monitor",
+    "category": "reptiles",
+    "common_name": "Desert Monitor",
+    "scientific_name": "Varanus griseus",
+    "gbif": {
+      "taxon_key": 9628941,
+      "match_type": "EXACT",
+      "matched_name": "Varanus griseus (Daudin, 1803)",
+      "rank": "SPECIES",
+      "family": "Varanidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Marius Burger",
+        "source": "https://commons.wikimedia.org/wiki/File:Varanus_griseus_griseus_349843922.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/desert-monitor/primary.webp"
+      },
+      "thumb": {
+        "file": "images/desert-monitor/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other lizards",
+        "map": {
+          "file": "images/desert-monitor/map-india.webp",
+          "occurrence_count": 16,
+          "inat_observations": 12,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A sandy yellow to grey monitor of the Thar Desert and dry parts of the north-west. It has faint darker bands on the back and tail, which are much clearer in the orange-coloured young, and nostrils set far back near the eyes. The tail is round, not flattened. Runs fast and hisses loudly when cornered. About 1m, sometimes much longer.",
+    "description_source": "https://en.wikipedia.org/wiki/Desert_monitor"
+  },
+  {
+    "id": "chequered-keelback",
+    "category": "reptiles",
+    "common_name": "Chequered Keelback",
+    "scientific_name": "Fowlea piscator",
+    "gbif": {
+      "taxon_key": 2454880,
+      "match_type": "EXACT",
+      "matched_name": "Fowlea piscator (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dr. Raju Kasambe",
+        "source": "https://commons.wikimedia.org/wiki/File:Checkered_Keelback_Xenochrophis_piscator_Schneider,_1799_Assam_by_Dr_Raju_Kasambe_DSC_0477_(2).JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/chequered-keelback/primary.webp"
+      },
+      "thumb": {
+        "file": "images/chequered-keelback/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/chequered-keelback/map-india.webp",
+          "occurrence_count": 2987,
+          "inat_observations": 4097,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The most common snake of ponds, ditches and rice fields. Very variable, usually olive or yellowish with a chessboard pattern of dark spots, and nearly always two black streaks slanting back from the eye. It is not venomous, but bites readily and flattens its neck when cornered, so it is often taken for a cobra. Up to about 1.2m or more.",
+    "description_source": "https://en.wikipedia.org/wiki/Checkered_keelback"
+  },
+  {
+    "id": "oriental-rat-snake",
+    "category": "reptiles",
+    "common_name": "Oriental Rat Snake",
+    "scientific_name": "Ptyas mucosa",
+    "gbif": {
+      "taxon_key": 5224052,
+      "match_type": "EXACT",
+      "matched_name": "Ptyas mucosa (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Augustus Binu\u00a0: flickr",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_Rat_Snake_(Grey_and_Yellow).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/oriental-rat-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/oriental-rat-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/oriental-rat-snake/map-india.webp",
+          "occurrence_count": 2548,
+          "inat_observations": 3236,
+          "inat_hidden": 5
+        }
+      }
+    },
+    "description": "A large, fast, slender snake seen by day in fields, gardens and farmyards, hunting rats. Pale brown to nearly black, with dark net-like bands on the rear body and tail, a large round eye and black edges to the scales of the lips. Often killed as a cobra, but it has no hood and is not venomous. Usually 1.5-2m, sometimes longer.",
+    "description_source": "https://en.wikipedia.org/wiki/Oriental_rat_snake"
+  },
+  {
+    "id": "buff-striped-keelback",
+    "category": "reptiles",
+    "common_name": "Buff Striped Keelback",
+    "scientific_name": "Amphiesma stolatum",
+    "gbif": {
+      "taxon_key": 2458024,
+      "match_type": "EXACT",
+      "matched_name": "Amphiesma stolatum (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ashahar alias Krishna Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Buff_striped_keelback_Amphiesma_stolatum_by_Krishna_Khan_Amravati.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/buff-striped-keelback/primary.webp"
+      },
+      "thumb": {
+        "file": "images/buff-striped-keelback/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/buff-striped-keelback/map-india.webp",
+          "occurrence_count": 1104,
+          "inat_observations": 1523,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A small, gentle snake of grass, fields and gardens. Olive-brown to grey with two yellowish stripes along the back, brightest on the rear half, crossed by irregular dark bars. Sometimes orange or red shows on the neck. Active by day, often after rain, and it rarely bites. Not venomous. Usually 40-50cm, up to 80cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Buff_striped_keelback"
+  },
+  {
+    "id": "brahminy-blindsnake",
+    "category": "reptiles",
+    "common_name": "Brahminy Blindsnake",
+    "scientific_name": "Indotyphlops braminus",
+    "gbif": {
+      "taxon_key": 9357542,
+      "match_type": "EXACT",
+      "matched_name": "Indotyphlops braminus (Daudin, 1803)",
+      "rank": "SPECIES",
+      "family": "Typhlopidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "MH Herpetology",
+        "source": "https://commons.wikimedia.org/wiki/File:Brahminy_blind_snake_(Indotyphlops_braminus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brahminy-blindsnake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brahminy-blindsnake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/brahminy-blindsnake/map-india.webp",
+          "occurrence_count": 738,
+          "inat_observations": 1291,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Looks like a shiny, dark earthworm, but is one of the smallest snakes in the world. Black to purplish or grey, with head and tail almost alike, eyes that are just tiny dots and a small point at the tip of the tail. Lives in soil and flowerpots and comes up after rain. Completely harmless. 5-10cm, seldom 15cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indotyphlops_braminus"
+  },
+  {
+    "id": "indian-wolf-snake",
+    "category": "reptiles",
+    "common_name": "Indian Wolf Snake",
+    "scientific_name": "Lycodon aulicus",
+    "gbif": {
+      "taxon_key": 8641010,
+      "match_type": "EXACT",
+      "matched_name": "Lycodon aulicus (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_wolf_snake_(2013).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-wolf-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-wolf-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/indian-wolf-snake/map-india.webp",
+          "occurrence_count": 783,
+          "inat_observations": 1668,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A slender, nocturnal snake that often enters houses. Brown to greyish with pale crossbars that are widest near the head and fade towards the tail, and a flat, broad snout. It is not venomous, but is often confused with the deadly Common Krait, whose thin white bars start further back and whose body is glossy black. Never handle a snake you are not sure of. Usually 30-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Lycodon_aulicus"
+  },
+  {
+    "id": "trinket-snake",
+    "category": "reptiles",
+    "common_name": "Trinket Snake",
+    "scientific_name": "Coelognathus helena",
+    "gbif": {
+      "taxon_key": 5224312,
+      "match_type": "EXACT",
+      "matched_name": "Coelognathus helena (Daudin, 1803)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Arupananda Rao",
+        "source": "https://commons.wikimedia.org/wiki/File:Close_Up_of_A_Common_Trinket.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/trinket-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/trinket-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/trinket-snake/map-india.webp",
+          "occurrence_count": 911,
+          "inat_observations": 1120,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slender brown snake with an easy mark: two dark stripes along the rear half of the body, while the front half has dark crossbars with white spots. A black line runs down from the eye. Active mostly at dusk and at night, in forest, fields and old buildings. When threatened it raises its neck in an S. Not venomous. Up to about 1.5m.",
+    "description_source": "https://en.wikipedia.org/wiki/Trinket_snake"
+  },
+  {
+    "id": "indian-python",
+    "category": "reptiles",
+    "common_name": "Indian Python",
+    "scientific_name": "Python molurus",
+    "gbif": {
+      "taxon_key": 2465369,
+      "match_type": "EXACT",
+      "matched_name": "Python molurus (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Pythonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Pratik Jain",
+        "source": "https://commons.wikimedia.org/wiki/File:Pratik_jain_dahod_python.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-python/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-python/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/indian-python/map-india.webp",
+          "occurrence_count": 741,
+          "inat_observations": 1102,
+          "inat_hidden": 1102,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A thick, heavy snake, whitish to yellowish brown with large, dark brown blotches and an arrow-shaped mark on the head. Usually found lying still near water, among rocks or in a burrow; in winter it basks. Not venomous: it kills by squeezing. The similar Burmese Python of the east is darker. Usually around 3m.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_python"
+  },
+  {
+    "id": "common-bronzeback-tree-snake",
+    "category": "reptiles",
+    "common_name": "Common Bronzeback Tree Snake",
+    "scientific_name": "Dendrelaphis tristis",
+    "gbif": {
+      "taxon_key": 2459373,
+      "match_type": "EXACT",
+      "matched_name": "Dendrelaphis tristis (Daudin, 1803)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.5",
+        "creator": "Saleem Hameed &lt;saleemham at rediffmail.com&gt;",
+        "source": "https://commons.wikimedia.org/wiki/File:Bronzeback_sal.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-bronzeback-tree-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-bronzeback-tree-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/common-bronzeback-tree-snake/map-india.webp",
+          "occurrence_count": 659,
+          "inat_observations": 971,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very thin, fast snake of trees and bushes, active by day. Reddish brown with a bronze stripe down the middle of the back and a pointed head with large eyes. When excited it shows pale blue flecks on the neck. Hides in palm leaves and roofs and can leap between branches. Not venomous. Up to about 1.2-1.5m.",
+    "description_source": "https://en.wikipedia.org/wiki/Dendrelaphis_tristis"
+  },
+  {
+    "id": "streaked-kukri-snake",
+    "category": "reptiles",
+    "common_name": "Streaked Kukri Snake",
+    "scientific_name": "Oligodon taeniolatus",
+    "gbif": {
+      "taxon_key": 5222590,
+      "match_type": "EXACT",
+      "matched_name": "Oligodon taeniolatus (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Harikrishnan S",
+        "source": "https://commons.wikimedia.org/wiki/File:Russell%27s_kukri_aka_Variegated_kukri_(Oligodon_taeniolatus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/streaked-kukri-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/streaked-kukri-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/streaked-kukri-snake/map-india.webp",
+          "occurrence_count": 495,
+          "inat_observations": 797,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, slim, smooth snake, light brown with thin dark crossbars or spots and usually faint stripes along the back. Dark V-shaped marks on the head and neck are typical of kukri snakes. Found under stones, in gardens and around houses. Not venomous, though it has sharp, curved teeth for opening eggs. About 30-50cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Oligodon_taeniolatus"
+  },
+  {
+    "id": "rough-scaled-sand-boa",
+    "category": "reptiles",
+    "common_name": "Rough-scaled Sand Boa",
+    "scientific_name": "Eryx conicus",
+    "gbif": {
+      "taxon_key": 5225641,
+      "match_type": "EXACT",
+      "matched_name": "Eryx conicus (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Boidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Sandilya Theuerkauf",
+        "source": "https://commons.wikimedia.org/wiki/File:Russells_Boa.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rough-scaled-sand-boa/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rough-scaled-sand-boa/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/rough-scaled-sand-boa/map-india.webp",
+          "occurrence_count": 503,
+          "inat_observations": 776,
+          "inat_hidden": 776,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A short, very thick snake of dry, sandy ground, yellowish to brownish grey with dark brown blotches that often join into a zigzag. The scales, above all on the short, pointed tail, are rough. It is easily confused with the dangerous Russell's Viper, which has three rows of neat, chain-like spots, so keep a distance. Not venomous. 50-100cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Eryx_conicus"
+  },
+  {
+    "id": "northern-western-ghats-vine-snake",
+    "category": "reptiles",
+    "common_name": "Northern Western Ghats Vine Snake",
+    "scientific_name": "Ahaetulla borealis",
+    "gbif": {
+      "taxon_key": 10893621,
+      "match_type": "EXACT",
+      "matched_name": "Ahaetulla borealis Mallik, Srikanthan, Pal, D'Souza, Shanker & Ganesh, 2020",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Geoish",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_Vine_Snake_by_Geoish.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/northern-western-ghats-vine-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/northern-western-ghats-vine-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/northern-western-ghats-vine-snake/map-india.webp",
+          "occurrence_count": 506,
+          "inat_observations": 722,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A thin, leaf-green snake with a long, pointed snout and a horizontal, keyhole-shaped pupil, found in low bushes of the northern Western Ghats. There is sometimes a yellow line along the edge of the belly. Sits still for hours among leaves, waiting for lizards and frogs. Mildly venomous, but not dangerous to people. Up to about 1m.",
+    "description_source": "https://en.wikipedia.org/wiki/Ahaetulla_borealis",
+    "venomous": "mild"
+  },
+  {
+    "id": "red-sand-boa",
+    "category": "reptiles",
+    "common_name": "Red Sand Boa",
+    "scientific_name": "Eryx johnii",
+    "gbif": {
+      "taxon_key": 5225729,
+      "match_type": "EXACT",
+      "matched_name": "Eryx johnii (Russell, 1801)",
+      "rank": "SPECIES",
+      "family": "Boidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sagar khunte",
+        "source": "https://commons.wikimedia.org/wiki/File:Eryx_johniii.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-sand-boa/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-sand-boa/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/red-sand-boa/map-india.webp",
+          "occurrence_count": 258,
+          "inat_observations": 343,
+          "inat_hidden": 343,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A thick, smooth, reddish-brown to yellowish-tan snake with a blunt tail that looks so much like the head that it is called the two-headed snake. The eyes are tiny. Lives in loose soil in dry country and comes out at night. Gentle and not venomous, but caught in great numbers for illegal trade because of false beliefs. 60-90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Eryx_johnii"
+  },
+  {
+    "id": "golden-tree-snake",
+    "category": "reptiles",
+    "common_name": "Golden Tree Snake",
+    "scientific_name": "Chrysopelea ornata",
+    "gbif": {
+      "taxon_key": 9022569,
+      "match_type": "EXACT",
+      "matched_name": "Chrysopelea ornata (Shaw, 1802)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "LA Dawson",
+        "source": "https://commons.wikimedia.org/wiki/File:Chrysopelea_ornata.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/golden-tree-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/golden-tree-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/golden-tree-snake/map-india.webp",
+          "occurrence_count": 137,
+          "inat_observations": 177,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slender tree snake that can glide: it flattens its body and launches itself from a branch. Greenish yellow with black crossbars or net-like edges to the scales; some have red, flower-like spots on the back. Found in the forests of the Western Ghats and the north-east. Active by day. Mildly venomous, but not dangerous to people. Up to 130cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Chrysopelea_ornata",
+    "venomous": "mild"
+  },
+  {
+    "id": "burmese-python",
+    "category": "reptiles",
+    "common_name": "Burmese Python",
+    "scientific_name": "Python bivittatus",
+    "gbif": {
+      "taxon_key": 4820533,
+      "match_type": "EXACT",
+      "matched_name": "Python bivittatus Kuhl, 1820",
+      "rank": "SPECIES",
+      "family": "Pythonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Tigerpython",
+        "source": "https://commons.wikimedia.org/wiki/File:Brooding_female_Python_molurus_bivittatus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/burmese-python/primary.webp"
+      },
+      "thumb": {
+        "file": "images/burmese-python/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/burmese-python/map-india.webp",
+          "occurrence_count": 97,
+          "inat_observations": 123,
+          "inat_hidden": 123,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A huge, dark snake of the north-east and the eastern lowlands. The brown blotches on the back are edged in black, and the arrow-shaped mark on the head is dark and complete to the tip of the snout; in the Indian Python it fades towards the front. A good swimmer. Not venomous, but large ones are very strong. Up to about 5m.",
+    "description_source": "https://en.wikipedia.org/wiki/Burmese_python"
+  },
+  {
+    "id": "indian-egg-eater",
+    "category": "reptiles",
+    "common_name": "Indian Egg-eater",
+    "scientific_name": "Boiga westermanni",
+    "gbif": {
+      "taxon_key": 11211166,
+      "match_type": "EXACT",
+      "matched_name": "Boiga westermanni (Reinhardt, 1863)",
+      "rank": "SPECIES",
+      "family": "Colubridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ashahar alias Krishna Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_egg_eater_snake_Elachistodon_westermanni_by_Krishna_Khan_Amravati.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-egg-eater/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-egg-eater/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/indian-egg-eater/map-india.webp",
+          "occurrence_count": 28,
+          "inat_observations": 21,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A thin, glossy dark brown to black snake with a cream stripe down the middle of the back, bluish-white flecks towards the tail and a black arrow mark on the brown head. It swallows only birds' eggs, whole, and has almost no teeth. Very rare, with a few records from western and central India and the north. Harmless. Up to 78cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_egg-eating_snake"
+  },
+  {
+    "id": "reticulated-python",
+    "category": "reptiles",
+    "common_name": "Reticulated Python",
+    "scientific_name": "Malayopython reticulatus",
+    "gbif": {
+      "taxon_key": 9260388,
+      "match_type": "EXACT",
+      "matched_name": "Malayopython reticulatus (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Pythonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "This photography was created by Mariluna. Other photos see here.",
+        "source": "https://commons.wikimedia.org/wiki/File:Python_reticulatus_%D1%81%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BF%D0%B8%D1%82%D0%BE%D0%BD-2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/reticulated-python/primary.webp"
+      },
+      "thumb": {
+        "file": "images/reticulated-python/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other snakes",
+        "map": {
+          "file": "images/reticulated-python/map-india.webp",
+          "occurrence_count": 8,
+          "inat_observations": 7,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The longest snake in the world, in India found only in the Nicobar Islands and possibly the far north-east. Yellowish brown with a complicated net of black lines, diamonds and white spots, a plain yellowish head with one thin black line down the middle, and orange eyes. Not venomous, but large animals can be dangerous. Often 3-5m, rarely more.",
+    "description_source": "https://en.wikipedia.org/wiki/Reticulated_python"
+  },
+  {
+    "id": "indian-black-turtle",
+    "category": "reptiles",
+    "common_name": "Indian Black Turtle",
+    "scientific_name": "Melanochelys trijuga",
+    "gbif": {
+      "taxon_key": 2443552,
+      "match_type": "EXACT",
+      "matched_name": "Melanochelys trijuga (Schweigger, 1812)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rasikamt",
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Gal-ibba_(Melanochelys_trijuga).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-black-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-black-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/indian-black-turtle/map-india.webp",
+          "occurrence_count": 1260,
+          "inat_observations": 1710,
+          "inat_hidden": 9
+        }
+      }
+    },
+    "description": "A common pond turtle, usually seen basking on a log or bank and sliding into the water when approached. The shell is dark brown to black with three low ridges and sometimes pale edges. The head is dark with pink or yellow spots or lines, depending on the region. Also walks about on land at night. Shell usually about 15cm, up to 38cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_black_turtle"
+  },
+  {
+    "id": "indian-flapshell-turtle",
+    "category": "reptiles",
+    "common_name": "Indian Flapshell Turtle",
+    "scientific_name": "Lissemys punctata",
+    "gbif": {
+      "taxon_key": 2442758,
+      "match_type": "EXACT",
+      "matched_name": "Lissemys punctata (Bonnaterre, 1789)",
+      "rank": "SPECIES",
+      "family": "Trionychidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Harikrishnan S",
+        "source": "https://commons.wikimedia.org/wiki/File:Lissemys_punctata_andersoni.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-flapshell-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-flapshell-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/indian-flapshell-turtle/map-india.webp",
+          "occurrence_count": 1249,
+          "inat_observations": 1652,
+          "inat_hidden": 13
+        }
+      }
+    },
+    "description": "A turtle with a smooth, leathery, domed shell without hard plates. Two flaps of skin on the underside close over the hind legs when it pulls them in. Olive to brown, in the north with yellow spots. Found in ponds, ditches and rice fields, and it crosses land in the rains. The snout is short and tube-like. Shell up to about 35cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_flapshell_turtle"
+  },
+  {
+    "id": "olive-ridley-sea-turtle",
+    "category": "reptiles",
+    "common_name": "Olive Ridley Sea Turtle",
+    "scientific_name": "Lepidochelys olivacea",
+    "gbif": {
+      "taxon_key": 2442153,
+      "match_type": "EXACT",
+      "matched_name": "Lepidochelys olivacea (Eschscholtz, 1829)",
+      "rank": "SPECIES",
+      "family": "Cheloniidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Thierry Caro",
+        "source": "https://commons.wikimedia.org/wiki/File:Lepidochelys-olivacea-K%C3%A9lonia-1.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/olive-ridley-sea-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/olive-ridley-sea-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/olive-ridley-sea-turtle/map-india.webp",
+          "occurrence_count": 436,
+          "inat_observations": 581,
+          "inat_hidden": 581,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest sea turtle of Indian waters, famous for nesting in thousands on the beaches of Odisha between about December and April. The heart-shaped shell is olive-grey with six or more plates along each side; other sea turtles here have four or five. If you meet one on a beach, keep back and use no lights. Shell about 60-70cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle"
+  },
+  {
+    "id": "ganges-softshell-turtle",
+    "category": "reptiles",
+    "common_name": "Ganges Softshell Turtle",
+    "scientific_name": "Nilssonia gangetica",
+    "gbif": {
+      "taxon_key": 2442542,
+      "match_type": "EXACT",
+      "matched_name": "Nilssonia gangetica (Cuvier, 1825)",
+      "rank": "SPECIES",
+      "family": "Trionychidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Gurung pratap",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_softshell_turtle_2024_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ganges-softshell-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ganges-softshell-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/ganges-softshell-turtle/map-india.webp",
+          "occurrence_count": 300,
+          "inat_observations": 316,
+          "inat_hidden": 316,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large, flat, soft-shelled turtle of big northern rivers. The shell is olive to green, and the head is greenish with several slanting black stripes, the best mark. The long neck and tube-shaped nose let it breathe while it is hidden in sand under water. Can bite hard. Shell up to about 90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_softshell_turtle"
+  },
+  {
+    "id": "indian-roofed-turtle",
+    "category": "reptiles",
+    "common_name": "Indian Roofed Turtle",
+    "scientific_name": "Pangshura tecta",
+    "gbif": {
+      "taxon_key": 9365595,
+      "match_type": "EXACT",
+      "matched_name": "Pangshura tecta (Gray, 1831)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "CLPramod",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_roofed_turtle.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-roofed-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-roofed-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/indian-roofed-turtle/map-india.webp",
+          "occurrence_count": 156,
+          "inat_observations": 204,
+          "inat_hidden": 9
+        }
+      }
+    },
+    "description": "A small turtle with a high, roof-shaped shell with a small point on the back and an orange stripe along the ridge. The underside is yellow to orange-red with black spots, and thin yellow lines run along the black neck. Basks in rows on logs in quiet rivers and ponds of the north. Shell up to about 23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_roofed_turtle"
+  },
+  {
+    "id": "green-sea-turtle",
+    "category": "reptiles",
+    "common_name": "Green Sea Turtle",
+    "scientific_name": "Chelonia mydas",
+    "gbif": {
+      "taxon_key": 2442225,
+      "match_type": "EXACT",
+      "matched_name": "Chelonia mydas (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Cheloniidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/green-sea-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/green-sea-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/green-sea-turtle/map-india.webp",
+          "occurrence_count": 283,
+          "inat_observations": 88,
+          "inat_hidden": 88,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large sea turtle with a smooth, oval shell of olive to brown, with four plates along each side, and a small, blunt, rounded head. The Hawksbill has a narrow, hooked beak and overlapping plates. Grazes on seagrass in the shallow lagoons of Lakshadweep, the Andamans and the Gujarat coast. Shell 78-112cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+  },
+  {
+    "id": "travancore-tortoise",
+    "category": "reptiles",
+    "common_name": "Travancore Tortoise",
+    "scientific_name": "Indotestudo travancorica",
+    "gbif": {
+      "taxon_key": 2441445,
+      "match_type": "EXACT",
+      "matched_name": "Indotestudo travancorica (Boulenger, 1907)",
+      "rank": "SPECIES",
+      "family": "Testudinidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Swati Sidhu",
+        "source": "https://commons.wikimedia.org/wiki/File:Travancore_tortoise_Anamalai_hills.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/travancore-tortoise/primary.webp"
+      },
+      "thumb": {
+        "file": "images/travancore-tortoise/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/travancore-tortoise/map-india.webp",
+          "occurrence_count": 66,
+          "inat_observations": 76,
+          "inat_hidden": 76,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A brown forest tortoise of the hills of the southern Western Ghats. The shell is olive to brown with dark blotches, fairly flat on top, and in the breeding season the skin around the eyes and nose turns pink. Lives in evergreen and bamboo forest at 450-850m, often near streams. Moves in the morning and evening. Up to 33cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Travancore_tortoise"
+  },
+  {
+    "id": "black-pond-turtle",
+    "category": "reptiles",
+    "common_name": "Black Pond Turtle",
+    "scientific_name": "Geoclemys hamiltonii",
+    "gbif": {
+      "taxon_key": 2443250,
+      "match_type": "EXACT",
+      "matched_name": "Geoclemys hamiltonii (Gray, 1831)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rohit Naniwadekar",
+        "source": "https://commons.wikimedia.org/wiki/File:Geoclemys_hamiltonii_Biswanath_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-pond-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-pond-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/black-pond-turtle/map-india.webp",
+          "occurrence_count": 53,
+          "inat_observations": 61,
+          "inat_hidden": 61,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A striking black turtle covered in many small yellow or white spots, on the head and legs as well as the shell. The shell is high with three rows of knobbly ridges. Lives in quiet, overgrown ponds and rivers of the north and north-east, where it eats snails. Shell up to about 40cm. Endangered through trade.",
+    "description_source": "https://en.wikipedia.org/wiki/Black_pond_turtle"
+  },
+  {
+    "id": "hawksbill-sea-turtle",
+    "category": "reptiles",
+    "common_name": "Hawksbill Sea Turtle",
+    "scientific_name": "Eretmochelys imbricata",
+    "gbif": {
+      "taxon_key": 8841716,
+      "match_type": "EXACT",
+      "matched_name": "Eretmochelys imbricata (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Cheloniidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Thierry Caro",
+        "source": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hawksbill-sea-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/hawksbill-sea-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/hawksbill-sea-turtle/map-india.webp",
+          "occurrence_count": 48,
+          "inat_observations": 37,
+          "inat_hidden": 37,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A medium-sized sea turtle with a narrow, pointed head and a beak like a hawk's. The beautiful amber and brown shell has overlapping plates and a saw-toothed rear edge. In India it is seen on coral reefs of the Andamans, Nicobars and Lakshadweep, picking at sponges. Critically Endangered. Shell up to about 1m.",
+    "description_source": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle"
+  },
+  {
+    "id": "red-crowned-roofed-turtle",
+    "category": "reptiles",
+    "common_name": "Red-crowned Roofed Turtle",
+    "scientific_name": "Batagur kachuga",
+    "gbif": {
+      "taxon_key": 5789402,
+      "match_type": "EXACT",
+      "matched_name": "Batagur kachuga (Gray, 1831)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Hari arcw",
+        "source": "https://commons.wikimedia.org/wiki/File:Batagur_kachuga_Adult_male_in_National_Chambal_Sanctuary_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-crowned-roofed-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-crowned-roofed-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/red-crowned-roofed-turtle/map-india.webp",
+          "occurrence_count": 36,
+          "inat_observations": 23,
+          "inat_hidden": 23,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large river turtle, now almost only in the Chambal. In the breeding season the male's head shows six bright red stripes with blue, yellow and white. Females are much larger, up to 56cm long in the shell, with a plain dark head. They bask in groups on sandbanks. Critically Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Red-crowned_roofed_turtle"
+  },
+  {
+    "id": "black-softshell-turtle",
+    "category": "reptiles",
+    "common_name": "Black Softshell Turtle",
+    "scientific_name": "Nilssonia nigricans",
+    "gbif": {
+      "taxon_key": 2442549,
+      "match_type": "EXACT",
+      "matched_name": "Nilssonia nigricans (Anderson, 1875)",
+      "rank": "SPECIES",
+      "family": "Trionychidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Rohan Uddin Fahad",
+        "source": "https://commons.wikimedia.org/wiki/File:Bostami_Turtle.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-softshell-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-softshell-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/black-softshell-turtle/map-india.webp",
+          "occurrence_count": 51,
+          "inat_observations": 20,
+          "inat_hidden": 20,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A dark, soft-shelled turtle known mainly from temple ponds in Assam and Bangladesh, where visitors feed it, with a few wild ones in the Brahmaputra valley. The flat, leathery shell is blackish with paler spots or lines, and the nose is a short tube. The Ganges Softshell has clear black stripes on a greenish head. Shell up to about 90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black_softshell_turtle"
+  },
+  {
+    "id": "elongated-tortoise",
+    "category": "reptiles",
+    "common_name": "Elongated Tortoise",
+    "scientific_name": "Indotestudo elongata",
+    "gbif": {
+      "taxon_key": 8539576,
+      "match_type": "EXACT",
+      "matched_name": "Indotestudo elongata (Blyth, 1854)",
+      "rank": "SPECIES",
+      "family": "Testudinidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Marek \u015alusarczyk (Tupungato) Photo gallery",
+        "source": "https://commons.wikimedia.org/wiki/File:Elongated_Tortoise_(Indotestudo_elongata)_-_Thailand_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/elongated-tortoise/primary.webp"
+      },
+      "thumb": {
+        "file": "images/elongated-tortoise/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/elongated-tortoise/map-india.webp",
+          "occurrence_count": 41,
+          "inat_observations": 89,
+          "inat_hidden": 89,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A long, fairly flat tortoise of forest in the Himalayan foothills, the east and the north-east. Greenish to brownish yellow with irregular black blotches on each plate. In the breeding season the skin around the eyes and nose turns pink. Comes out mostly in the early morning and evening or after rain. Critically Endangered. Shell up to about 33cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Elongated_tortoise"
+  },
+  {
+    "id": "northern-river-terrapin",
+    "category": "reptiles",
+    "common_name": "Northern River Terrapin",
+    "scientific_name": "Batagur baska",
+    "gbif": {
+      "taxon_key": 2443698,
+      "match_type": "EXACT",
+      "matched_name": "Batagur baska (Gray, 1831)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "SAMEER KULKARNI",
+        "source": "https://commons.wikimedia.org/wiki/File:Batagur_baska_362503963_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/northern-river-terrapin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/northern-river-terrapin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/northern-river-terrapin/map-india.webp",
+          "occurrence_count": 13,
+          "inat_observations": 13,
+          "inat_hidden": 13,
+          "approximate": true
+        }
+      }
+    },
+    "description": "One of the rarest turtles in the world, of the river mouths of the Sundarbans, where a breeding project keeps it going. Large and olive-brown, with a small head and a pointed, upturned snout. In the breeding season the male's head and neck turn black with a deep red neck and front legs. Shell up to 60cm. Critically Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Northern_river_terrapin"
+  },
+  {
+    "id": "cane-turtle",
+    "category": "reptiles",
+    "common_name": "Cane Turtle",
+    "scientific_name": "Vijayachelys silvatica",
+    "gbif": {
+      "taxon_key": 2443480,
+      "match_type": "EXACT",
+      "matched_name": "Vijayachelys silvatica (Henderson, 1912)",
+      "rank": "SPECIES",
+      "family": "Geoemydidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Cochin_forest_cane_turtle.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/cane-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/cane-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/cane-turtle/map-india.webp",
+          "occurrence_count": 12,
+          "inat_observations": 8,
+          "inat_hidden": 8,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tiny forest turtle that lives on land, in leaf litter of evergreen forest in the southern Western Ghats. The low, bronze-brown to orange shell has three ridges, and the face is yellow with a red patch on the snout and red around the eyes. It hides under leaves all day. Very rarely seen. Shell about 12-13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Cane_turtle"
+  },
+  {
+    "id": "leatherback-sea-turtle",
+    "category": "reptiles",
+    "common_name": "Leatherback Sea Turtle",
+    "scientific_name": "Dermochelys coriacea",
+    "gbif": {
+      "taxon_key": 9789983,
+      "match_type": "EXACT",
+      "matched_name": "Dermochelys coriacea (Vandelli, 1761)",
+      "rank": "SPECIES",
+      "family": "Dermochelyidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "U.S. Fish and Wildlife Service Southeast Region",
+        "source": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/leatherback-sea-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/leatherback-sea-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/leatherback-sea-turtle/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The largest turtle in the world. It has no hard plates: the black, white-speckled back is covered with leathery skin and has seven long ridges. The front flippers are enormous. In India it nests almost only on beaches of the Andamans and Nicobars, above all Great Nicobar. Up to about 2m or more in length and 500kg in weight.",
+    "description_source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+  },
+  {
+    "id": "asian-giant-softshell-turtle",
+    "category": "reptiles",
+    "common_name": "Asian Giant Softshell Turtle",
+    "scientific_name": "Pelochelys cantorii",
+    "gbif": {
+      "taxon_key": 2442658,
+      "match_type": "EXACT",
+      "matched_name": "Pelochelys cantorii Gray, 1864",
+      "rank": "SPECIES",
+      "family": "Trionychidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Dementia",
+        "source": "https://commons.wikimedia.org/wiki/File:Pelochelys_cantorii.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-giant-softshell-turtle/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-giant-softshell-turtle/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Turtles & tortoises",
+        "map": {
+          "file": "images/asian-giant-softshell-turtle/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 2,
+          "inat_hidden": 2,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A huge, flat turtle of large rivers, with a smooth, olive shell without hard plates, a broad head and small eyes close to the tip of a very short nose. It spends nearly all its time buried in sand under water with only eyes and nose showing, and shoots out its neck at prey, so keep hands away. Rare; best known from the Chandragiri river in Kerala. Shell up to about 1m.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_giant_softshell_turtle"
+  },
+  {
+    "id": "malabarian-pit-viper",
+    "category": "reptiles",
+    "common_name": "Malabarian Pit Viper",
+    "scientific_name": "Craspedocephalus malabaricus",
+    "gbif": {
+      "taxon_key": 9370234,
+      "match_type": "EXACT",
+      "matched_name": "Craspedocephalus malabaricus (Jerdon, 1854)",
+      "rank": "SPECIES",
+      "family": "Viperidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Different_morphs_of_Malabar_pit_viper.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabarian-pit-viper/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabarian-pit-viper/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/malabarian-pit-viper/map-india.webp",
+          "occurrence_count": 1298,
+          "inat_observations": 1719,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Venomous. A pit viper of the Western Ghats, mostly seen in the monsoon on rocks and low branches beside streams. The colour varies widely: green, yellow, orange, brown or bluish, usually with darker blotches along the back. Broad, triangular head and thin neck. Sits still for days and relies on not being seen, so look before you put down a hand. Up to about 1m.",
+    "description_source": "https://en.wikipedia.org/wiki/Craspedocephalus_malabaricus",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "common-bamboo-viper",
+    "category": "reptiles",
+    "common_name": "Common Bamboo Viper",
+    "scientific_name": "Craspedocephalus gramineus",
+    "gbif": {
+      "taxon_key": 8425029,
+      "match_type": "EXACT",
+      "matched_name": "Craspedocephalus gramineus (Shaw, 1802)",
+      "rank": "SPECIES",
+      "family": "Viperidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Macrogiants",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Pit_Viper_macrogiants.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-bamboo-viper/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-bamboo-viper/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/common-bamboo-viper/map-india.webp",
+          "occurrence_count": 771,
+          "inat_observations": 1054,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Venomous. A bright green pit viper of bamboo, bushes and streams in the hills of the peninsula. It has a broad, triangular head on a thin neck, often a pale or yellow line low on the side, and a tail tip that may be yellow or red. Harmless green vine snakes are much thinner with a long, pointed snout. Active at night. Up to about 75cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Craspedocephalus_gramineus",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "common-krait",
+    "category": "reptiles",
+    "common_name": "Common Krait",
+    "scientific_name": "Bungarus caeruleus",
+    "gbif": {
+      "taxon_key": 9133009,
+      "match_type": "EXACT",
+      "matched_name": "Bungarus caeruleus (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Jayendra Chiplunkar",
+        "source": "https://commons.wikimedia.org/wiki/File:Bungarus_caerulus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-krait/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-krait/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/common-krait/map-india.webp",
+          "occurrence_count": 690,
+          "inat_observations": 938,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous, and one of the four snakes that cause most deaths in India. Glossy black or bluish black with thin white crossbars, often in pairs, which are faint or missing near the head. Active at night and enters houses; the bite can be almost painless and still be deadly. Go to hospital at once. The harmless wolf snake is browner. Usually about 90cm, up to 1.75m.",
+    "description_source": "https://en.wikipedia.org/wiki/Common_krait",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "saw-scaled-viper",
+    "category": "reptiles",
+    "common_name": "Saw-scaled Viper",
+    "scientific_name": "Echis carinatus",
+    "gbif": {
+      "taxon_key": 2443876,
+      "match_type": "EXACT",
+      "matched_name": "Echis carinatus (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Viperidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Saw-scaled_Viper_(Echis_carinatus)_Photographed_By_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/saw-scaled-viper/primary.webp"
+      },
+      "thumb": {
+        "file": "images/saw-scaled-viper/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/saw-scaled-viper/map-india.webp",
+          "occurrence_count": 662,
+          "inat_observations": 869,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous. A small, stout viper of dry, open and stony ground. Brownish with a row of pale, dark-edged spots along the back and a wavy white line on each side; on the head there is a pale mark like an arrow or a bird's foot. When threatened it folds into loops and rubs its scales together with a loud, sawing sound. Strikes fast. Usually 30-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Echis_carinatus",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "hump-nosed-viper",
+    "category": "reptiles",
+    "common_name": "Hump-nosed Viper",
+    "scientific_name": "Hypnale hypnale",
+    "gbif": {
+      "taxon_key": 2443917,
+      "match_type": "EXACT",
+      "matched_name": "Hypnale hypnale (Merrem, 1820)",
+      "rank": "SPECIES",
+      "family": "Viperidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Vssekm at en.wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Babysnake800pix.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hump-nosed-viper/primary.webp"
+      },
+      "thumb": {
+        "file": "images/hump-nosed-viper/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/hump-nosed-viper/map-india.webp",
+          "occurrence_count": 552,
+          "inat_observations": 867,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Venomous. A small, stocky viper of forest floors and plantations in the Western Ghats, with a pointed, upturned snout. Greyish to brown with a double row of large dark spots, exactly the colours of dead leaves. Often coiled beside paths, with its head raised at an angle. A bite can cause serious illness. 30-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hypnale_hypnale",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "beaked-sea-snake",
+    "category": "reptiles",
+    "common_name": "Beaked Sea Snake",
+    "scientific_name": "Hydrophis schistosus",
+    "gbif": {
+      "taxon_key": 2449478,
+      "match_type": "EXACT",
+      "matched_name": "Hydrophis schistosus Daudin, 1803",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Nelly de Rooij",
+        "source": "https://commons.wikimedia.org/wiki/File:ValakadynRooij.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/beaked-sea-snake/primary.webp"
+      },
+      "thumb": {
+        "file": "images/beaked-sea-snake/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/beaked-sea-snake/map-india.webp",
+          "occurrence_count": 146,
+          "inat_observations": 242,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous. A sea snake of shallow coastal waters, river mouths and mangroves, often caught in fishing nets. Grey to olive, with dark bands that are clearest in young ones, a flat, paddle-like tail and an upper jaw that bends over the lower like a beak. It bites readily, so never touch one, even on a beach. Usually about 1m.",
+    "description_source": "https://en.wikipedia.org/wiki/Hydrophis_schistosus",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "king-cobra",
+    "category": "reptiles",
+    "common_name": "King Cobra",
+    "scientific_name": "Ophiophagus hannah",
+    "gbif": {
+      "taxon_key": 2469850,
+      "match_type": "EXACT",
+      "matched_name": "Ophiophagus hannah (Cantor, 1836)",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Michael Allen Smith from Seattle, USA",
+        "source": "https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/king-cobra/primary.webp"
+      },
+      "thumb": {
+        "file": "images/king-cobra/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/king-cobra/map-india.webp",
+          "occurrence_count": 496,
+          "inat_observations": 96,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous, and the longest venomous snake in the world. Olive, brown or blackish with pale crossbars, strongest in young ones, and a long, narrow hood without the spectacle mark of the Indian Cobra. It can lift the front third of its body off the ground. Lives in dense forest of the Western Ghats, the Himalayan foothills, the north-east and the Andamans. Usually 3-4m, up to more than 5m.",
+    "description_source": "https://en.wikipedia.org/wiki/King_cobra",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "banded-krait",
+    "category": "reptiles",
+    "common_name": "Banded Krait",
+    "scientific_name": "Bungarus fasciatus",
+    "gbif": {
+      "taxon_key": 5226830,
+      "match_type": "EXACT",
+      "matched_name": "Bungarus fasciatus (Schneider, 1801)",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Arup2602",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Banded_Krait.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/banded-krait/primary.webp"
+      },
+      "thumb": {
+        "file": "images/banded-krait/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/banded-krait/map-india.webp",
+          "occurrence_count": 117,
+          "inat_observations": 150,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous. Easy to know by the broad, equal bands of black and yellow that go right round the body. The back has a sharp ridge, so the body looks three-cornered, and the tail ends bluntly. Found in the east, north-east and centre, near water and villages. Quiet by day, active at night. Usually up to 1.8m.",
+    "description_source": "https://en.wikipedia.org/wiki/Banded_krait",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "monocled-cobra",
+    "category": "reptiles",
+    "common_name": "Monocled Cobra",
+    "scientific_name": "Naja kaouthia",
+    "gbif": {
+      "taxon_key": 2470368,
+      "match_type": "EXACT",
+      "matched_name": "Naja kaouthia Lesson, 1831",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Akash M. Deshmukh",
+        "source": "https://commons.wikimedia.org/wiki/File:Monocled_cobra_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/monocled-cobra/primary.webp"
+      },
+      "thumb": {
+        "file": "images/monocled-cobra/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/monocled-cobra/map-india.webp",
+          "occurrence_count": 122,
+          "inat_observations": 116,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous. A cobra of the east and north-east with one round, pale mark, like an O, on the back of its hood; the Indian Cobra has a pair of spectacles there. The body is brown, olive or blackish, sometimes with bands. Common in rice fields and villages, active mostly at dusk. Raises its hood and hisses when disturbed. Usually 1.3-1.5m.",
+    "description_source": "https://en.wikipedia.org/wiki/Monocled_cobra",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "himalayan-pit-viper",
+    "category": "reptiles",
+    "common_name": "Himalayan Pit Viper",
+    "scientific_name": "Gloydius himalayanus",
+    "gbif": {
+      "taxon_key": 2444570,
+      "match_type": "EXACT",
+      "matched_name": "Gloydius himalayanus (G\u00fcnther, 1864)",
+      "rank": "SPECIES",
+      "family": "Viperidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Name",
+        "source": "https://commons.wikimedia.org/wiki/File:Gloydius_himalayanus_189212012.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-pit-viper/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-pit-viper/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/himalayan-pit-viper/map-india.webp",
+          "occurrence_count": 55,
+          "inat_observations": 81,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Venomous. A pit viper of rocky slopes, forest edge and stone walls high in the western Himalaya, usually between 2,000m and 3,000m, sometimes much higher. Brown and mottled, with darker crossbars or blotches that run into each other, a broad, long head and a dark stripe behind the eye. Slow and easily overlooked among stones. Usually 50-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Gloydius_himalayanus",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "yellow-lipped-sea-krait",
+    "category": "reptiles",
+    "common_name": "Yellow-lipped Sea Krait",
+    "scientific_name": "Laticauda colubrina",
+    "gbif": {
+      "taxon_key": 8374394,
+      "match_type": "EXACT",
+      "matched_name": "Laticauda colubrina (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Elapidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Bernard DUPONT from FRANCE",
+        "source": "https://commons.wikimedia.org/wiki/File:Banded_Sea_Krait_(Laticauda_colubrina)_(14641328165).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/yellow-lipped-sea-krait/primary.webp"
+      },
+      "thumb": {
+        "file": "images/yellow-lipped-sea-krait/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Vipers, cobras & kraits",
+        "map": {
+          "file": "images/yellow-lipped-sea-krait/map-india.webp",
+          "occurrence_count": 47,
+          "inat_observations": 66,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Highly venomous. A sea snake with even black bands on a blue-grey body, a yellow upper lip and snout, and a flat, paddle-like tail. Unlike other sea snakes it often comes ashore to rest among rocks, in India on the beaches of the Andamans and Nicobars. Calm and slow to bite, but never touch it. Up to about 1.4m.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow-lipped_sea_krait",
+    "venomous": "dangerous"
+  },
+  {
+    "id": "painted-globular-frog",
+    "category": "amphibians",
+    "common_name": "Painted Globular Frog",
+    "scientific_name": "Uperodon taprobanicus",
+    "gbif": {
+      "taxon_key": 9649901,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon taprobanicus (Parker, 1934)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Biswarup Ganguly",
+        "source": "https://commons.wikimedia.org/wiki/File:Kaloula_taprobanica_-_Salt_Lake_City_-_Kolkata_2012-08-16_0763.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/painted-globular-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/painted-globular-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/painted-globular-frog/map-india.webp",
+          "occurrence_count": 1175,
+          "inat_observations": 1754,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A round, smooth frog with a short, blunt face, greyish black with bright reddish-orange patches on both sides of the back and a band from the eye to the arm. Spends most of the year underground or in tree holes and appears in numbers with the first heavy rains. The breeding male's throat is dark. Up to about 7.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_taprobanicus"
+  },
+  {
+    "id": "ornate-narrow-mouthed-toad",
+    "category": "amphibians",
+    "common_name": "Ornate Narrow-mouthed Toad",
+    "scientific_name": "Microhyla ornata",
+    "gbif": {
+      "taxon_key": 2422110,
+      "match_type": "EXACT",
+      "matched_name": "Microhyla ornata (Dum\u00e9ril & Bibron, 1841)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:MicrohylaOrnata2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ornate-narrow-mouthed-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ornate-narrow-mouthed-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/ornate-narrow-mouthed-toad/map-india.webp",
+          "occurrence_count": 300,
+          "inat_observations": 822,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny, smooth frog with a small, pointed head. Yellowish to pinkish brown with a dark, arrow- or tree-shaped pattern in the middle of the back. Easy to overlook among grass, but on rainy nights the males make a surprisingly loud, creaking call at puddles and flooded fields. Up to about 2.5-3cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Microhyla_ornata"
+  },
+  {
+    "id": "white-bellied-pug-snout-frog",
+    "category": "amphibians",
+    "common_name": "White-bellied Pug-snout Frog",
+    "scientific_name": "Uperodon variegatus",
+    "gbif": {
+      "taxon_key": 9750286,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon variegatus (Stoliczka, 1872)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Anagha devi",
+        "source": "https://commons.wikimedia.org/wiki/File:Uperodon_variegatus-Ramanella_variegata.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-bellied-pug-snout-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-bellied-pug-snout-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/white-bellied-pug-snout-frog/map-india.webp",
+          "occurrence_count": 539,
+          "inat_observations": 784,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, plump frog with a short snout and triangular pads on its finger tips, which let it climb walls. Brown with irregular paler markings above and plain whitish below. Often lives in houses, termite mounds and under stones, and calls at night while floating in rain pools. About 3-3.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_variegatus"
+  },
+  {
+    "id": "marbled-balloon-frog",
+    "category": "amphibians",
+    "common_name": "Marbled Balloon Frog",
+    "scientific_name": "Uperodon systoma",
+    "gbif": {
+      "taxon_key": 2422062,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon systoma (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Muhammad Sharif Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Uperodon_systoma01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/marbled-balloon-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/marbled-balloon-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/marbled-balloon-frog/map-india.webp",
+          "occurrence_count": 328,
+          "inat_observations": 411,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A frog like a small balloon, with a tiny head, short legs and smooth, marbled skin of brown and yellowish pink. It digs itself backwards into the soil and stays there for most of the year, eating termites and ants. Comes out only on nights of heavy rain, when it calls from pools. Up to about 6.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_systoma"
+  },
+  {
+    "id": "indian-dot-frog",
+    "category": "amphibians",
+    "common_name": "Indian Dot Frog",
+    "scientific_name": "Uperodon mormoratus",
+    "gbif": {
+      "taxon_key": 9699398,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon mormoratus (Rao, 1937)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Uperodon_mormoratus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-dot-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-dot-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/indian-dot-frog/map-india.webp",
+          "occurrence_count": 274,
+          "inat_observations": 390,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A small, plump frog known from only a few places in the Western Ghats, where it can be numerous. It has a short snout, smooth skin and a dark, marbled pattern on the back, as its name says. Hides under stones and logs by day and gathers at rain pools in the monsoon.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_mormoratus"
+  },
+  {
+    "id": "malabar-dot-frog",
+    "category": "amphibians",
+    "common_name": "Malabar Dot Frog",
+    "scientific_name": "Uperodon triangularis",
+    "gbif": {
+      "taxon_key": 9668627,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon triangularis (G\u00fcnther, 1876)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:Ramanella_triangularis_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-dot-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-dot-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/malabar-dot-frog/map-india.webp",
+          "occurrence_count": 153,
+          "inat_observations": 198,
+          "inat_hidden": 198,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, smooth, plump frog of the forests of the Western Ghats that breeds in rainwater inside tree hollows. Brown to reddish with a darker area on the back and pale edges, and widened finger tips for climbing. Easiest to find by its call on wet nights: a short, hollow, vibrating note every three seconds or so.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_triangularis"
+  },
+  {
+    "id": "nilphamarai-narrow-mouthed-frog",
+    "category": "amphibians",
+    "common_name": "Nilphamarai Narrow-mouthed Frog",
+    "scientific_name": "Microhyla nilphamariensis",
+    "gbif": {
+      "taxon_key": 9052746,
+      "match_type": "EXACT",
+      "matched_name": "Microhyla nilphamariensis Howlader, Nair, Gopalan & Meril\u00e4, 2015",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Anagha devi",
+        "source": "https://commons.wikimedia.org/wiki/File:Mycrohyla_nilphamariensis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilphamarai-narrow-mouthed-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilphamarai-narrow-mouthed-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/nilphamarai-narrow-mouthed-frog/map-india.webp",
+          "occurrence_count": 53,
+          "inat_observations": 187,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny frog of grassland and field edges, first found in Bangladesh and since then in many places in India. Light brown with a dark brown, diamond-shaped mark on the back, a dull white belly and dark bars on the legs. Almost the same as the Ornate Narrow-mouthed Toad, and the two can hardly be separated by eye. Calls on rainy nights. About 2-2.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Microhyla_nilphamariensis"
+  },
+  {
+    "id": "indian-balloon-frog",
+    "category": "amphibians",
+    "common_name": "Indian Balloon Frog",
+    "scientific_name": "Uperodon globulosus",
+    "gbif": {
+      "taxon_key": 2422061,
+      "match_type": "EXACT",
+      "matched_name": "Uperodon globulosus (G\u00fcnther, 1864)",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Sindhu ramchandran at English Wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Greater_Balloon_Frog.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-balloon-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-balloon-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/indian-balloon-frog/map-india.webp",
+          "occurrence_count": 100,
+          "inat_observations": 170,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A heavy, round frog with a short head and strong, stubby hind legs for digging. Plain grey-brown above and white below; in the breeding season the male's throat is yellow with black spots. Buried in the soil most of the time, it comes up with the first big rains and calls while floating in pools. 6.5-8.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Uperodon_globulosus"
+  },
+  {
+    "id": "asian-painted-frog",
+    "category": "amphibians",
+    "common_name": "Asian Painted Frog",
+    "scientific_name": "Kaloula pulchra",
+    "gbif": {
+      "taxon_key": 2421636,
+      "match_type": "EXACT",
+      "matched_name": "Kaloula pulchra Gray, 1831",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Rushen",
+        "source": "https://commons.wikimedia.org/wiki/File:Kaloula_pulchra,_Banded_bullfrog_-_Nong_Phai,_Phetchabun_(20253335546)_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-painted-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-painted-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/asian-painted-frog/map-india.webp",
+          "occurrence_count": 39,
+          "inat_observations": 1794,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stout, round frog, dark brown with a broad copper to salmon-pink stripe along each side of the back and a cream belly. Mostly found in the east and north-east, also around houses. Puffs itself up when threatened and gives a deep, bellowing call from flooded ditches after rain. 5.5-7.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Banded_bullfrog"
+  },
+  {
+    "id": "galaxy-frog",
+    "category": "amphibians",
+    "common_name": "Galaxy Frog",
+    "scientific_name": "Melanobatrachus indicus",
+    "gbif": {
+      "taxon_key": 2421951,
+      "match_type": "EXACT",
+      "matched_name": "Melanobatrachus indicus Beddome, 1878",
+      "rank": "SPECIES",
+      "family": "Microhylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Melanobatrachus_indicus_(2).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/galaxy-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/galaxy-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Narrow-mouthed frogs",
+        "map": {
+          "file": "images/galaxy-frog/map-india.webp",
+          "occurrence_count": 15,
+          "inat_observations": 19,
+          "inat_hidden": 19,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tiny, jet-black frog sprinkled with pale blue dots like a night sky, with bright orange patches underneath. Lives under logs and stones on the floor of wet evergreen forest in the southern Western Ghats, and curls up when touched. Very rare: it was not seen for decades until 1997. If you turn a log, put it back gently. About 2.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Melanobatrachus"
+  },
+  {
+    "id": "peninsular-caecilian",
+    "category": "amphibians",
+    "common_name": "Peninsular Caecilian",
+    "scientific_name": "Ichthyophis bombayensis",
+    "gbif": {
+      "taxon_key": 5218315,
+      "match_type": "EXACT",
+      "matched_name": "Ichthyophis bombayensis Taylor, 1960",
+      "rank": "SPECIES",
+      "family": "Ichthyophiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Uajith",
+        "source": "https://commons.wikimedia.org/wiki/File:Bombay_caecilian_head.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/peninsular-caecilian/primary.webp"
+      },
+      "thumb": {
+        "file": "images/peninsular-caecilian/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Newts & caecilians",
+        "map": {
+          "file": "images/peninsular-caecilian/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 67,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Not a snake or worm but a legless amphibian. The body is long, smooth, shiny and ringed, dark brown to greyish, without a stripe along the side, and there is a pale ring around each small eye. Lives in damp soil and leaf litter of the northern Western Ghats and comes to the surface on wet monsoon nights. Harmless.",
+    "description_source": "https://en.wikipedia.org/wiki/Bombay_caecilian"
+  },
+  {
+    "id": "eastern-himalayan-crocodile-newt",
+    "category": "amphibians",
+    "common_name": "Eastern Himalayan Crocodile Newt",
+    "scientific_name": "Tylototriton himalayanus",
+    "gbif": {
+      "taxon_key": 10842706,
+      "match_type": "EXACT",
+      "matched_name": "Tylototriton himalayanus Khatiwada, Wang, Ghimire, Vasudevan, Paudel & Jiang, 2015",
+      "rank": "SPECIES",
+      "family": "Salamandridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "rijuche89",
+        "source": "https://commons.wikimedia.org/wiki/File:Tylototriton_himalayanus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/eastern-himalayan-crocodile-newt/primary.webp"
+      },
+      "thumb": {
+        "file": "images/eastern-himalayan-crocodile-newt/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Newts & caecilians",
+        "map": {
+          "file": "images/eastern-himalayan-crocodile-newt/map-india.webp",
+          "occurrence_count": 29,
+          "inat_observations": 49,
+          "inat_hidden": 49,
+          "approximate": true
+        }
+      }
+    },
+    "description": "One of India's very few salamanders, found around Darjeeling and in the eastern Himalaya. Brown and rough, with bony ridges on a broad, flat head, a row of 16 knob-like warts down each side and a flattened tail. Walks slowly on wet nights and gathers in ponds and rice fields to breed in the monsoon. 13-18cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Tylototriton_himalayanus"
+  },
+  {
+    "id": "beddome-s-caecilian",
+    "category": "amphibians",
+    "common_name": "Beddome's Caecilian",
+    "scientific_name": "Ichthyophis beddomei",
+    "gbif": {
+      "taxon_key": 5218326,
+      "match_type": "EXACT",
+      "matched_name": "Ichthyophis beddomei Peters, 1880",
+      "rank": "SPECIES",
+      "family": "Ichthyophiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Ajith U",
+        "source": "https://commons.wikimedia.org/wiki/File:Beddome%27s_Caecilian.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/beddome-s-caecilian/primary.webp"
+      },
+      "thumb": {
+        "file": "images/beddome-s-caecilian/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Newts & caecilians",
+        "map": {
+          "file": "images/beddome-s-caecilian/map-india.webp",
+          "occurrence_count": 13,
+          "inat_observations": 41,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A legless, worm-shaped amphibian of moist soil and leaf litter in the Western Ghats. Dark violet-brown with a bright yellow stripe along each side from head to tail, and yellow lips. The rings and small eyes tell it from an earthworm, and it has no scales you can see, unlike a snake. Harmless. 21-27cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Ichthyophis_beddomei"
+  },
+  {
+    "id": "common-skittering-frog",
+    "category": "amphibians",
+    "common_name": "Common Skittering Frog",
+    "scientific_name": "Euphlyctis cyanophlyctis",
+    "gbif": {
+      "taxon_key": 2430513,
+      "match_type": "EXACT",
+      "matched_name": "Euphlyctis cyanophlyctis (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.5",
+        "creator": "Saleem Hameed &lt;saleemham at rediffmail.com&gt;",
+        "source": "https://commons.wikimedia.org/wiki/File:Euphlyctis_cyanophlyctus_fem_sal.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-skittering-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-skittering-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/common-skittering-frog/map-india.webp",
+          "occurrence_count": 1301,
+          "inat_observations": 2330,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The most common frog of ponds, tanks and ditches, floating with only its eyes above the water. When disturbed it skips away over the surface in several quick jumps. Olive to brown with dark spots, smooth to slightly warty skin, webbed feet and two dark streaks on the back of the thighs. Up to about 6.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Euphlyctis_cyanophlyctis"
+  },
+  {
+    "id": "common-paddy-field-frog",
+    "category": "amphibians",
+    "common_name": "Common Paddy Field Frog",
+    "scientific_name": "Minervarya agricola",
+    "gbif": {
+      "taxon_key": 10849155,
+      "match_type": "EXACT",
+      "matched_name": "Minervarya agricola (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Gihan Jayaweera",
+        "source": "https://commons.wikimedia.org/wiki/File:Minervarya_agricola.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-paddy-field-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-paddy-field-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/common-paddy-field-frog/map-india.webp",
+          "occurrence_count": 286,
+          "inat_observations": 2035,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, brown frog of rice fields, lawns and puddles, found across most of India. Pointed snout, small folds and warts on the back, dark bars on the legs and lips, and in many a pale line down the middle of the back. The call is a fast, cricket-like chirping. Several close relatives look almost the same. About 3-4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Minervarya_agricola"
+  },
+  {
+    "id": "bicolored-frog",
+    "category": "amphibians",
+    "common_name": "Bicolored Frog",
+    "scientific_name": "Clinotarsus curtipes",
+    "gbif": {
+      "taxon_key": 2426695,
+      "match_type": "EXACT",
+      "matched_name": "Clinotarsus curtipes (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Ranidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Anand2202",
+        "source": "https://commons.wikimedia.org/wiki/File:Bicolored_Frog_(_Clinotarsus_curtipes_).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bicolored-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bicolored-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/bicolored-frog/map-india.webp",
+          "occurrence_count": 717,
+          "inat_observations": 983,
+          "inat_hidden": 983,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A handsome frog of forest streams in the Western Ghats. The back is ash-grey to yellowish or reddish brown, sharply separated from dark purplish-brown sides and legs. The large, black tadpoles move about in tight shoals, like small fish. Adults spend much of the year on the forest floor. About 5-7.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bicolored_frog"
+  },
+  {
+    "id": "paddy-field-frog",
+    "category": "amphibians",
+    "common_name": "Paddy Field Frog",
+    "scientific_name": "Fejervarya limnocharis",
+    "gbif": {
+      "taxon_key": 2430396,
+      "match_type": "EXACT",
+      "matched_name": "Fejervarya limnocharis (Gravenhorst, 1829)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "LiCheng Shih",
+        "source": "https://commons.wikimedia.org/wiki/File:Fejervarya_limnocharis_(43659333105).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/paddy-field-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/paddy-field-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/paddy-field-frog/map-india.webp",
+          "occurrence_count": 654,
+          "inat_observations": 666,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, grey-brown to olive frog of wet fields and grass, with a dark V between the eyes, barred legs and lips and often a yellow line down the back. Warts and short folds cover the back. True members of this species live in the far north-east; elsewhere in India similar frogs go by other names, so note the place. About 4-5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Fejervarya_limnocharis"
+  },
+  {
+    "id": "widespread-fungoid-frog",
+    "category": "amphibians",
+    "common_name": "Widespread Fungoid Frog",
+    "scientific_name": "Hydrophylax bahuvistara",
+    "gbif": {
+      "taxon_key": 9158170,
+      "match_type": "EXACT",
+      "matched_name": "Hydrophylax bahuvistara Padhye, Jadhav, Modak, Nameer & Dahanukar, 2015",
+      "rank": "SPECIES",
+      "family": "Ranidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Hydrophylax_bahuvistara_(2).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/widespread-fungoid-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/widespread-fungoid-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/widespread-fungoid-frog/map-india.webp",
+          "occurrence_count": 38,
+          "inat_observations": 602,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A colourful frog of ponds and wet grassland on the plateaus and hills of western and central India. The back is bright red to orange, often with black spots, the sides are black with pale spots, and the legs are barred. In the rains males call from the edge of the water. About 5-7cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hydrophylax_bahuvistara"
+  },
+  {
+    "id": "kerala-warty-frog",
+    "category": "amphibians",
+    "common_name": "Kerala Warty Frog",
+    "scientific_name": "Minervarya keralensis",
+    "gbif": {
+      "taxon_key": 10802825,
+      "match_type": "EXACT",
+      "matched_name": "Minervarya keralensis (Dubois, 1981)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:ZakeranaKeralensis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kerala-warty-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kerala-warty-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/kerala-warty-frog/map-india.webp",
+          "occurrence_count": 168,
+          "inat_observations": 263,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized, warty frog of forest floors, marshes and streams in the Western Ghats. Grey or brown with darker spots, a pointed snout and black, white-marbled backs to the thighs. Often sits at the edge of puddles on forest tracks at night. Larger and rougher than the Common Paddy Field Frog. About 5-7cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Minervarya_keralensis"
+  },
+  {
+    "id": "indian-five-fingered-frog",
+    "category": "amphibians",
+    "common_name": "Indian Five-fingered Frog",
+    "scientific_name": "Phrynoderma hexadactylum",
+    "gbif": {
+      "taxon_key": 12336294,
+      "match_type": "EXACT",
+      "matched_name": "Phrynoderma hexadactylum (Lesson, 1831)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_pond_frog_(Euphlyctis_hexadactylus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-five-fingered-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-five-fingered-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/indian-five-fingered-frog/map-india.webp",
+          "occurrence_count": 75,
+          "inat_observations": 242,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, smooth frog of ponds and tanks in the south. Leaf-green to olive or brown, sometimes with a pale line down the back, white below, with fully webbed feet. Young ones are finely striped. Unusually for a frog, adults eat many leaves and flowers of water plants. Floats among water lilies. Up to about 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Euphlyctis_hexadactylus"
+  },
+  {
+    "id": "malabar-tropical-frog",
+    "category": "amphibians",
+    "common_name": "Malabar Tropical Frog",
+    "scientific_name": "Micrixalus saxicola",
+    "gbif": {
+      "taxon_key": 2429519,
+      "match_type": "EXACT",
+      "matched_name": "Micrixalus saxicola (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Micrixalidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.5",
+        "creator": "No machine-readable author provided. Shyamal assumed (based on copyright claims).",
+        "source": "https://commons.wikimedia.org/wiki/File:Micrixalus_saxicola.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-tropical-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-tropical-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/malabar-tropical-frog/map-india.webp",
+          "occurrence_count": 107,
+          "inat_observations": 222,
+          "inat_hidden": 222,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small brown frog that sits on wet rocks in forest streams of the Western Ghats. The throat and chest are dark brown with white specks. Because rushing water drowns its call, the male waves at rivals: it stretches a hind leg out and shows the white webbing between the toes. Active by day, in the monsoon. About 2.5-3.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Micrixalus_saxicola"
+  },
+  {
+    "id": "rao-s-intermediate-golden-backed-frog",
+    "category": "amphibians",
+    "common_name": "Rao's Intermediate Golden-backed Frog",
+    "scientific_name": "Indosylvirana intermedia",
+    "gbif": {
+      "taxon_key": 10882515,
+      "match_type": "EXACT",
+      "matched_name": "Indosylvirana intermedia (Rao, 1937)",
+      "rank": "SPECIES",
+      "family": "Ranidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Indosylvirana_intermedia.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rao-s-intermediate-golden-backed-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rao-s-intermediate-golden-backed-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/rao-s-intermediate-golden-backed-frog/map-india.webp",
+          "occurrence_count": 81,
+          "inat_observations": 212,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A slender, long-legged frog of streams, pools and plantations in the Western Ghats of Karnataka and northern Kerala. The back is golden brown, with a lighter fold along each side and darker flanks, and the lip is white. Sits on low plants beside the water at night. Up to 7.4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indosylvirana_intermedia"
+  },
+  {
+    "id": "malabar-wart-frog",
+    "category": "amphibians",
+    "common_name": "Malabar Wart Frog",
+    "scientific_name": "Minervarya rufescens",
+    "gbif": {
+      "taxon_key": 10792007,
+      "match_type": "EXACT",
+      "matched_name": "Minervarya rufescens (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Uajith",
+        "source": "https://commons.wikimedia.org/wiki/File:Zakerana_rufescens-Madayippara.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-wart-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-wart-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/malabar-wart-frog/map-india.webp",
+          "occurrence_count": 128,
+          "inat_observations": 189,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, plump, reddish-brown frog of forest edge and river banks in the Western Ghats. The skin is rough with small warts, and it has a hard, shovel-like ridge on each hind foot for digging. It spends most of the year in the soil and comes out with the first monsoon rains, when the males call from wet ground.",
+    "description_source": "https://en.wikipedia.org/wiki/Minervarya_rufescens"
   }
 ]
