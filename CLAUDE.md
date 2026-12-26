@@ -12,7 +12,9 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   current GPS / pick-on-map / manual lat-long, set date & time, add notes, and
   attach a photo from the camera roll (or camera).
 - **Edit/delete** existing sightings.
-- **My Sightings**: a Pokédex of species seen, with counts and recent log.
+- **My Sightings**: a Pokédex of species seen, with three views: Chronological (full
+  log), By Category (species seen, with counts) and Map View (a dot per sighting on an
+  offline map).
 - **Search**: in the guide and on the log screen.
 - **Backup**: JSON export/import in Settings.
 - **Offline**: service worker caches the app, data, thumbnails and maps; a
@@ -26,6 +28,8 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 - `scripts/build_species.py` — pipeline that reads species.csv and builds
   species.json + images from Wikimedia Commons (main photos) and GBIF
   (taxonomy, distribution maps, other photos).
+- `maps/southern-africa.json` — offline vector basemap for Map View, built from
+  Natural Earth (public domain) by `scripts/build_basemap.py`.
 - User sightings live in the browser (localStorage/IndexedDB) on each device —
   NOT in the repo.
 
