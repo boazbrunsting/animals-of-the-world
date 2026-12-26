@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Animals of the World refresh</title>
+<meta name="claude:search" content="Clickable phone mockup of a wildlife field guide and sighting log. Browse regions, categories and species, log a sample sighting, and switch between a warm charcoal look and a light one for bright sun. Large photo tiles, serif animal names.">
+<!-- Design mockup only: nothing here is used by the live app, and nothing is stored on the device. -->
+<style>
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:block}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-wght-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:block}
+
+.phone{
+  --bg:#1A1816; --card:#26221E; --raised:#332E28; --line:#3B352E; --ink:#F3ECE0; --muted:#B0A596;
+  --sand:#D8B98A; --on-sand:#1A1816; --seen:#7BBF5A; --on-seen:#14200D; --danger:#F08A7C;
+  --accent:#C8704A; --accent-ink:#C8704A;
+  color-scheme:dark;
+}
+.phone[data-region=india]{--accent:#E3A02F; --accent-ink:#E3A02F}
+/* Bright sun: near-white ground and darker versions of the same hues, because
+   sand, saffron and the green are too pale to read on white. */
+.phone[data-theme=light]{
+  --bg:#FAF7F1; --card:#FFFFFF; --raised:#EFE8DB; --line:#D3C8B5; --ink:#1A1816; --muted:#5C5347;
+  --sand:#77531B; --on-sand:#FFFFFF; --seen:#3A7520; --on-seen:#FFFFFF; --danger:#A92F20;
+  --accent-ink:#9C4522;
+  color-scheme:light;
+}
+.phone[data-theme=light][data-region=india]{--accent-ink:#855400}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:#1A1816;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;text-align:left;cursor:pointer}
+img{display:block}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.serif{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance}
+:focus-visible{outline:2px solid var(--sand);outline-offset:2px}
+
+.phone{position:fixed;inset:0;background:var(--bg);color:var(--ink);overflow:hidden;display:flex;flex-direction:column}
+.screen{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.stage-side{display:none}
+
+/* bars */
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;background:var(--bg);padding:calc(env(safe-area-inset-top) + 6px) 16px 6px;min-height:calc(env(safe-area-inset-top) + 56px)}
+.bar.region{border-bottom:3px solid var(--accent)}
+.bar.home{padding-top:calc(env(safe-area-inset-top) + 14px)}
+.bar.home h1{font-size:33px}
+.bar .end{margin-left:auto}
+.link{color:var(--sand);font-weight:600;min-height:44px;display:inline-flex;align-items:center;gap:4px}
+.link svg{width:20px;height:20px;margin-left:-5px}
+.iconbtn{width:44px;height:44px;display:grid;place-items:center;color:var(--sand);margin-right:-10px}
+svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.iconbtn svg{width:24px;height:24px}
+nav{display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;min-height:50px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted);font-size:12px;font-weight:600}
+nav button[aria-current=page]{color:var(--sand)}
+nav svg{width:24px;height:24px}
+
+.pad{padding:8px 16px 32px}
+h1{font-size:36px;letter-spacing:-.01em}
+.lead{color:var(--muted);margin-top:6px}
+.title{margin:6px 0 18px}
+h2{font-size:24px;margin:32px 0 12px}
+
+/* photo tiles */
+.tile{position:relative;display:block;width:100%;overflow:hidden;border-radius:18px;background:var(--card);isolation:isolate}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile:active img{filter:brightness(.85)}
+.tile + .tile{margin-top:14px}
+.tile.big{border:1px solid var(--line)}
+.tile.big img{height:238px}
+.tile.big .plate{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 15px;background:var(--tile);color:#1A1816}
+.tile.big h2{margin:0;font-size:29px}
+.tile.big .plate span{font-size:14px;font-weight:600;white-space:nowrap}
+.tile.cat{height:196px}
+.tile .over{position:absolute;inset:auto 0 0;padding:64px 16px 14px;color:#fff;background:linear-gradient(transparent,#1a181699 45%,#1a1816e8)}
+.tile .over h3{font-size:30px}
+.tile .over p{font-size:14px;color:#F3ECE0;margin-top:2px}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.groups .tile{height:184px;margin:0;border-radius:16px}
+.groups .over{padding:56px 12px 11px}
+.groups .over h3{font-size:20px;line-height:1.08}
+.search{position:relative;margin-bottom:16px}
+.search svg{position:absolute;left:14px;top:14px;width:20px;height:20px;color:var(--muted)}
+.search input{padding-left:42px}
+input,textarea{width:100%;min-height:48px;padding:11px 14px;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;-webkit-appearance:none;appearance:none}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+
+/* species rows */
+.row{display:flex;align-items:center;gap:14px;width:100%;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:active{background:var(--card)}
+.row .pic{position:relative;flex:none;width:104px;height:84px}
+.row .pic img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.row .txt{flex:1;min-width:0}
+.row h3{font-size:21px}
+.sci{font-family:Newsreader,Georgia,serif;font-style:italic;color:var(--muted)}
+.row .sci{font-size:15.5px;line-height:1.3;margin-top:2px}
+.seen{color:var(--seen);font-size:14px;font-weight:600;display:flex;align-items:center;gap:5px;margin-top:3px}
+.seen svg{width:16px;height:16px;stroke-width:2.6}
+.tick{position:absolute;right:-6px;bottom:-6px;width:26px;height:26px;border-radius:50%;background:var(--seen);color:var(--on-seen);border:3px solid var(--bg);display:grid;place-items:center}
+.tick svg{width:13px;height:13px;stroke-width:3.4}
+.venom{display:inline-flex;align-items:center;gap:5px;color:var(--danger);font-size:14px;font-weight:700;margin-top:3px}
+.venom svg{width:16px;height:16px;stroke-width:2}
+
+/* species page */
+.hero{position:relative;background:var(--card)}
+.hero img{width:100%;object-fit:cover}
+.round{position:absolute;left:12px;top:calc(env(safe-area-inset-top) + 8px);width:44px;height:44px;border-radius:50%;background:#1a1816c7;color:#F3ECE0;display:grid;place-items:center}
+.round svg{width:24px;height:24px;margin-left:-3px}
+.credit{font-size:12px;color:var(--muted);padding:6px 16px 0}
+.credit a{color:inherit}
+.species h1{font-size:40px;margin-top:12px}
+.species .sci{font-size:20px;margin-top:4px}
+.facts{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:15px}
+.facts .seen,.facts .venom{font-size:15px;margin:0}
+.facts .where{color:var(--accent-ink);font-weight:600}
+.species .text{font-size:17px;line-height:1.55;margin-top:18px}
+.bleed{margin:0 -16px}
+.bleed img{width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{width:100%;height:150px;object-fit:cover;border-radius:12px}
+.pair b{display:block;font-size:15px;margin-top:6px}
+.pair .credit{padding:0}
+.dist{width:100%;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.dist img{width:100%;filter:url(#recolour)}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 16px;border-radius:14px;background:var(--sand);color:var(--on-sand);font-weight:700;text-align:center}
+.btn:active{filter:brightness(.9)}
+.btn.line{background:none;color:var(--sand);border:1.5px solid var(--sand);font-weight:600}
+.species .btn{margin-top:22px}
+
+/* log */
+label,.lab{display:block;font-size:15px;font-weight:600;margin:22px 0 8px}
+.seg{display:flex;padding:3px;border-radius:13px;background:var(--card);border:1px solid var(--line)}
+.seg button{flex:1 1 auto;min-height:44px;border-radius:10px;text-align:center;font-size:14px;font-weight:600;color:var(--muted);padding:0 4px}
+.seg button[aria-pressed=true]{background:var(--sand);color:var(--on-sand)}
+.picked{display:flex;align-items:center;gap:14px;width:100%;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.picked img{width:76px;height:62px;object-fit:cover;border-radius:9px}
+.picked h3{font-size:20px}
+.picked .txt{flex:1;min-width:0}
+.picked .change{color:var(--sand);font-weight:600;padding-right:6px}
+.results{max-height:330px;overflow-y:auto;margin-top:4px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.three .btn{min-height:48px;padding:6px;font-size:14.5px}
+.coords{margin-top:10px;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.shot{width:100%;max-height:300px;object-fit:cover;border-radius:14px;margin-bottom:10px}
+.save{margin-top:28px}
+
+/* my sightings */
+.nums{display:flex;gap:32px;margin:22px 0 22px}
+.nums b{display:block;font:500 44px/1 Newsreader,Georgia,serif;font-variant-numeric:lining-nums}
+.nums span{font-size:14px;color:var(--muted)}
+.month{font-size:22px;margin:26px 0 10px}
+.sight{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:12px}
+.sight>.go{display:block;width:100%}
+.sight>.go>img{width:100%;height:190px;object-fit:cover}
+.sight .body{padding:13px 16px 4px}
+.sight h3{font-size:23px}
+.sight .meta{font-size:14px;color:var(--muted);margin-top:3px}
+.sight .meta b{font-weight:600;color:var(--here)}
+.sight p{margin-top:8px}
+.sight .acts{display:flex;gap:22px;padding:0 16px 2px}
+.sight .acts .del{color:var(--danger)}
+.phone .in-southern-africa{--here:#C8704A;--dot:#C8704A}
+.phone .in-india{--here:#E3A02F;--dot:#E3A02F}
+.phone[data-theme=light] .in-southern-africa{--here:#9C4522}
+.phone[data-theme=light] .in-india{--here:#855400}
+.group{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px;margin:30px 0 2px}
+.group h2{margin:0}
+.group span{font-size:14px;color:var(--muted)}
+.map{width:100%;display:block;border-radius:16px;border:1px solid var(--line);background:var(--card);margin:14px 0;stroke:none}
+.map .land{fill:var(--raised);fill-rule:evenodd}
+.map .bord{fill:none;stroke:var(--muted);stroke-width:2;opacity:.6}
+.map text{fill:var(--muted);font:600 30px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-anchor:middle}
+.map .dot{fill:var(--dot);stroke:var(--bg);stroke-width:5;cursor:pointer}
+.map .dot.on{stroke:var(--ink);stroke-width:7}
+.map .hit{fill:transparent;cursor:pointer}
+.empty{color:var(--muted);padding:12px 0 20px}
+
+/* settings */
+.set{display:flex;align-items:center;gap:16px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.set b{display:block}
+.set span span{font-size:14px;color:var(--muted);display:block}
+.sw{margin-left:auto;flex:none;width:54px;height:32px;border-radius:16px;background:var(--raised);border:1.5px solid var(--muted);position:relative;transition:background .15s}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:23px;height:23px;border-radius:50%;background:var(--muted);transition:transform .15s}
+[aria-checked=true] .sw{background:var(--sand);border-color:var(--sand)}
+[aria-checked=true] .sw::after{background:var(--on-sand);transform:translateX(22px)}
+
+.toast{position:absolute;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:9;padding:13px 16px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:600;display:flex;align-items:center;gap:12px;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.toast.on{opacity:1;visibility:visible}
+.toast button{margin-left:auto;text-decoration:underline;min-height:32px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* On a computer: the phone at iPhone size, with shortcuts beside it. */
+@media(min-width:700px){
+  body{display:grid;grid-template-columns:auto 393px;gap:56px;justify-content:center;align-items:center;background:#0F0E0D;color:#F3ECE0;min-height:100vh}
+  .phone{position:relative;inset:auto;width:393px;height:min(852px,calc(100vh - 32px));border-radius:44px;box-shadow:0 0 0 9px #050505,0 0 0 10.5px #4a443c}
+  .stage-side{display:block;width:210px}
+  .stage-side h2{margin:0 0 14px;font-size:28px}
+  .stage-side button{display:block;min-height:40px;color:#D8B98A;font-weight:600}
+  .stage-side p{color:#B0A596;font-size:14px;margin-top:18px}
+  .bar{padding-top:14px}
+  .round{top:16px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="recolour" color-interpolation-filters="sRGB">
+  <feColorMatrix type="matrix" values=".21 .72 .07 0 0 .21 .72 .07 0 0 .21 .72 .07 0 0 0 0 0 1 0"/>
+  <feComponentTransfer><feFuncR type="table"/><feFuncG type="table"/><feFuncB type="table"/></feComponentTransfer>
+</filter></svg>
+
+<aside class="stage-side">
+  <h2>Screens</h2>
+  <div id="jumps"></div>
+  <p>The phone is 393 by 852 points, an iPhone 15 or 16. Four groups are filled in: cats and kingfishers in Southern Africa, cats and venomous snakes in India.</p>
+</aside>
+
+<div class="phone" id="phone" data-theme="dark">
+  <main class="screen" id="screen"></main>
+  <nav aria-label="Main">
+    <button data-tab="guide" onclick="tab('guide')"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg>Guide</button>
+    <button data-tab="log" onclick="tab('log')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 8v8M8 12h8"/></svg>Log</button>
+    <button data-tab="sightings" onclick="tab('sightings')"><svg viewBox="0 0 24 24"><circle cx="6.500" cy="16" r="3.800"/><circle cx="17.500" cy="16" r="3.800"/><path d="M10.300 15.500c1-.8 2.400-.8 3.400 0M2.900 14.300 5.500 6.500c.4-1.300 3.300-1.300 3.500.3l.8 7M21.100 14.300 18.500 6.500c-.4-1.300-3.300-1.300-3.500.3l-.8 7"/></svg>My Sightings</button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+</div>
+
+<script src="refresh-data.js"></script>
+<script>
+const ROOT='../'; // the app's folder, where images/ is
+const $=id=>document.getElementById(id), phone=$('phone'), screen_=$('screen');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const icon=p=>`<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+const BACK=icon('<path d="m15 5-7 7 7 7"/>'), TICK=icon('<path d="m5 12.500 4.500 4.500L19 7.500"/>'),
+  WARN=icon('<path d="M12 4 2.800 20h18.400zM12 10v4.500M12 17.300v.1"/>'), LENS=icon('<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>'),
+  GEAR=icon('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/>');
+const VENOM={dangerous:'Venomous',mild:'Mildly venomous'};
+const species=id=>SPECIES.find(s=>s.id===id), regionOf=id=>REGIONS.find(r=>r.id===id);
+const nameIn=(s,r)=>s.regions[r]?.name||s.name;
+const inGroup=(r,g)=>SPECIES.filter(s=>s.regions[r]?.group===g);
+// Which photo stands for a region or a category, and what part of it to show.
+const COVERS={
+  'southern-africa':['images/elephant/primary.jpg','50% 40%'], 'india':['images/tiger/primary.jpg','30% 50%'],
+  'southern-africa/mammals':['images/lion/primary.jpg','50% 35%'], 'southern-africa/birds':['images/lilac-breasted-roller/primary.jpg','50% 40%'],
+  'india/mammals':['images/asian-elephant/primary.jpg','50% 25%'], 'india/birds':['images/white-throated-kingfisher/primary.webp','50% 45%'],
+  'india/reptiles':['images/king-cobra/primary.webp','50% 18%'], 'india/amphibians':['images/indus-valley-bullfrog/primary.jpg','50% 30%'],
+};
+
+/* ---------- Sample sightings: in memory only, gone when the page is reloaded ---------- */
+let sightings=[
+  ['tiger','india','2026-11-18T06:42',22.3345,80.6115,'Female crossing the track, then into the sal forest.',1],
+  ['jungle-cat','india','2026-11-16T17:20',26.0173,76.5026,'Hunting in the grass at the lake edge.'],
+  ['leopard','india','2026-11-14T18:05',25.0963,73.1512,'On the granite, just after sunset.'],
+  ['indian-cobra','india','2026-11-12T10:15',15.2993,74.1240,''],
+  ['lion','southern-africa','2026-08-10T07:31',-24.0119,31.4853,'Two males asleep beside the road.',1],
+  ['leopard','southern-africa','2026-08-09T17:48',-24.7930,31.5080,'In a marula tree with an impala kill.'],
+  ['lilac-breasted-roller','southern-africa','2026-08-09T09:12',-24.9950,31.5920,''],
+  ['pied-kingfisher','southern-africa','2026-08-08T15:30',-24.9870,31.5880,'Pair hovering over the dam.'],
+  ['southern-carmine-bee-eater','southern-africa','2025-09-21T08:05',-17.8650,24.6200,'Large colony in the river bank.',1],
+  ['lilac-breasted-roller','southern-africa','2025-09-19T11:40',-18.1500,23.4000,''],
+  ['cheetah','southern-africa','2025-09-14T07:10',-19.2000,15.9200,'Mother with three cubs.'],
+  ['lion','southern-africa','2025-09-13T18:22',-18.8556,16.3293,''],
+].map(([sp,region,when,lat,lng,notes,pic],i)=>({id:'s'+i,sp,region,when,lat,lng,notes,photo:pic?ROOT+species(sp).images.primary.file:null}));
+const mine=(id,r)=>sightings.filter(g=>g.sp===id&&(!r||g.region===r)).sort((a,b)=>b.when.localeCompare(a.when));
+const seenIn=(r,test)=>new Set(sightings.filter(g=>g.region===r&&(!test||test(species(g.sp)))).map(g=>g.sp)).size;
+const date=(w,o={day:'numeric',month:'short',year:'numeric'})=>new Date(w).toLocaleDateString('en-GB',o);
+const seenText=m=>`${times(m.length)}, ${m.length>1?'last ':''}on ${date(m[0].when)}`;
+const times=n=>n===1?'Seen once':n===2?'Seen twice':`Seen ${n} times`;
+
+/* ---------- Moving between screens ---------- */
+let stack=[{v:'regions'}], theme='dark', mapRegion='southern-africa', mapPick=null, sightView='time', draft=null, toastTimer;
+const here=()=>stack[stack.length-1];
+function open_(v,arg={}){ here().y=screen_.scrollTop; stack.push({v,...arg}); draw(); screen_.scrollTop=0; }
+function back(){ if(stack.length>1) stack.pop(); draw(); screen_.scrollTop=here().y||0; }
+function show(...s){ stack=s; draw(); screen_.scrollTop=0; }
+function tab(t){ if(t==='log') draft=null; const r=here().r; show(...(t==='guide'?[{v:'regions'}]:[{v:t,r}])); }
+function toast(text,undo){
+  clearTimeout(toastTimer); $('toast').textContent=text;
+  if(undo){ const b=document.createElement('button'); b.textContent='Undo'; b.onclick=()=>{ undo(); $('toast').classList.remove('on'); }; $('toast').append(b); }
+  $('toast').classList.add('on'); toastTimer=setTimeout(()=>$('toast').classList.remove('on'),undo?6000:3200);
+}
+function setTheme(t){ theme=t; phone.dataset.theme=t; document.body.style.background=innerWidth<700?getComputedStyle(phone).getPropertyValue('--bg'):''; }
+// The distribution maps are pictures in the old dark green. This recolours them
+// by brightness (sea, land, borders, records) for the theme and region.
+function recolour(){
+  const css=n=>{ const h=getComputedStyle(phone).getPropertyValue(n).trim(); return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255); };
+  const [sea,land,line,dot]=[theme==='light'?'--raised':'--bg',theme==='light'?'--card':'--raised','--muted','--accent'].map(css);
+  const stops=[sea,sea,land,line,line,dot,dot,dot,dot,dot,dot];
+  document.querySelectorAll('#recolour feFuncR,#recolour feFuncG,#recolour feFuncB').forEach((f,c)=>f.setAttribute('tableValues',stops.map(s=>s[c].toFixed(3)).join(' ')));
+}
+function draw(){
+  const s=here();
+  phone.dataset.region=s.r||'';
+  phone.querySelectorAll('nav button').forEach(b=>b.toggleAttribute('aria-current',false));
+  const t=['log','sightings'].includes(s.v)?s.v:s.v==='settings'?null:'guide';
+  if(t) phone.querySelector(`[data-tab=${t}]`).setAttribute('aria-current','page');
+  recolour();
+  screen_.innerHTML=SCREENS[s.v](s);
+  if(s.v==='log') drawLog();
+}
+const bar=(label,r)=>`<div class="bar ${r?'region':''}"><button class="link" onclick="back()">${BACK}${esc(label)}</button></div>`;
+const img=(f,pos,alt='')=>`<img src="${ROOT+f}" alt="${esc(alt)}" ${pos?`style="object-position:${pos}"`:''}>`;
+
+/* ---------- Guide ---------- */
+const SCREENS={
+regions:()=>`<div class="bar home"><h1>Animals of the World</h1><button class="iconbtn end" aria-label="Settings" onclick="open_('settings')">${GEAR}</button></div>
+  <div class="pad" style="padding-top:0"><p class="lead" style="margin:0 0 16px">Choose a region</p>
+  ${REGIONS.map(r=>`<button class="tile big" style="--tile:${r.id==='india'?'#E3A02F':'#C8704A'}" onclick="open_('categories',{r:'${r.id}'})">
+    ${img(...COVERS[r.id])}<div class="plate"><h2>${r.name}</h2><span>${seenIn(r.id)} of ${r.total} seen</span></div></button>`).join('')}</div>`,
+
+categories:({r})=>{ const R=regionOf(r);
+  return bar('Regions',r)+`<div class="pad"><div class="title"><h1>${R.name}</h1></div>${search(r)}<div id="found"></div><div id="menu">
+  ${R.cats.map(c=>`<button class="tile cat" onclick="open_('groups',{r:'${r}',c:'${c.id}'})">${img(...COVERS[r+'/'+c.id])}
+    <div class="over"><h3>${c.name}</h3><p>${seenIn(r,s=>s.cat===c.id)} of ${c.total} seen</p></div></button>`).join('')}</div></div>`; },
+
+groups:({r,c})=>{ const R=regionOf(r), C=R.cats.find(x=>x.id===c);
+  return bar(R.name,r)+`<div class="pad"><div class="title"><h1>${C.name}</h1></div>${search(r)}<div id="found"></div><div class="groups" id="menu">
+  ${C.groups.map((g,i)=>`<button class="tile" onclick="openGroup('${r}','${c}',${i})">${img(g.cover)}
+    <div class="over"><h3>${esc(g.name)}</h3><p>${seenIn(r,s=>s.regions[r]?.group===g.name)} of ${g.total} seen</p></div></button>`).join('')}</div></div>`; },
+
+list:({r,c,g})=>{ const L=inGroup(r,g);
+  return bar(regionOf(r).cats.find(x=>x.id===c).name,r)+`<div class="pad"><div class="title"><h1>${esc(g)}</h1><p class="lead">${seenIn(r,s=>s.regions[r]?.group===g)} of ${L.length} seen</p></div>
+  ${search(r)}<div id="found"></div><div id="menu">${L.map(s=>row(s,r)).join('')}</div></div>`; },
+
+species:({r,id})=>{ const s=species(id), at=s.regions[r], p=s.images.primary, m=mine(id,r);
+  const credit=p=>`<div class="credit">${esc(p.by||'Unknown')} · <a href="${esc(p.source)}" target="_blank" rel="noopener">${esc(p.licence)}</a></div>`;
+  const signs=[['spoor','Spoor'],['droppings','Droppings']].filter(([k])=>s.images[k]);
+  const sex=p=>p.sex?p.sex[0].toUpperCase()+p.sex.slice(1):'';
+  return `<div class="hero"><img src="${ROOT+p.file}" alt="${esc(nameIn(s,r))}" style="aspect-ratio:${Math.max(p.w/p.h,.86)};object-position:50% 30%">
+    <button class="round" aria-label="Back" onclick="back()">${BACK}</button></div>${credit(p)}
+  <div class="pad species"><h1>${esc(nameIn(s,r))}</h1><div class="sci">${s.sci}</div>
+  <div class="facts"><span class="where">${regionOf(r).name}</span>${s.venomous?`<span class="venom">${WARN}${VENOM[s.venomous]}</span>`:''}
+    ${m.length?`<span class="seen">${TICK}${seenText(m)}</span>`:''}</div>
+  <p class="text">${esc(s.text)}</p>${at.note?`<p class="text">${esc(at.note)}</p>`:''}
+  <button class="btn" onclick="logThis('${id}','${r}')">Log a sighting</button>
+  ${s.images.secondary?`<h2>${sex(s.images.secondary)||'Another view'}</h2><div class="bleed"><img src="${ROOT+s.images.secondary.file}" alt="">${credit(s.images.secondary)}</div>`:''}
+  <h2>Where it lives</h2><div class="dist"><img src="${ROOT+at.map}" width="${at.w}" height="${at.h}" style="height:auto" alt="Distribution map of ${esc(nameIn(s,r))} in ${regionOf(r).name}"></div>
+  ${at.approximate?'<p class="note">Approximate. Exact locations of this species are hidden to protect it, so this map may be incomplete or slightly off.</p>':''}
+  ${signs.length?`<h2>Signs</h2><div class="pair">${signs.map(([k,n])=>`<figure><img src="${ROOT+s.images[k].file}" alt="${n}"><b>${n}</b>${credit(s.images[k])}</figure>`).join('')}</div>`:''}
+  <h2>My sightings</h2>${m.length?m.map(g=>card(g,true)).join(''):'<p class="empty">You haven’t logged this one yet.</p>'}</div>`; },
+
+/* ---------- Log ---------- */
+log:()=>`<div class="pad" style="padding-top:calc(env(safe-area-inset-top) + 18px)"><h1 id="log-title">Log a sighting</h1><div id="log"></div></div>`,
+
+/* ---------- My Sightings ---------- */
+sightings:()=>{
+  const all=[...sightings].sort((a,b)=>b.when.localeCompare(a.when));
+  const tabs=[['time','Chronological'],['category','By Category'],['region','By Region'],['map','Map']];
+  let h='';
+  if(sightView==='time'){ let last=''; for(const g of all){ const m=date(g.when,{month:'long',year:'numeric'}); if(m!==last) h+=`<h2 class="month">${last=m}</h2>`; h+=card(g); } }
+  if(sightView==='category') for(const [c,n] of [['mammals','Mammals'],['birds','Birds'],['reptiles','Reptiles'],['amphibians','Amphibians']])
+    h+=seenList(n,[...new Set(all.map(g=>g.sp))].filter(id=>species(id).cat===c));
+  if(sightView==='region') for(const r of REGIONS) h+=seenList(r.name,[...new Set(all.filter(g=>g.region===r.id).map(g=>g.sp))],r.id);
+  if(sightView==='map') h=`<div class="seg" style="margin-top:12px">${REGIONS.map(r=>`<button aria-pressed="${r.id===mapRegion}" onclick="mapRegion='${r.id}';mapPick=null;draw()">${r.name}</button>`).join('')}</div>
+    ${mapSvg(mapRegion,all.filter(g=>g.region===mapRegion))}${all.filter(g=>g.id===mapPick).map(g=>card(g)).join('')||'<p class="empty">Tap a dot to see the sighting.</p>'}`;
+  return `<div class="pad" style="padding-top:calc(env(safe-area-inset-top) + 18px)"><h1>My Sightings</h1>
+    <div class="nums"><div><b>${new Set(all.map(g=>g.sp)).size}</b><span>species</span></div><div><b>${all.length}</b><span>sightings</span></div></div>
+    <div class="seg">${tabs.map(([k,n])=>`<button aria-pressed="${k===sightView}" onclick="sightView='${k}';draw()">${n}</button>`).join('')}</div>
+    ${h||'<p class="empty">No sightings yet.</p>'}<p class="note">Sample sightings, for this mockup only.</p></div>`; },
+
+settings:()=>`${bar('Back')}<div class="pad"><h1>Settings</h1><h2>Appearance</h2>
+  <button class="set" role="switch" aria-checked="${theme==='light'}" onclick="setTheme(theme==='light'?'dark':'light');draw()">
+    <span><b>Light mode</b><span>Easier to read in bright sun</span></span><span class="sw"></span></button>
+  <p class="note" style="margin-top:24px">Offline downloads and backup stay as they are in the app and are left out of this mockup.</p></div>`,
+};
+const search=r=>`<div class="search">${LENS}<input type="search" id="q" aria-label="Search" placeholder="Search ${regionOf(r).name}" autocomplete="off" oninput="find(this.value,'${r}')"></div>`;
+const match=(q,r)=>SPECIES.filter(s=>s.regions[r]&&[s.name,nameIn(s,r),s.sci].some(n=>n.toLowerCase().includes(q.trim().toLowerCase())));
+function find(q,r){
+  $('menu').hidden=!!q.trim(); if(!q.trim()) return $('found').innerHTML='';
+  $('found').innerHTML=(match(q,r).map(s=>row(s,r)).join('')||'<p class="empty">No match.</p>')+`<p class="note">The mockup searches ${SPECIES.filter(s=>s.regions[r]).length} species of ${regionOf(r).name}. The app searches all ${regionOf(r).total}.</p>`;
+}
+function openGroup(r,c,i){
+  const R=regionOf(r), g=R.cats.find(x=>x.id===c).groups[i];
+  if(g.open) return open_('list',{r,c,g:g.name});
+  toast(`Not filled in this mockup. Try ${R.cats.flatMap(x=>x.groups).filter(x=>x.open).map(x=>x.name).join(' or ')}.`);
+}
+function row(s,r,sub){
+  const n=mine(s.id,r).length;
+  return `<button class="row" onclick="open_('species',{r:'${r}',id:'${s.id}'})"><span class="pic">${img(s.images.primary.file,'50% 30%')}${n?`<span class="tick">${TICK}</span>`:''}</span>
+    <span class="txt"><h3>${esc(nameIn(s,r))}</h3><div class="sci">${s.sci}</div>${s.venomous?`<span class="venom">${WARN}${VENOM[s.venomous]}</span>`:''}${n?`<div class="seen">${sub||times(n)}</div>`:''}</span></button>`;
+}
+function seenList(title,ids,r){
+  if(!ids.length) return '';
+  return `<div class="group"><h2>${title}</h2><span>${ids.length} species</span></div>`+ids.map(id=>{ const m=mine(id,r); return row(species(id),r||m[0].region,`${seenText(m)}`); }).join('');
+}
+function card(g,own){
+  const s=species(g.sp);
+  const body=`${g.photo?`<img src="${g.photo}" alt="" style="object-position:50% 30%">`:''}<div class="body">${own?'':`<h3>${esc(nameIn(s,g.region))}</h3>`}
+    <div class="meta">${own?'':`<b>${regionOf(g.region).name}</b> · `}${date(g.when)}, ${g.when.slice(11,16)}</div>${g.lat!=null?`<div class="meta">${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}</div>`:''}${g.notes?`<p>${esc(g.notes)}</p>`:''}</div>`;
+  return `<div class="sight in-${g.region}">${own?body:`<button class="go" onclick="open_('species',{r:'${g.region}',id:'${g.sp}'})">${body}</button>`}
+    <div class="acts"><button class="link" onclick="edit('${g.id}')">Edit</button><button class="link del" onclick="remove_('${g.id}')">Delete</button></div></div>`;
+}
+function remove_(id){ const was=sightings, y=screen_.scrollTop; sightings=was.filter(g=>g.id!==id); draw(); screen_.scrollTop=y; toast('Sighting deleted',()=>{ sightings=was; draw(); screen_.scrollTop=y; }); }
+
+/* ---------- Maps ---------- */
+const merc=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360))*180/Math.PI;
+const unmerc=y=>(Math.atan(Math.exp(y*Math.PI/180))*2-Math.PI/2)*180/Math.PI;
+function toMap(r,lat,lng){ const [[,w],[n,e]]=regionOf(r).bounds, k=1000/(e-w); return [(lng-w)*k,(merc(n)-merc(lat))*k]; }
+function fromMap(r,x,y){ const [[,w],[n,e]]=regionOf(r).bounds, k=1000/(e-w); return [unmerc(merc(n)-y/k),x/k+w]; }
+function mapSvg(r,dots,pick){
+  const m=MAPS[r];
+  return `<svg class="map in-${r}" viewBox="0 0 1000 ${m.h}" ${pick?'id="pick" onclick="pickAt(event)" style="cursor:crosshair"':''} role="group" aria-label="Map of ${regionOf(r).name}">
+    <path class="land" d="${m.land}"/><path class="bord" d="${m.borders}"/>${m.labels.map(([n,x,y])=>`<text x="${x}" y="${y}">${n}</text>`).join('')}
+    ${dots.map(g=>{ const [x,y]=toMap(r,g.lat,g.lng); return `<circle class="dot ${g.id===mapPick?'on':''}" cx="${x}" cy="${y}" r="19"/>`+(pick?'':`<circle class="hit" cx="${x}" cy="${y}" r="46" role="button" tabindex="0" aria-label="${esc(species(g.sp).name)}" onclick="mapPick='${g.id}';const y=screen_.scrollTop;draw();screen_.scrollTop=y"/>`); }).join('')}</svg>`;
+}
+
+/* ---------- Log form ---------- */
+const now=()=>{ const d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,16); };
+function logThis(id,r){ draft={sp:id,region:r}; open_('log',{r}); }
+function edit(id){ const g=sightings.find(x=>x.id===id); draft={...g}; open_('log',{r:g.region}); }
+function keep(){ for(const k of ['when','notes']) if($('f-'+k)) draft[k]=$('f-'+k).value; }
+function set(v){ keep(); Object.assign(draft,v); if(v.region) here().r=phone.dataset.region=v.region; drawLog(); }
+function drawLog(){
+  draft=draft||{region:here().r||'southern-africa'}; draft.when=draft.when||now();
+  const d=draft, s=d.sp&&species(d.sp);
+  $('log-title').textContent=d.id?'Edit sighting':'Log a sighting';
+  $('log').innerHTML=`<div class="lab">Region</div><div class="seg">${REGIONS.map(r=>`<button aria-pressed="${r.id===d.region}" onclick="set({region:'${r.id}',sp:draft.sp&&species(draft.sp).regions['${r.id}']?draft.sp:null,lat:null,lng:null})">${r.name}</button>`).join('')}</div>
+  <div class="lab">Species</div>${s?`<button class="picked" onclick="set({sp:null})">${img(s.images.primary.file,'50% 30%')}<span class="txt"><h3>${esc(nameIn(s,d.region))}</h3><span class="sci">${s.sci}</span></span><span class="change">Change</span></button>`
+    :`<div class="search" style="margin:0">${LENS}<input type="search" id="f-q" aria-label="Search species" placeholder="Common or scientific name" autocomplete="off" oninput="pickList(this.value)"></div><div class="results" id="results"></div>`}
+  <div class="lab">Location</div><div class="three">${[['gps','Use GPS'],['map','On map'],['manual','Type it']].map(([k,n])=>`<button class="btn line" onclick="${k==='gps'?'gps()':`set({how:draft.how==='${k}'?null:'${k}'})`}">${n}</button>`).join('')}</div>
+  ${d.how==='map'?mapSvg(d.region,d.lat!=null?[d]:[],true):''}
+  ${d.how==='manual'?`<div class="two"><input id="f-lat" inputmode="text" aria-label="Latitude" placeholder="Latitude" value="${d.lat??''}"><input id="f-lng" inputmode="text" aria-label="Longitude" placeholder="Longitude" value="${d.lng??''}"></div><button class="btn line" style="margin-top:10px" onclick="typed()">Use these coordinates</button>`:''}
+  <p class="coords ${d.lat==null?'note':''}">${d.lat!=null?`${d.lat.toFixed(4)}, ${d.lng.toFixed(4)}${d.sample?' <span class="note">(sample)</span>':''}`:'No location yet'}</p>
+  <label for="f-when">Date and time</label><input type="datetime-local" id="f-when" value="${d.when}">
+  <label for="f-notes">Notes</label><textarea id="f-notes" rows="3" placeholder="Behaviour, group size, who you were with">${esc(d.notes||'')}</textarea>
+  <div class="lab">Photo</div>${d.photo?`<img class="shot" src="${d.photo}" alt="Your photo"><button class="link" onclick="set({photo:null})">Remove photo</button>`
+    :`<input type="file" id="f-photo" accept="image/*" hidden onchange="if(this.files[0])set({photo:URL.createObjectURL(this.files[0])})"><button class="btn line" onclick="$('f-photo').click()">Add a photo</button>`}
+  <button class="btn save" onclick="save()">${d.id?'Save changes':'Save sighting'}</button>`;
+}
+function pickList(q){ $('results').innerHTML=q.trim()?match(q,draft.region).slice(0,6).map(s=>row(s,draft.region).replace(/onclick="[^"]*"/,`onclick="set({sp:'${s.id}'})"`)).join('')||'<p class="empty">No match among the species in this mockup.</p>':''; }
+function gps(){ const [lat,lng]=draft.region==='india'?[21.1700,79.6500]:[-25.7460,28.1880]; set({lat,lng,sample:true,how:null}); }
+function pickAt(e){ const b=$('pick').getBoundingClientRect(), [lat,lng]=fromMap(draft.region,(e.clientX-b.left)/b.width*1000,(e.clientY-b.top)/b.height*MAPS[draft.region].h); const y=screen_.scrollTop; set({lat,lng,sample:false}); screen_.scrollTop=y; }
+function typed(){ const lat=parseFloat($('f-lat').value), lng=parseFloat($('f-lng').value); if(!(Math.abs(lat)<=90&&Math.abs(lng)<=180)) return toast('Latitude runs from -90 to 90, longitude from -180 to 180.'); set({lat,lng,sample:false,how:null}); }
+function save(){
+  keep(); const d=draft; if(!d.sp) return toast('Choose a species first');
+  const g={id:d.id||'s'+Date.now(),sp:d.sp,region:d.region,when:d.when||now(),lat:d.lat??null,lng:d.lng??null,notes:(d.notes||'').trim(),photo:d.photo||null};
+  sightings=[...sightings.filter(x=>x.id!==g.id),g]; draft=null;
+  const s=species(g.sp);
+  show({v:'regions'},{v:'categories',r:g.region},{v:'groups',r:g.region,c:s.cat},{v:'list',r:g.region,c:s.cat,g:s.regions[g.region].group},{v:'species',r:g.region,id:g.sp});
+  toast(d.id?'Sighting updated':'Sighting saved');
+}
+
+/* ---------- Start; each screen also has an address, such as #species ---------- */
+const SA='southern-africa', JUMPS={
+  regions:['Regions',{v:'regions'}], categories:['Categories',{v:'regions'},{v:'categories',r:SA}],
+  groups:['Mammal groups',{v:'regions'},{v:'categories',r:SA},{v:'groups',r:SA,c:'mammals'}],
+  list:['Species list',{v:'regions'},{v:'categories',r:SA},{v:'groups',r:SA,c:'mammals'},{v:'list',r:SA,c:'mammals',g:'Cats'}],
+  species:['Species page',{v:'regions'},{v:'categories',r:SA},{v:'groups',r:SA,c:'mammals'},{v:'list',r:SA,c:'mammals',g:'Cats'},{v:'species',r:SA,id:'lion'}],
+  snakes:['Venomous snakes',{v:'regions'},{v:'categories',r:'india'},{v:'groups',r:'india',c:'reptiles'},{v:'list',r:'india',c:'reptiles',g:'Vipers, cobras & kraits'}],
+  log:['Log',{v:'log'}], sightings:['My Sightings',{v:'sightings'}], appearance:['Settings',{v:'regions'},{v:'settings'}],
+};
+const jump=k=>{ draft=null; show(...JUMPS[k].slice(1).map(s=>({...s}))); };
+$('jumps').innerHTML=Object.entries(JUMPS).map(([k,[n]])=>`<button onclick="jump('${k}')">${n}</button>`).join('');
+const fromHash=()=>jump(JUMPS[location.hash.slice(1)]?location.hash.slice(1):'regions');
+addEventListener('hashchange',fromHash);
+setTheme('dark'); fromHash();
+</script>
+</body>
+</html>
