@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Build maps/southern-africa.json, the offline basemap for "Map View" on the
-My Sightings screen.
+"""Build maps/<region>.json, the offline basemaps for "Map View" on the My
+Sightings screen.
 
 Source: Natural Earth 1:10m vectors (public domain, no attribution required),
 https://www.naturalearthdata.com/. The layers are downloaded on each run,
-clipped to the region below and simplified so the result stays small enough to
+clipped to the region's box and simplified so the result stays small enough to
 be cached with the app itself.
 
-Standard library only:  python3 scripts/build_basemap.py [folder-with-layers]
+Standard library only:  python3 scripts/build_basemap.py <region> [folder-with-layers]
+
+The app never fetches a saved map again, so when changing an existing map give
+it a new filename (here and in regions.json).
 """
 import json
 import sys
@@ -16,22 +19,39 @@ from pathlib import Path
 
 SOURCE = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"
           "master/geojson/ne_10m_%s.geojson")
-OUT = Path(__file__).resolve().parent.parent / "maps" / "southern-africa.json"
+MAPS_DIR = Path(__file__).resolve().parent.parent / "maps"
 
-WEST, SOUTH, EAST, NORTH = 8.0, -37.0, 52.0, 0.0
 TOLERANCE = 0.01   # degrees, about 1 km
 DECIMALS = 3
 
-# (name, lat, lng): label positions, placed by eye inside each country
-COUNTRIES = [
-    ("South Africa", -30.6, 22.6), ("Namibia", -21.6, 16.9),
-    ("Botswana", -22.4, 23.8), ("Zimbabwe", -18.9, 29.6),
-    ("Mozambique", -17.0, 37.2), ("Zambia", -14.2, 26.6),
-    ("Angola", -12.4, 17.6), ("Malawi", -13.3, 33.7),
-    ("Tanzania", -6.4, 34.8), ("DR Congo", -5.0, 23.5),
-    ("Madagascar", -19.4, 46.6), ("Lesotho", -29.6, 28.2),
-    ("Eswatini", -26.6, 31.5),
-]
+# box: west, south, east, north. provinces: country whose provinces are drawn.
+# countries: (name, lat, lng) label positions, placed by eye.
+REGIONS = {
+    "southern-africa": {
+        "box": (8.0, -37.0, 52.0, 0.0),
+        "provinces": "ZAF",
+        "countries": [
+            ("South Africa", -30.6, 22.6), ("Namibia", -21.6, 16.9),
+            ("Botswana", -22.4, 23.8), ("Zimbabwe", -18.9, 29.6),
+            ("Mozambique", -17.0, 37.2), ("Zambia", -14.2, 26.6),
+            ("Angola", -12.4, 17.6), ("Malawi", -13.3, 33.7),
+            ("Tanzania", -6.4, 34.8), ("DR Congo", -5.0, 23.5),
+            ("Madagascar", -19.4, 46.6), ("Lesotho", -29.6, 28.2),
+            ("Eswatini", -26.6, 31.5),
+        ],
+    },
+    "india": {
+        "box": (62.0, 4.0, 100.0, 39.0),
+        "provinces": "IND",
+        "countries": [
+            ("India", 22.3, 78.8), ("Pakistan", 29.6, 67.2),
+            ("Nepal", 28.3, 83.9), ("Bhutan", 27.5, 90.4),
+            ("Bangladesh", 24.2, 90.0), ("Sri Lanka", 7.6, 80.7),
+            ("Myanmar", 21.6, 96.0), ("China", 33.6, 88.5),
+            ("Afghanistan", 33.6, 65.6),
+        ],
+    },
+}
 
 
 def load(layer, folder):
@@ -72,7 +92,7 @@ def cross(p, q, axis, value):
     return point
 
 
-EDGES = [(0, WEST, 1), (0, EAST, -1), (1, SOUTH, 1), (1, NORTH, -1)]
+EDGES = []   # (axis, value, sign) of the region's box, set in main
 
 
 def clip_ring(ring):
@@ -166,11 +186,17 @@ def lines(features):
 
 
 def main():
-    folder = sys.argv[1] if len(sys.argv) > 1 else None
-    inside = lambda p: WEST < p["longitude"] < EAST and SOUTH < p["latitude"] < NORTH
+    if len(sys.argv) < 2 or sys.argv[1] not in REGIONS:
+        sys.exit("usage: build_basemap.py " + "|".join(REGIONS) + " [folder-with-layers]")
+    region = REGIONS[sys.argv[1]]
+    folder = sys.argv[2] if len(sys.argv) > 2 else None
+    out = MAPS_DIR / f"{sys.argv[1]}.json"
+    west, south, east, north = region["box"]
+    EDGES[:] = [(0, west, 1), (0, east, -1), (1, south, 1), (1, north, -1)]
+    inside = lambda p: west < p["longitude"] < east and south < p["latitude"] < north
 
     provinces = [f for f in load("admin_1_states_provinces_lines", folder)
-                 if f["properties"]["ADM0_A3"] == "ZAF"]
+                 if f["properties"]["ADM0_A3"] == region["provinces"]]
     rivers = [f for f in load("rivers_lake_centerlines", folder)
               if f["properties"]["scalerank"] <= 6]
     lakes = [f for f in load("lakes", folder) if f["properties"]["scalerank"] <= 6]
@@ -186,18 +212,18 @@ def main():
 
     data = {
         "source": "Natural Earth 1:10m (public domain)",
-        "bounds": [[SOUTH, WEST], [NORTH, EAST]],
+        "bounds": [[south, west], [north, east]],
         "land": polygons(load("land", folder)),
         "lakes": polygons(lakes),
         "rivers": lines(rivers),
         "provinces": lines(provinces),
         "borders": lines(load("admin_0_boundary_lines_land", folder)),
-        "countries": [list(c) for c in COUNTRIES],
+        "countries": [list(c) for c in region["countries"]],
         "towns": towns,
     }
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{OUT.name}: {OUT.stat().st_size / 1024:.0f} KB")
+    MAPS_DIR.mkdir(exist_ok=True)
+    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{out.name}: {out.stat().st_size / 1024:.0f} KB")
     for key, value in data.items():
         if isinstance(value, list):
             print(f"  {key}: {len(value)}")

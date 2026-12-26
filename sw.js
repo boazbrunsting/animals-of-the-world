@@ -1,23 +1,28 @@
-/* Service worker for "Animals of Southern Africa".
+/* Service worker for "Animals of the World".
  *
- * Two caches:
- *  - SHELL_CACHE: the app itself (HTML/manifest/icons) + species.json.
- *    Replaced as a whole whenever CACHE_VERSION changes.
- *  - IMAGE_CACHE: every species image. Thumbnails and distribution maps are
- *    fetched on install, and any that failed are retried on later app starts.
- *    Larger photos are added as species pages are viewed, or all at once via
- *    the download button in Settings.
+ * Three caches:
+ *  - SHELL_CACHE: the app itself (HTML/manifest/icons) + species.json and
+ *    regions.json. Replaced as a whole whenever CACHE_VERSION changes.
+ *  - IMAGE_CACHE: the pictures and offline basemaps of regions. Nothing is
+ *    fetched for a region until the user opens or downloads it. From then on
+ *    its thumbnails, distribution maps and basemap are fetched, and any that
+ *    failed are retried on later app starts. Larger photos are added as
+ *    species pages are viewed, or all at once via the buttons in Settings.
+ *  - STATE_CACHE: the list of opened regions, written by the page.
  *
- * Bump CACHE_VERSION on any deploy that changes the app or species.json.
+ * Bump CACHE_VERSION on any deploy that changes the app, species.json or
+ * regions.json.
  *
  * IMAGE_CACHE is deliberately NOT versioned: people download photos before
- * heading out of signal range, and an app update must not wipe them. An image
- * is therefore never re-fetched once saved, so when replacing an existing
- * image, give the new one a new filename.
+ * heading out of signal range, and an app update must not wipe them. A picture
+ * or basemap is therefore never re-fetched once saved, so when replacing an
+ * existing one, give the new one a new filename.
  */
-const CACHE_VERSION = 'v9';
+const CACHE_VERSION = 'v10';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
-const IMAGE_CACHE = 'wildlog-images'; // same name as in index.html
+const IMAGE_CACHE = 'wildlog-images'; // same names as in index.html
+const STATE_CACHE = 'wildlog-state';
+const OPENED_REGIONS_URL = new URL('/wildlog-opened-regions', self.location.origin).href;
 
 // Relative (no leading "/") so this works whether the site is hosted at a
 // domain root or a sub-path like username.github.io/reponame/.
@@ -26,11 +31,13 @@ const SHELL_FILES = [
   'index.html',
   'manifest.json',
   'species.json',
-  'icons/icon-180.png',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/icon-header.png',
-  'maps/southern-africa.json',
+  'regions.json',
+  'icons/globe-180.png',
+  'icons/globe-192.png',
+  'icons/globe-512.png',
+  'icons/header-world.png',
+  'icons/header-southern-africa.png',
+  'icons/header-india.png',
   'vendor/leaflet/leaflet.js',
   'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/marker-icon.png',
@@ -38,10 +45,13 @@ const SHELL_FILES = [
   'vendor/leaflet/images/marker-shadow.png',
 ];
 
-const IMAGE_ROOT = new URL('images/', self.registration.scope).href;
+const SAVED_FOLDERS = ['images/', 'maps/'].map(f => new URL(f, self.registration.scope).href);
+const isSavedKind = url => SAVED_FOLDERS.some(f => url.startsWith(f));
 
-// Copy images saved by earlier versions of the app into IMAGE_CACHE, so that
-// updating doesn't lose them.
+// Bring pictures that are already on the device into IMAGE_CACHE under their
+// current address, so that they aren't lost or downloaded again:
+//  - saved by earlier versions of the app, in other caches;
+//  - saved when the app was hosted in a differently named folder.
 async function adoptOldImages() {
   const images = await caches.open(IMAGE_CACHE);
   const have = new Set((await images.keys()).map(r => r.url));
@@ -49,7 +59,7 @@ async function adoptOldImages() {
     if (!/^wildlog-(shell|photos)-/.test(name) || name === SHELL_CACHE) continue;
     const old = await caches.open(name);
     for (const req of await old.keys()) {
-      if (!req.url.startsWith(IMAGE_ROOT) || have.has(req.url)) continue;
+      if (!isSavedKind(req.url) || have.has(req.url)) continue;
       const res = await old.match(req);
       if (res) {
         await images.put(req.url, res);
@@ -57,26 +67,43 @@ async function adoptOldImages() {
       }
     }
   }
+  for (const url of [...have]) {
+    const file = !isSavedKind(url) && url.match(/\/((?:images|maps)\/.+)$/);
+    if (!file) continue;
+    const here = new URL(file[1], self.registration.scope).href;
+    if (!have.has(here)) await images.put(here, await images.match(url));
+    await images.delete(url);
+  }
 }
 
-// Fetch whichever thumbnails and maps aren't saved yet. Failures are left for
-// the next app start.
-async function fillSmallImages() {
-  const shell = await caches.open(SHELL_CACHE);
-  const res = await shell.match('species.json');
-  if (!res) return;
+async function openedRegions() {
+  const saved = await caches.match(OPENED_REGIONS_URL, {cacheName: STATE_CACHE});
+  if (saved) return saved.json();
+  // No list yet: any saved pictures are from before there were regions.
   const images = await caches.open(IMAGE_CACHE);
-  const have = new Set((await images.keys()).map(r => r.url));
-  const missing = new Set();
-  for (const s of await res.json()) {
-    const imgs = s.images || {};
-    for (const img of [imgs.thumb, imgs.map]) {
-      if (!img || !img.file) continue;
-      const url = new URL(img.file, self.registration.scope).href;
-      if (!have.has(url)) missing.add(url);
+  return (await images.keys()).length ? ['southern-africa'] : [];
+}
+
+// Fetch whichever thumbnails and maps of opened regions aren't saved yet.
+// Failures are left for the next app start.
+async function fillSmallImages() {
+  const opened = await openedRegions();
+  const shell = await caches.open(SHELL_CACHE);
+  const [species, config] = await Promise.all(['species.json', 'regions.json'].map(f => shell.match(f)));
+  if (!opened.length || !species || !config) return;
+  const files = new Set();
+  for (const r of (await config.json()).regions) {
+    if (opened.includes(r.id)) files.add(r.basemap);
+  }
+  for (const s of await species.json()) {
+    for (const id of opened) {
+      if (!s.regions[id]) continue;
+      for (const img of [s.images.thumb, s.regions[id].map]) if (img && img.file) files.add(img.file);
     }
   }
-  const urls = [...missing];
+  const images = await caches.open(IMAGE_CACHE);
+  const have = new Set((await images.keys()).map(r => r.url));
+  const urls = [...files].map(f => new URL(f, self.registration.scope).href).filter(u => !have.has(u));
   const BATCH = 16;
   for (let i = 0; i < urls.length; i += BATCH) {
     await Promise.all(urls.slice(i, i + BATCH).map(u => images.add(u).catch(() => {})));
@@ -108,7 +135,8 @@ self.addEventListener('activate', event => {
     if (adopted) {
       const keys = await caches.keys();
       await Promise.all(keys
-        .filter(k => k !== SHELL_CACHE && k !== IMAGE_CACHE)
+        // other sites on the same address (username.github.io) have caches too
+        .filter(k => k.startsWith('wildlog-') && ![SHELL_CACHE, IMAGE_CACHE, STATE_CACHE].includes(k))
         .map(k => caches.delete(k)));
     }
     await self.clients.claim();
@@ -134,7 +162,7 @@ self.addEventListener('fetch', event => {
 
     try {
       const res = await fetch(req);
-      if (res && res.ok && url.href.startsWith(IMAGE_ROOT)) {
+      if (res && res.ok && isSavedKind(url.href)) {
         const copy = res.clone();
         event.waitUntil(caches.open(IMAGE_CACHE)
           .then(cache => cache.put(req, copy))

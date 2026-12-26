@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build species.json + images/ for WildLog from species.csv, using the
+"""Build the Southern Africa part of species.json + images/ from species.csv
+(other regions: build_region.py), using the
 public GBIF API (api.gbif.org) for taxon matching and occurrence coordinates
 (distribution maps, spoor/droppings), and Wikipedia/Wikimedia Commons as the
 primary photo source (GBIF/iNaturalist occurrence photos as fallback, and
@@ -39,6 +40,7 @@ IMAGES_DIR = ROOT / "images"
 OUT_PATH = ROOT / "species.json"
 CACHE_DIR = ROOT / "cache" / "gbif"
 WIKI_CACHE_DIR = ROOT / "cache" / "wiki"
+REGION = "southern-africa"
 DATA_DIR = Path(__file__).resolve().parent / "data"
 DESCRIPTIONS_PATH = DATA_DIR / "descriptions.json"
 DIMORPHIC_PATH = DATA_DIR / "dimorphic.json"
@@ -74,9 +76,10 @@ DROPPINGS_TEXT_SAFE_KEYWORDS = DROPPINGS_KEYWORDS
 DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 
 # ---------------------------------------------------------------- subcategories
-# User-specified order -- do NOT alphabetise, the app displays these as given.
+# User-specified order -- do NOT alphabetise. The app shows the order in
+# regions.json; keep the two the same.
 MAMMAL_SUBCATEGORIES = [
-    "Cats", "Canids & hyenas", "Other carnivores", "Elephants & hyraxes",
+    "Cats", "Canids & hyenas", "Other carnivores", "Pangolins", "Elephants & hyraxes",
     "Rhinos & horses", "Antelope & other ungulates", "Pigs & hippos",
     "Primates", "Rodents & small mammals", "Bats & shrews",
     "Whales, dolphins & seals", "Other",
@@ -97,7 +100,7 @@ MAMMAL_FAMILY_SUBCAT = {
     "Felidae": "Cats",
     "Canidae": "Canids & hyenas", "Hyaenidae": "Canids & hyenas",
     "Herpestidae": "Other carnivores", "Viverridae": "Other carnivores",
-    "Mustelidae": "Other carnivores", "Manidae": "Other carnivores",
+    "Mustelidae": "Other carnivores", "Manidae": "Pangolins",
     "Elephantidae": "Elephants & hyraxes", "Procaviidae": "Elephants & hyraxes",
     "Rhinocerotidae": "Rhinos & horses", "Equidae": "Rhinos & horses",
     "Bovidae": "Antelope & other ungulates", "Giraffidae": "Antelope & other ungulates",
@@ -673,7 +676,8 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
         return {
             "id": sid, "category": category, "common_name": common,
             "scientific_name": sci_raw, "description": descriptions.get(sci_raw, ""),
-            "subcategory": "Other", "gbif": None, "images": {}, "flags": flags,
+            "gbif": None, "images": {}, "flags": flags,
+            "regions": {REGION: {"subcategory": "Other"}},
         }
     # occurrences are indexed against the accepted taxon, not a synonym's own
     # key, which otherwise silently returns zero results
@@ -788,7 +792,7 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
     points = fetch_map_points(taxon_key)
     map_dest = IMAGES_DIR / sid / "map.png"
     render_map(points, map_dest)
-    images["map"] = {"file": str(map_dest.relative_to(ROOT)), "occurrence_count": len(points)}
+    region_map = {"file": str(map_dest.relative_to(ROOT)), "occurrence_count": len(points)}
     if not points:
         flags.append("no Southern Africa occurrence coordinates found for map")
 
@@ -799,11 +803,11 @@ def process_species(row, descriptions, dimorphic, blocklist, name_corrections):
 
     return {
         "id": sid, "category": category, "common_name": common, "scientific_name": sci_raw,
-        "subcategory": subcategory,
         "gbif": {"taxon_key": taxon_key, "match_type": match.get("matchType"),
                  "matched_name": match.get("scientificName"), "rank": match.get("rank"),
                  "family": match.get("family")},
         "description": desc, "images": images, "flags": flags,
+        "regions": {REGION: {"subcategory": subcategory, "map": region_map}},
     }
 
 
@@ -816,13 +820,15 @@ def relabel_subcategories():
 
     results = json.loads(OUT_PATH.read_text())
     for rec in results:
+        if REGION not in rec["regions"]:
+            continue
         sci_raw = rec["scientific_name"]
         sci_clean, rank_hint, _note = clean_sci_name(sci_raw)
         if sci_raw in name_corrections:
             sci_clean = name_corrections[sci_raw]
         match = match_taxon(sci_clean, rank_hint)
         family = match.get("family") if match else None
-        rec["subcategory"] = assign_subcategory(rec["category"], family)
+        rec["regions"][REGION]["subcategory"] = assign_subcategory(rec["category"], family)
         if rec.get("gbif") is not None:
             rec["gbif"]["family"] = family
 
@@ -831,7 +837,8 @@ def relabel_subcategories():
     from collections import defaultdict
     counts = defaultdict(lambda: defaultdict(int))
     for rec in results:
-        counts[rec["category"]][rec["subcategory"]] += 1
+        if REGION in rec["regions"]:
+            counts[rec["category"]][rec["regions"][REGION]["subcategory"]] += 1
 
     for cat, subcats in (("mammals", MAMMAL_SUBCATEGORIES), ("birds", BIRD_SUBCATEGORIES)):
         print(f"\n=== {cat} ===")
@@ -889,7 +896,10 @@ def main():
             continue
         rec = process_species(row, descriptions, dimorphic, blocklist, name_corrections)
         if row["id"] in results_by_id:
-            results[results_by_id[row["id"]]] = rec
+            # keep what other regions added to the same species
+            i = results_by_id[row["id"]]
+            rec["regions"] = {**results[i]["regions"], **rec["regions"]}
+            results[i] = rec
         else:
             results_by_id[row["id"]] = len(results)
             results.append(rec)

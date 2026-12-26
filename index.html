@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1f3d2b">
-<title>Animals of Southern Africa</title>
+<title>Animals of the World</title>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/globe-192.png">
+<link rel="apple-touch-icon" href="icons/globe-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="SA Animals">
+<meta name="apple-mobile-web-app-title" content="World Animals">
 <style>
   :root{
     --bg:#0f1a12; --card:#182619; --card2:#20321f; --line:#2c4029;
@@ -54,6 +54,8 @@
   .cat{display:flex; flex-direction:column; gap:6px; align-items:flex-start}
   .cat .name{font-weight:600}
   .cat .count{font-size:12px; color:var(--muted)}
+  .region{align-items:center; text-align:center; padding:20px 12px}
+  .region img{width:88px; height:88px; border-radius:20px; margin-bottom:6px}
   .row{
     display:flex; align-items:center; gap:12px; padding:13px 14px; background:var(--card);
     border:1px solid var(--line); border-radius:14px; margin-bottom:10px; cursor:pointer; width:100%; text-align:left; color:inherit;
@@ -74,6 +76,9 @@
   .hero .n{font-size:22px; font-weight:700}
   .hero .s{font-style:italic; color:var(--muted)}
   .pill{display:inline-block; background:var(--card2); border:1px solid var(--line); color:var(--muted); font-size:12px; padding:3px 10px; border-radius:20px; margin-right:6px}
+  .pill.venom{background:var(--danger); border-color:var(--danger); color:#1d0905; font-weight:700}
+  .pill.venom.mild{background:none; color:var(--danger); font-weight:600}
+  .row .venom{color:var(--danger); font-size:12px; font-weight:700; margin-left:6px; white-space:nowrap}
   p.blurb{color:#d5e0cf}
   .btn{
     display:block; width:100%; border:none; border-radius:14px; padding:15px; font-size:16px; font-weight:700;
@@ -136,8 +141,9 @@
   .pick-map{height:280px; border-radius:12px; overflow:hidden; background:var(--card2)}
   .manual-row{display:flex; gap:10px}
   .manual-row > div{flex:1}
-  .seg{display:flex; gap:4px; padding:4px; margin-bottom:16px; background:var(--card); border:1px solid var(--line); border-radius:14px}
-  .seg button{flex:1; background:none; border:none; border-radius:10px; color:var(--muted); font-size:13px; font-weight:600; font-family:inherit; padding:11px 4px; cursor:pointer; white-space:nowrap}
+  .seg{display:flex; gap:2px; padding:4px; margin-bottom:16px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .seg button{flex:1 1 auto; background:none; border:none; border-radius:10px; color:var(--muted); font-size:12.5px; font-weight:600; font-family:inherit; padding:11px 3px; cursor:pointer; white-space:nowrap}
+  @media (max-width:359px){ .seg{display:grid; grid-template-columns:1fr 1fr} }
   .seg button[aria-pressed=true]{background:var(--accent); color:#0c1a08}
   .fold summary{display:flex; align-items:center; gap:10px; cursor:pointer; list-style:none; padding:13px 14px; margin-bottom:10px; font-weight:600}
   .fold summary::-webkit-details-marker{display:none}
@@ -157,14 +163,20 @@
   .map-label.country span{font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#93a88d}
   .map-label.town span{transform:translate(5px,-50%)}
   .map-label.town::before{content:''; position:absolute; width:4px; height:4px; margin:-2px; border-radius:50%; background:#93a88d}
+  .map-jump{display:flex; gap:8px; margin-bottom:8px}
+  .map-jump .btn{margin:0; padding:10px; font-size:14px}
+  .offline-region{padding:14px; margin-bottom:10px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .offline-region .n{font-weight:600}
+  .offline-region .btn{margin:10px 0 0; padding:12px}
+  .offline-region .back{margin:8px 0 0; padding:4px 0; color:var(--danger); font-size:14px}
   .photo-preview{width:100%; border-radius:12px; margin-bottom:10px; display:block}
 </style>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 </head>
 <body>
 <header>
-  <img class="logo" src="icons/icon-header.png" alt="">
-  <h1>Animals of Southern Africa</h1>
+  <img class="logo" id="logo" src="icons/header-world.png" alt="">
+  <h1>Animals of the World</h1>
   <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
 </header>
 <main id="app"></main>
@@ -184,86 +196,139 @@ if(typeof L!=='undefined') L.Icon.Default.imagePath='vendor/leaflet/images/';
 
 /* ---------- Species catalog (facts + our own short blurbs) ---------- */
 const CATEGORIES = [
-  {id:'mammals',  name:'Mammals'},
-  {id:'birds',    name:'Birds'},
+  {id:'mammals',    name:'Mammals'},
+  {id:'birds',      name:'Birds'},
+  {id:'reptiles',   name:'Reptiles'},
+  {id:'amphibians', name:'Amphibians'},
 ];
-const SUBCATEGORIES = {
-  mammals: ["Cats","Canids & hyenas","Other carnivores","Elephants & hyraxes",
-    "Rhinos & horses","Antelope & other ungulates","Pigs & hippos","Primates",
-    "Rodents & small mammals","Bats & shrews","Whales, dolphins & seals","Other"],
-  birds: ["Raptors","Owls & nightjars","Gamebirds","Waterfowl","Waders",
-    "Herons, storks & ibises","Bustards & secretary bird",
-    "Kingfishers, bee-eaters & rollers","Hornbills, hoopoes & woodpeckers",
-    "Pigeons, parrots & cuckoos","Larks & pipits","Other large/medium passerines",
-    "Weavers, bishops & finches","Sunbirds & other small passerines","Other"],
-};
+// regions.json: name, subcategory order, offline basemap and download size of
+// each region. species.json: one entry per species, whose "regions" says where
+// it lives and holds what differs there (map, subcategory, sometimes a name).
+let REGIONS = [];
+let allDownloadBytes = 0; // less than the regions' sum, since they share photos
 let SPECIES = [];
 let speciesById = {};
+const FIRST_REGION='southern-africa'; // the only region there was before regions existed
 
+async function fetchJson(file){
+  const res = await fetch(file);
+  if(!res.ok) throw new Error(file+': HTTP '+res.status);
+  return res.json();
+}
 async function loadSpeciesData(){
-  const res = await fetch('species.json');
-  if(!res.ok) throw new Error('HTTP '+res.status);
-  const raw = await res.json();
+  const [config, raw] = await Promise.all([fetchJson('regions.json'), fetchJson('species.json')]);
+  REGIONS = config.regions;
+  allDownloadBytes = config.download_bytes;
   SPECIES = raw.map(r => ({
     id: r.id,
     cat: r.category,
-    subcat: r.subcategory || 'Other',
     name: r.common_name,
     sci: r.scientific_name,
     blurb: r.description || '',
     images: r.images || {},
+    regions: r.regions,
+    venomous: r.venomous || null,
     gbif: r.gbif || null,
     flags: r.flags || [],
   }));
   speciesById = Object.fromEntries(SPECIES.map(s=>[s.id,s]));
+}
+function regionInfo(id){ return REGIONS.find(r=>r.id===id); }
+function regionName(id){ const r=regionInfo(id); return r?r.name:id; }
+function nameIn(s, regionId){ const here=s.regions[regionId]; return (here && here.common_name) || s.name; }
+function subcatIn(s, regionId){ const here=s.regions[regionId]||Object.values(s.regions)[0]; return here.subcategory; }
+function speciesIn(regionId){
+  const list=SPECIES.filter(s=>s.regions[regionId]);
+  // Southern Africa keeps the order of species.csv, which groups related species
+  return regionId===FIRST_REGION ? list : list.sort((a,b)=>nameIn(a,regionId).localeCompare(nameIn(b,regionId)));
 }
 
 /* ---------- Data store (local, on-device) ---------- */
 const KEY='wildlog_sightings_v1';
 function loadSightings(){ try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]} }
 function saveSightings(a){ localStorage.setItem(KEY, JSON.stringify(a)); }
-function sightingsFor(id){ return loadSightings().filter(s=>s.speciesId===id).sort((a,b)=>b.date-a.date); }
-function seenIds(){ return new Set(loadSightings().map(s=>s.speciesId)); }
+// Every sighting stores the region it was made in. Those from before there were
+// regions, on this device or in an old backup, are all from Southern Africa.
+function withRegion(s){ return s.region ? s : {...s, region:FIRST_REGION}; }
+function addMissingRegions(){
+  const all=loadSightings();
+  if(all.every(s=>s.region)) return;
+  // If storage is too full to add them, the old list stays as it was and this
+  // runs again at the next start.
+  try{ saveSightings(all.map(withRegion)); }catch(e){ console.warn('Could not add regions to sightings', e); }
+}
+addMissingRegions();
+function sightingsFor(id){ return loadSightings().map(withRegion).filter(s=>s.speciesId===id).sort((a,b)=>b.date-a.date); }
+// species id -> number of sightings in a region
+function sightingCounts(regionId){
+  const counts=new Map();
+  for(const s of loadSightings()) if(withRegion(s).region===regionId) counts.set(s.speciesId,(counts.get(s.speciesId)||0)+1);
+  return counts;
+}
 
 /* ---------- App state / rendering ---------- */
-let view={name:'guide'};
+let view={name:'regions'};
+let region=null; // id of the open region, null on the region screen
+const LAST_REGION_KEY='wildlog_last_region';
 const app=document.getElementById('app');
 function go(name,arg){ view={name,arg}; render(); window.scrollTo(0,0); }
 function setNav(n){ ['guide','log','dex'].forEach(k=>document.getElementById('nav-'+k).classList.toggle('active', k===n)); }
+function openRegion(id){ region=id; go('guide'); }
+function openSpecies(id, regionId){ go('species',{id, region:regionId}); }
 
 function render(){
+  if(view.name==='regions') region=null;
+  if(view.name==='guide' && !region) view={name:'regions'};
   app.className='fade'; app.innerHTML='';
   const n=view.name;
-  if(n==='guide') return renderGuide();
-  if(n==='category') return renderCategory(view.arg);
-  if(n==='subcategory') return renderSubcategory(view.arg);
-  if(n==='species') return renderSpecies(view.arg);
-  if(n==='log') return renderLog(view.arg);
-  if(n==='dex') return renderDex();
-  if(n==='settings') return renderSettings();
+  if(n==='regions') renderRegions();
+  else if(n==='guide') renderGuide();
+  else if(n==='category') renderCategory(view.arg);
+  else if(n==='subcategory') renderSubcategory(view.arg);
+  else if(n==='species') renderSpecies(view.arg);
+  else if(n==='log') renderLog(view.arg);
+  else if(n==='dex') renderDex();
+  else if(n==='settings') renderSettings();
+  const inside=region && ['guide','category','subcategory','species','log'].includes(view.name);
+  document.getElementById('logo').src=`icons/header-${inside?region:'world'}.png`;
+}
+
+function renderRegions(){
+  setNav('guide');
+  let h='<h2>Choose a region</h2><div class="grid">';
+  for(const r of REGIONS){
+    const list=speciesIn(r.id), counts=sightingCounts(r.id);
+    h+=`<button class="card cat region" onclick="openRegion('${r.id}')">
+      <img src="icons/header-${r.id}.png" alt="">
+      <span class="name">${r.name}</span>
+      <span class="count">${list.filter(s=>counts.has(s.id)).length}/${list.length} seen</span>
+    </button>`;
+  }
+  app.innerHTML=h+'</div>';
 }
 
 function renderGuide(){
   setNav('guide');
-  const seen=seenIds();
+  noteRegionOpened(region);
+  const counts=sightingCounts(region), list=speciesIn(region);
   let catsHtml='<div class="grid">';
   for(const c of CATEGORIES){
-    const total=SPECIES.filter(s=>s.cat===c.id).length;
-    const got=SPECIES.filter(s=>s.cat===c.id && seen.has(s.id)).length;
+    const inCat=list.filter(s=>s.cat===c.id);
+    if(!inCat.length) continue;
     catsHtml+=`<button class="card cat" onclick="go('category','${c.id}')">
       <span class="name">${c.name}</span>
-      <span class="count">${got}/${total} seen</span>
+      <span class="count">${inCat.filter(s=>counts.has(s.id)).length}/${inCat.length} seen</span>
     </button>`;
   }
   catsHtml+='</div>';
-  app.innerHTML=withGuideSearch(`<h2>Browse the guide</h2>${catsHtml}`);
+  app.innerHTML=withGuideSearch(`<button class="back" onclick="go('regions')">‹ Regions</button><h2>${regionName(region)}</h2>${catsHtml}`);
 }
 
 // Search bar shared by the guide's menu pages (guide, category, subcategory).
-// Always searches every species; results replace the page's content while typing.
+// Searches the open region; results replace the page's content while typing.
 function withGuideSearch(content){
   return `
-    <input type="search" class="search" id="guide-search" placeholder="Search species by name…" oninput="onGuideSearch(this.value)" autocomplete="off">
+    <input type="search" class="search" id="guide-search" placeholder="Search ${regionName(region)}…" oninput="onGuideSearch(this.value)" autocomplete="off">
     <div id="guide-search-results"></div>
     <div id="guide-content">${content}</div>
   `;
@@ -275,37 +340,37 @@ function onGuideSearch(q){
   const needle=q.trim();
   if(!needle){ resultsEl.innerHTML=''; contentEl.style.display=''; return; }
   contentEl.style.display='none';
-  const matches=speciesSearchMatches(needle);
+  const matches=speciesSearchMatches(needle, region);
+  const counts=sightingCounts(region);
   const shown=matches.slice(0,40);
   let h=`<h2>${matches.length} match${matches.length===1?'':'es'}</h2><div class="search-results">`;
   if(!shown.length){
     h+=`<p class="empty">No species match "${escapeHtml(q)}".</p>`;
   } else {
-    for(const s of shown) h+=speciesRow(s, s.sci, sightingsFor(s.id).length || '');
+    for(const s of shown) h+=speciesRow(s, s.sci, counts.get(s.id), region);
     if(matches.length>shown.length) h+=`<div class="search-result hint">…and ${matches.length-shown.length} more — keep typing to narrow it down</div>`;
   }
   h+='</div>';
   resultsEl.innerHTML=h;
 }
 
-function speciesSearchMatches(q){
+function speciesSearchMatches(q, regionId){
   const needle=q.trim().toLowerCase();
   if(!needle) return [];
-  return SPECIES.filter(s=> s.name.toLowerCase().includes(needle) || s.sci.toLowerCase().includes(needle));
+  return speciesIn(regionId).filter(s=>[s.name, nameIn(s,regionId), s.sci].some(n=>n.toLowerCase().includes(needle)));
 }
 
 function renderCategory(catId){
   setNav('guide');
   const c=CATEGORIES.find(x=>x.id===catId);
-  const seen=seenIds();
-  let h=`<button class="back" onclick="go('guide')">‹ Guide</button><h2>${c.name}</h2><div class="grid">`;
-  for(const sc of SUBCATEGORIES[catId]){
-    const inSub=SPECIES.filter(x=>x.cat===catId && x.subcat===sc);
+  const counts=sightingCounts(region), inCat=speciesIn(region).filter(s=>s.cat===catId);
+  let h=`<button class="back" onclick="go('guide')">‹ ${regionName(region)}</button><h2>${c.name}</h2><div class="grid">`;
+  for(const sc of regionInfo(region).subcategories[catId]){
+    const inSub=inCat.filter(s=>subcatIn(s,region)===sc);
     if(!inSub.length) continue;
-    const got=inSub.filter(s=>seen.has(s.id)).length;
     h+=`<button class="card cat" onclick="go('subcategory',{cat:'${catId}',subcat:'${sc}'})">
       <span class="name">${sc}</span>
-      <span class="count">${got}/${inSub.length} seen</span>
+      <span class="count">${inSub.filter(s=>counts.has(s.id)).length}/${inSub.length} seen</span>
     </button>`;
   }
   h+='</div>';
@@ -316,17 +381,19 @@ function renderSubcategory(arg){
   setNav('guide');
   const {cat:catId, subcat}=arg;
   const c=CATEGORIES.find(x=>x.id===catId);
+  const counts=sightingCounts(region);
   let h=`<button class="back" onclick="go('category','${catId}')">‹ ${c.name}</button><h2>${subcat}</h2>`;
-  for(const s of SPECIES.filter(x=>x.cat===catId && x.subcat===subcat)){
-    h+=speciesRow(s, s.sci, sightingsFor(s.id).length || '');
+  for(const s of speciesIn(region).filter(x=>x.cat===catId && subcatIn(x,region)===subcat)){
+    h+=speciesRow(s, s.sci, counts.get(s.id), region);
   }
   app.innerHTML=withGuideSearch(h);
 }
 
-function speciesRow(s, subtitle, badge){
-  return `<button class="row" onclick="go('species','${s.id}')">
+const VENOM_LABELS={dangerous:'Venomous', mild:'Mildly venomous'};
+function speciesRow(s, subtitle, badge, regionId){
+  return `<button class="row" onclick="openSpecies('${s.id}','${regionId}')">
     ${rowThumb(s)}
-    <span class="info"><div class="n">${s.name}</div><div class="s">${subtitle}</div></span>
+    <span class="info"><div class="n">${nameIn(s,regionId)}${s.venomous?`<span class="venom">${VENOM_LABELS[s.venomous]}</span>`:''}</div><div class="s">${subtitle}</div></span>
     ${badge?`<span class="badge">${badge}</span>`:''}
     <span class="chev">›</span>
   </button>`;
@@ -355,34 +422,42 @@ function photoFigure(img, label, alt){
 }
 function capitalize(w){ return w ? w.charAt(0).toUpperCase()+w.slice(1) : w; }
 
-function renderSpecies(id){
+function renderSpecies({id, region:wanted}){
   setNav('guide');
   const s=speciesById[id];
+  if(!s) return go('guide');
+  // the region asked for, else the open one, else any where the species lives
+  region=[wanted, region, ...Object.keys(s.regions)].find(r=>s.regions[r]);
+  const here=s.regions[region], subcat=here.subcategory, name=nameIn(s,region);
   const c=CATEGORIES.find(x=>x.id===s.cat);
-  const mine=sightingsFor(id);
+  const all=sightingsFor(id), mine=all.filter(g=>g.region===region);
   const imgs=s.images||{};
-  let h=`<button class="back" onclick="go('subcategory',{cat:'${s.cat}',subcat:'${s.subcat}'})">‹ ${s.subcat}</button>
-    <div class="hero"><div><div class="n">${s.name}</div><div class="s">${s.sci}</div></div></div>
-    <div><span class="pill">${c.name} · ${s.subcat}</span>${mine.length?`<span class="pill">Seen ${mine.length}×</span>`:''}</div>`;
+  let h=`<button class="back" onclick="go('subcategory',{cat:'${s.cat}',subcat:'${subcat}'})">‹ ${subcat}</button>
+    <div class="hero"><div><div class="n">${name}</div><div class="s">${s.sci}</div></div></div>
+    <div>${s.venomous?`<span class="pill venom ${s.venomous}">${VENOM_LABELS[s.venomous]}</span>`:''}<span class="pill">${c.name} · ${subcat}</span>${mine.length?`<span class="pill">Seen ${mine.length}×</span>`:''}</div>`;
 
   if(imgs.primary || imgs.secondary){
     h+=`<div class="photo-row">
-      ${photoFigure(imgs.primary, imgs.primary&&imgs.primary.sex?capitalize(imgs.primary.sex):null, s.name)}
-      ${photoFigure(imgs.secondary, imgs.secondary&&imgs.secondary.sex?capitalize(imgs.secondary.sex):null, s.name)}
+      ${photoFigure(imgs.primary, imgs.primary&&imgs.primary.sex?capitalize(imgs.primary.sex):null, name)}
+      ${photoFigure(imgs.secondary, imgs.secondary&&imgs.secondary.sex?capitalize(imgs.secondary.sex):null, name)}
     </div>`;
   }
 
   if(s.blurb) h+=`<p class="blurb">${escapeHtml(s.blurb)}</p>`;
 
-  if(imgs.map && imgs.map.file){
+  if(here.note) h+=`<p class="blurb">${escapeHtml(here.note)}</p>`;
+
+  if(here.map && here.map.file){
     h+=`<h2>Where it's found</h2>
-      <img class="map-img" src="${imgs.map.file}" alt="Southern Africa distribution map for ${escapeHtml(s.name)}" loading="lazy">`;
+      <img class="map-img" src="${here.map.file}" alt="${escapeHtml(regionName(region)+' distribution map for '+name)}" loading="lazy">`;
+    if(here.map.approximate) h+=`<div class="flag">Approximate</div>
+      <small class="note">Exact locations of this species are hidden to protect it, so this map may be incomplete or slightly off.</small>`;
   }
 
   if(imgs.spoor || imgs.droppings){
     h+=`<h2>Signs</h2><div class="photo-row">
-      ${photoFigure(imgs.spoor, 'Spoor', s.name+' spoor')}
-      ${photoFigure(imgs.droppings, 'Droppings', s.name+' droppings')}
+      ${photoFigure(imgs.spoor, 'Spoor', name+' spoor')}
+      ${photoFigure(imgs.droppings, 'Droppings', name+' droppings')}
     </div>`;
   }
 
@@ -392,6 +467,11 @@ function renderSpecies(id){
     h+='<p class="empty">You haven’t logged this one yet.</p>';
   } else {
     for(const g of mine) h+=sightingCard(g,false);
+  }
+  // the same species seen in other regions
+  for(const r of REGIONS){
+    const n=r.id===region || !s.regions[r.id] ? 0 : all.filter(g=>g.region===r.id).length;
+    if(n) h+=`<button class="btn ghost" onclick="openSpecies('${id}','${r.id}')">${n} sighting${n===1?'':'s'} in ${r.name}</button>`;
   }
   app.innerHTML=h;
 }
@@ -403,7 +483,7 @@ function sightingCard(g, showName){
   const maplink = g.lat!=null ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
   return `<div class="sighting">
     <div class="meta">
-      ${showName?`<b style="color:var(--ink)">${s?s.name:'?'}</b>`:''}
+      ${showName?`<b style="color:var(--ink)">${s?nameIn(s,g.region):'Not in the guide: '+escapeHtml(String(g.speciesId))}</b><span>${escapeHtml(regionName(g.region))}</span>`:''}
       <span>${d.toLocaleDateString()} ${d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</span>
       <span>${loc}${maplink}</span>
     </div>
@@ -420,7 +500,7 @@ let draft={lat:null,lng:null,acc:null,photo:null};
 function renderLog(arg){
   setNav('log');
   const editId = (arg && typeof arg==='object' && arg.editId) ? arg.editId : null;
-  const editing = editId ? loadSightings().find(s=>s.id===editId) : null;
+  const editing = editId ? loadSightings().map(withRegion).find(s=>s.id===editId) : null;
   if(editId && !editing) return go('log'); // stale edit link -- start fresh rather than break
   const preId = editing ? editing.speciesId : (typeof arg==='string' ? arg : null);
   draft = editing
@@ -428,16 +508,21 @@ function renderLog(arg){
     : {lat:null,lng:null,acc:null,photo:null};
   pickMapInstance=null; pickMarker=null; pickedLatLng=null;
 
-  const opts=SPECIES.map(s=>`<option value="${s.id}" ${preId===s.id?'selected':''}>${s.name} — ${s.sci}</option>`).join('');
+  logEditing=editing;
+  logRegion=editing ? editing.region : region || [localStorage.getItem(LAST_REGION_KEY)].find(regionInfo) || FIRST_REGION;
+  const regionIds=[...new Set([...REGIONS.map(r=>r.id), logRegion])];
+  const example=(regionInfo(logRegion)||REGIONS[0]).example;
   const photoPreview = draft.photo
     ? `<img class="photo-preview" id="photo-preview" src="${draft.photo}" alt=""><button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>`
     : '';
   app.innerHTML=`<h2>${editing?'Edit sighting':'Log a sighting'}</h2>
+    <label>Region</label>
+    <select id="f-region" onchange="setLogRegion(this.value)">${regionIds.map(r=>`<option value="${escapeHtml(r)}" ${r===logRegion?'selected':''}>${escapeHtml(regionName(r))}</option>`).join('')}</select>
     <label>Search species</label>
     <input type="search" class="search" id="log-search" placeholder="Type a common or scientific name…" oninput="onLogSearch(this.value)" autocomplete="off">
     <div id="log-search-results"></div>
     <label>Species</label>
-    <select id="f-species">${opts}</select>
+    <select id="f-species">${logSpeciesOptions(preId)}</select>
 
     <label>Location</label>
     <div class="gps">
@@ -458,8 +543,8 @@ function renderLog(arg){
 
     <div id="manual-loc" class="loc-panel" style="display:none">
       <div class="manual-row">
-        <div><label>Latitude</label><input type="number" step="any" id="man-lat" placeholder="-25.7460" value="${draft.lat!=null?draft.lat:''}"></div>
-        <div><label>Longitude</label><input type="number" step="any" id="man-lng" placeholder="28.1880" value="${draft.lng!=null?draft.lng:''}"></div>
+        <div><label>Latitude</label><input type="number" step="any" id="man-lat" placeholder="${example[0]}" value="${draft.lat!=null?draft.lat:''}"></div>
+        <div><label>Longitude</label><input type="number" step="any" id="man-lng" placeholder="${example[1]}" value="${draft.lng!=null?draft.lng:''}"></div>
       </div>
       <button class="btn secondary" type="button" style="margin-top:6px" onclick="confirmManualLocation()">Use these coordinates</button>
     </div>
@@ -479,6 +564,32 @@ function renderLog(arg){
   document.getElementById('f-date').value=dt.toISOString().slice(0,16);
   updateLocationDisplay();
 }
+let logRegion=null, logEditing=null;
+function logSpeciesOptions(selected){
+  const list=speciesIn(logRegion);
+  let h='';
+  if(selected && !list.some(s=>s.id===selected)){
+    // Not in this region's guide. A stored sighting keeps its species unless
+    // the user picks another one; otherwise they have to choose.
+    const keep=logEditing && logEditing.speciesId===selected && logEditing.region===logRegion;
+    const s=speciesById[selected];
+    h=keep ? `<option value="${escapeHtml(selected)}" selected>${escapeHtml(s?s.name:'Not in the guide: '+selected)}</option>`
+      : '<option value="" selected>Choose a species</option>';
+  }
+  return h+list.map(s=>`<option value="${s.id}" ${selected===s.id?'selected':''}>${nameIn(s,logRegion)} — ${s.sci}</option>`).join('');
+}
+function setLogRegion(id){
+  logRegion=id;
+  const el=document.getElementById('f-species');
+  // "none" is no species' id, so an empty choice stays empty
+  el.innerHTML=logSpeciesOptions(el.value || 'none');
+  const [lat,lng]=(regionInfo(id)||REGIONS[0]).example;
+  document.getElementById('man-lat').placeholder=lat;
+  document.getElementById('man-lng').placeholder=lng;
+  onLogSearch(document.getElementById('log-search').value);
+  if(pickMapInstance && !pickedLatLng) pickMapInstance.fitBounds(pickMapBounds());
+}
+function pickMapBounds(){ return (regionInfo(logRegion)||REGIONS[0]).bounds; }
 function updateLocationDisplay(){
   const el=document.getElementById('gps-val');
   if(!el) return;
@@ -509,10 +620,9 @@ function toggleLocPanel(id){
 let pickMapInstance=null, pickMarker=null, pickedLatLng=null;
 function initPickMap(){
   if(pickMapInstance){ setTimeout(()=>pickMapInstance.invalidateSize(), 0); return; }
-  const startLat = draft.lat!=null ? draft.lat : -25.0;
-  const startLng = draft.lng!=null ? draft.lng : 25.0;
-  const startZoom = draft.lat!=null ? 12 : 4;
-  pickMapInstance=L.map('pick-map').setView([startLat,startLng], startZoom);
+  pickMapInstance=L.map('pick-map');
+  if(draft.lat!=null) pickMapInstance.setView([draft.lat,draft.lng], 12);
+  else pickMapInstance.fitBounds(pickMapBounds());
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom:19,
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
@@ -554,11 +664,11 @@ function onLogSearch(q){
   const el=document.getElementById('log-search-results');
   const needle=q.trim();
   if(!needle){ el.innerHTML=''; return; }
-  const matches=speciesSearchMatches(needle).slice(0,8);
+  const matches=speciesSearchMatches(needle, logRegion).slice(0,8);
   if(!matches.length){ el.innerHTML='<div class="search-result hint">No matches</div>'; return; }
   el.innerHTML=matches.map(s=>
     `<button type="button" class="search-result" onclick="pickLogSpecies('${s.id}')">
-      <span class="n">${s.name}</span><span class="s">${s.sci}</span>
+      <span class="n">${nameIn(s,logRegion)}</span><span class="s">${s.sci}</span>
     </button>`).join('');
 }
 function pickLogSpecies(id){
@@ -606,21 +716,23 @@ function resizeImage(dataUrl, max, cb){
 }
 function saveSighting(editId){
   const sp=document.getElementById('f-species').value;
+  if(!sp){ toast('Choose a species first'); return; }
   const date=new Date(document.getElementById('f-date').value).getTime()||Date.now();
   const notes=document.getElementById('f-notes').value.trim();
   const arr=loadSightings();
   if(editId){
     const idx=arr.findIndex(s=>s.id===editId);
     if(idx===-1){ toast('Could not find that sighting'); go('dex'); return; }
-    arr[idx]={...arr[idx], speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo};
+    arr[idx]={...arr[idx], speciesId:sp, region:logRegion, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo};
     saveSightings(arr);
     toast('Sighting updated');
   } else {
-    arr.push({id:'s'+Date.now(), speciesId:sp, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
+    arr.push({id:'s'+Date.now(), speciesId:sp, region:logRegion, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
     saveSightings(arr);
     toast('Sighting saved');
   }
-  go('species', sp);
+  if(speciesById[sp] && speciesById[sp].regions[logRegion]) openSpecies(sp, logRegion);
+  else go('dex');
 }
 function delSighting(id){
   if(!confirm('Delete this sighting?')) return;
@@ -634,8 +746,8 @@ function deleteEditingSighting(id){
   go('dex');
 }
 
-/* ---------- My Sightings: chronological / by category / map ---------- */
-const DEX_VIEWS=[['time','Chronological'],['category','By Category'],['map','Map View']];
+/* ---------- My Sightings: chronological / by category / by region / map ---------- */
+const DEX_VIEWS=[['time','Chronological'],['category','By Category'],['region','By Region'],['map','Map View']];
 const DEX_VIEW_KEY='wildlog_dex_view';
 let dexView=localStorage.getItem(DEX_VIEW_KEY);
 if(!DEX_VIEWS.some(v=>v[0]===dexView)) dexView='time';
@@ -644,7 +756,7 @@ function setDexView(v){ dexView=v; localStorage.setItem(DEX_VIEW_KEY,v); render(
 function renderDex(){
   setNav('dex');
   if(dexMap){ dexMap.remove(); dexMap=null; }
-  const all=loadSightings().sort((a,b)=>b.date-a.date);
+  const all=loadSightings().map(withRegion).sort((a,b)=>b.date-a.date);
   const seen=new Set(all.map(s=>s.speciesId));
   let h=`<h2>My sightings</h2>`;
   if(!all.length){
@@ -655,6 +767,7 @@ function renderDex(){
   h+='<div class="seg">'+DEX_VIEWS.map(([id,label])=>
     `<button type="button" aria-pressed="${id===dexView}" onclick="setDexView('${id}')">${label}</button>`).join('')+'</div>';
   if(dexView==='category') h+=dexCategoryHtml(all);
+  else if(dexView==='region') h+=dexRegionHtml(all);
   else if(dexView==='map') h+=dexMapHtml(all);
   else h+=all.map(g=>sightingCard(g,true)).join('');
   app.innerHTML=h;
@@ -671,62 +784,94 @@ function fold(key, cls, title, count, body, openByDefault){
     <div class="fold-body">${body}</div>
   </details>`;
 }
-function dexCategoryHtml(all){
+function groupBySpecies(all){
   const bySpecies=new Map(); // newest first, because "all" is
   for(const g of all){
     if(!bySpecies.has(g.speciesId)) bySpecies.set(g.speciesId,[]);
     bySpecies.get(g.speciesId).push(g);
   }
-  const seen=[...bySpecies.keys()].map(id=>speciesById[id]).filter(Boolean)
-    .sort((a,b)=>a.name.localeCompare(b.name));
+  return bySpecies;
+}
+function seenRow(s, mine){
+  return speciesRow(s, 'Last seen '+new Date(mine[0].date).toLocaleDateString(), mine.length, mine[0].region);
+}
+// sightings of a species this version of the guide doesn't have
+function unknownFold(key, all){
+  const unknown=all.filter(g=>!speciesById[g.speciesId]);
+  return unknown.length ? fold(key, 'cat-fold', 'Not in the guide', unknown.length, unknown.map(g=>sightingCard(g,true)).join(''), true) : '';
+}
+function dexCategoryHtml(all){
+  const bySpecies=groupBySpecies(all);
+  // name and subcategory as in the region where the species was last seen
+  const seen=[...bySpecies].filter(([id])=>speciesById[id]).map(([id,mine])=>{
+    const s=speciesById[id], r=mine[0].region;
+    return {s, mine, name:nameIn(s,r), sub:subcatIn(s,r)};
+  }).sort((a,b)=>a.name.localeCompare(b.name));
   let h='';
   for(const c of CATEGORIES){
-    const inCat=seen.filter(s=>s.cat===c.id);
+    const inCat=seen.filter(x=>x.s.cat===c.id);
     if(!inCat.length) continue;
-    const order=SUBCATEGORIES[c.id]||[];
-    const subs=[...new Set([...order, ...inCat.map(s=>s.subcat)])];
+    const subs=[...new Set(REGIONS.flatMap(r=>r.subcategories[c.id]||[]))];
     let body='';
     for(const sub of subs){
-      const list=inCat.filter(s=>s.subcat===sub);
-      if(!list.length) continue;
-      const rows=list.map(s=>{
-        const mine=bySpecies.get(s.id);
-        return speciesRow(s, 'Last seen '+new Date(mine[0].date).toLocaleDateString(), mine.length);
-      }).join('');
-      body+=fold(c.id+'/'+sub, 'sub-fold', sub, `${list.length} species`, rows, false);
+      const list=inCat.filter(x=>x.sub===sub);
+      if(list.length) body+=fold(c.id+'/'+sub, 'sub-fold', sub, `${list.length} species`, list.map(x=>seenRow(x.s,x.mine)).join(''), false);
     }
     h+=fold(c.id, 'cat-fold', c.name, `${inCat.length} species`, body, true);
   }
-  // sightings of a species this version of the guide doesn't have
-  const unknown=all.filter(g=>!speciesById[g.speciesId]);
-  if(unknown.length) h+=fold('unknown', 'cat-fold', 'Not in the guide', unknown.length, unknown.map(g=>sightingCard(g,true)).join(''), true);
+  return h+unknownFold('unknown', all);
+}
+function dexRegionHtml(all){
+  let h='';
+  for(const r of [...new Set([...REGIONS.map(x=>x.id), ...all.map(g=>g.region)])]){
+    const here=all.filter(g=>g.region===r);
+    if(!here.length) continue;
+    const seen=[...groupBySpecies(here)].filter(([id])=>speciesById[id])
+      .sort(([a],[b])=>nameIn(speciesById[a],r).localeCompare(nameIn(speciesById[b],r)));
+    let body='';
+    for(const c of CATEGORIES){
+      const list=seen.filter(([id])=>speciesById[id].cat===c.id);
+      if(list.length) body+=fold('region/'+r+'/'+c.id, 'sub-fold', c.name, `${list.length} species`, list.map(([id,mine])=>seenRow(speciesById[id],mine)).join(''), true);
+    }
+    body+=unknownFold('region/'+r+'/unknown', here);
+    h+=fold('region/'+r, 'cat-fold', regionName(r), `${here.length} sighting${here.length===1?'':'s'}`, body, true);
+  }
   return h;
 }
 
-// The basemap is our own small vector file (scripts/build_basemap.py), not
-// online map tiles, so this view works with no signal.
-let dexMap=null, dexMapCamera=null, dexMapPicked=[], basemapPromise=null;
-const DEX_MAP_START=[[-35.2,11.5],[-8.5,41]];
+// The basemaps are our own small vector files (scripts/build_basemap.py), one
+// per region, not online map tiles, so this view works with no signal.
+let dexMap=null, dexMapCamera=null, dexMapPicked=[];
+const basemapPromises={};
 function hasLocation(g){ return Number.isFinite(g.lat) && Number.isFinite(g.lng); }
-function loadBasemap(){
-  if(!basemapPromise){
-    basemapPromise=fetch('maps/southern-africa.json').then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
-    basemapPromise.catch(()=>{ basemapPromise=null; }); // try again next time
+function loadBasemap(regionId){
+  if(!basemapPromises[regionId]){
+    basemapPromises[regionId]=fetchJson(regionInfo(regionId).basemap);
+    basemapPromises[regionId].catch(()=>{ delete basemapPromises[regionId]; }); // try again next time
   }
-  return basemapPromise;
+  return basemapPromises[regionId];
 }
+// Known regions with something to show on the map, in the usual order.
+function mapRegions(all){ return REGIONS.filter(r=>all.some(g=>g.region===r.id && hasLocation(g))); }
+function showOnMap(regionId){ dexMap.fitBounds(regionInfo(regionId).bounds,{animate:false}); }
 function dexMapHtml(all){
   const missing=all.filter(g=>!hasLocation(g)).length;
-  return `<div id="dex-map" class="dex-map"></div>
+  const regions=mapRegions(all);
+  const jump=regions.length>1 ? `<div class="map-jump">${regions.map(r=>`<button class="btn secondary" onclick="showOnMap('${r.id}')">${r.name}</button>`).join('')}</div>` : '';
+  return `${jump}<div id="dex-map" class="dex-map"></div>
     <small class="note" id="dex-map-note">${missing?`${missing} sighting${missing===1?' has':'s have'} no location, so ${missing===1?'it is':'they are'} not on the map.`:''}</small>
     <div id="dex-map-picked"></div>`;
 }
 function initDexMap(all){
   const located=all.filter(hasLocation);
   const map=dexMap=L.map('dex-map',{zoomSnap:.25, minZoom:3, maxZoom:11, attributionControl:false});
-  if(dexMapCamera) map.setView(dexMapCamera.center, dexMapCamera.zoom, {animate:false});
-  else map.fitBounds(DEX_MAP_START,{animate:false});
-  map.on('moveend', ()=>{ dexMapCamera={center:map.getCenter(), zoom:map.getZoom()}; });
+  // Start at the open region, else where the last sighting was. Going back to
+  // the map keeps the position, unless another region was opened in between.
+  const newest=located.find(g=>regionInfo(g.region));
+  const start=region || (newest ? newest.region : FIRST_REGION);
+  if(dexMapCamera && dexMapCamera.region===region) map.setView(dexMapCamera.center, dexMapCamera.zoom, {animate:false});
+  else map.fitBounds(regionInfo(start).bounds,{animate:false});
+  map.on('moveend', ()=>{ dexMapCamera={center:map.getCenter(), zoom:map.getZoom(), region}; });
 
   const dots=new Map();
   for(const g of located){
@@ -754,13 +899,15 @@ function initDexMap(all){
   });
   showPicked();
 
-  loadBasemap().then(base=>{ if(dexMap===map) drawBasemap(map, base); }).catch(()=>{
-    const note=document.getElementById('dex-map-note');
-    if(dexMap===map && note) note.textContent='The background map could not be loaded. Open the app once with signal to store it. '+note.textContent;
-  });
+  map.createPane('basemap').style.zIndex=250; // below the dots
+  for(const id of new Set([start, ...mapRegions(all).map(r=>r.id)])){
+    loadBasemap(id).then(base=>{ if(dexMap===map) drawBasemap(map, base); }).catch(()=>{
+      const note=document.getElementById('dex-map-note');
+      if(dexMap===map && note) note.textContent=`The background map of ${regionName(id)} could not be loaded. Open that region once with signal to store it. `+note.textContent;
+    });
+  }
 }
 function drawBasemap(map, base){
-  map.createPane('basemap').style.zIndex=250; // below the dots
   const renderer=L.canvas({pane:'basemap', padding:.5});
   const add=(type, coordinates, style)=>L.geoJSON({type, coordinates},{pane:'basemap', renderer, interactive:false, style}).addTo(map);
   add('MultiPolygon', base.land, {stroke:false, fillColor:'#263a25', fillOpacity:1});
@@ -796,9 +943,14 @@ function renderSettings(){
     <h2>Settings</h2>
 
     <h2>Offline access</h2>
-    <p class="blurb">The guide's text, thumbnails and distribution maps are already available offline after your first visit. Full-size photos are cached automatically as you view each species, or you can fetch them all now — handy before heading out of signal range.</p>
-    <button class="btn secondary" id="download-all-btn" onclick="downloadAllPhotos()">Download all photos for offline (~17MB)</button>
-    <p><small class="note" id="offline-status"></small></p>
+    <p class="blurb">A region's text, thumbnails and distribution maps are saved for offline use when you first open it. Full-size photos are saved as you view each species, or you can fetch them all now, handy before heading out of signal range.</p>
+    <button class="btn secondary" data-download onclick="downloadPhotos(this)">Download all (${formatSize(allDownloadBytes)})</button>
+    ${REGIONS.map(r=>`<div class="offline-region">
+      <div class="n">${r.name}</div>
+      <small class="note" id="offline-${r.id}"></small>
+      <button class="btn secondary" data-download onclick="downloadPhotos(this,'${r.id}')">Download ${r.name} (${formatSize(r.download_bytes)})</button>
+      <button class="back" id="remove-${r.id}" onclick="removeDownload('${r.id}')" hidden>Remove download</button>
+    </div>`).join('')}
 
     <h2>Backup</h2>
     <p class="blurb">Your sightings are stored on this device. Export a backup regularly, and to move to a new phone.</p>
@@ -806,33 +958,78 @@ function renderSettings(){
     <label>Import a backup</label>
     <input type="file" accept="application/json" id="imp" onchange="importData(event)">
     <button class="btn ghost" onclick="wipe()" style="margin-top:24px;color:var(--danger)">Erase all sightings</button>
-    <p><small class="note">Prototype v0.1 — ${SPECIES.length} sample species. Photos are stored in the browser, so keep backups.</small></p>`;
+    <p><small class="note">Prototype v0.1 — ${SPECIES.length} species. Photos are stored in the browser, so keep backups.</small></p>`;
   showOfflineStatus().catch(()=>{});
 }
 function showSettings(){ go('settings'); }
 
-const IMAGE_CACHE='wildlog-images'; // same name as in sw.js
-function allImageUrls(){
-  const urls=new Set();
-  for(const s of SPECIES){
-    const imgs=s.images||{};
-    for(const role of ['primary','secondary','spoor','droppings','thumb','map']){
-      if(imgs[role] && imgs[role].file) urls.add(new URL(imgs[role].file, document.baseURI).href);
-    }
-  }
-  return [...urls];
+const IMAGE_CACHE='wildlog-images'; // same names as in sw.js
+const STATE_CACHE='wildlog-state';
+const OPENED_REGIONS_URL=new URL('/wildlog-opened-regions', location.origin).href;
+
+// Which regions have been opened (or downloaded). The service worker reads this
+// to know whose thumbnails and maps to save. Changes are queued, one at a time.
+let openedRegions=null;
+let openedQueue='caches' in window ? (async()=>{
+  const saved=await caches.match(OPENED_REGIONS_URL,{cacheName:STATE_CACHE});
+  // No list yet: any saved pictures are from before there were regions.
+  openedRegions=new Set(saved ? await saved.json()
+    : (await (await caches.open(IMAGE_CACHE)).keys()).length ? [FIRST_REGION] : []);
+})().catch(()=>{ openedRegions=new Set(); }) : Promise.resolve();
+function changeOpenedRegions(change){
+  if(!('caches' in window)) return Promise.resolve();
+  return openedQueue=openedQueue.then(async()=>{
+    change(openedRegions);
+    await (await caches.open(STATE_CACHE)).put(OPENED_REGIONS_URL, new Response(JSON.stringify([...openedRegions])));
+  }).catch(e=>console.warn('Could not store the opened regions', e));
 }
-async function missingImageUrls(){
-  const cache=await caches.open(IMAGE_CACHE);
-  const have=new Set((await cache.keys()).map(r=>r.url));
-  return allImageUrls().filter(u=>!have.has(u));
+function noteRegionOpened(id){
+  localStorage.setItem(LAST_REGION_KEY, id);
+  if(openedRegions && openedRegions.has(id)) return;
+  changeOpenedRegions(set=>set.add(id)).then(fillSmallImages);
+}
+// Ask the service worker to save missing thumbnails and maps of opened regions.
+function fillSmallImages(){
+  if('serviceWorker' in navigator) navigator.serviceWorker.ready.then(reg=>reg.active.postMessage('fill-images'));
+}
+
+function formatSize(bytes){ const mb=bytes/1e6; return (mb<10 ? mb.toFixed(1) : Math.round(mb))+' MB'; }
+
+function imageUrls(regionId){
+  const files=new Set([regionInfo(regionId).basemap]);
+  for(const s of speciesIn(regionId)){
+    for(const img of [...Object.values(s.images), s.regions[regionId].map]) if(img && img.file) files.add(img.file);
+  }
+  return [...files].map(f=>new URL(f, document.baseURI).href);
+}
+async function savedImageUrls(){
+  return new Set((await (await caches.open(IMAGE_CACHE)).keys()).map(r=>r.url));
 }
 async function showOfflineStatus(){
   if(!('caches' in window)) return;
-  const total=allImageUrls().length;
-  const missing=(await missingImageUrls()).length;
-  const el=document.getElementById('offline-status');
-  if(el) el.textContent = missing ? `${total-missing} of ${total} pictures saved on this device.` : `All ${total} pictures are saved on this device.`;
+  const have=await savedImageUrls();
+  await openedQueue;
+  for(const r of REGIONS){
+    const el=document.getElementById('offline-'+r.id);
+    if(!el) return;
+    const urls=imageUrls(r.id), saved=urls.filter(u=>have.has(u)).length;
+    el.textContent = saved===urls.length ? `All ${saved} pictures are saved on this device.`
+      : openedRegions.has(r.id) ? `${saved} of ${urls.length} pictures saved on this device.` : 'Not on this device yet.';
+    document.getElementById('remove-'+r.id).hidden=!openedRegions.has(r.id) || !saved;
+  }
+}
+async function removeDownload(id){
+  if(!confirm(`Remove the saved pictures of ${regionName(id)} from this device? Your sightings are kept.`)) return;
+  try{
+    if(region===id) region=null;
+    await changeOpenedRegions(set=>set.delete(id));
+    // keep pictures that another region on this device also uses
+    const keep=new Set(REGIONS.filter(r=>openedRegions.has(r.id)).flatMap(r=>imageUrls(r.id)));
+    const cache=await caches.open(IMAGE_CACHE);
+    await Promise.all(imageUrls(id).filter(u=>!keep.has(u)).map(u=>cache.delete(u)));
+    toast(`Removed. Your sightings are still here.`);
+  }catch(e){ toast('Could not remove the pictures'); }
+  showOfflineStatus().catch(()=>{});
 }
 async function saveImage(cache, url){
   for(let attempt=0; attempt<3; attempt++){
@@ -845,17 +1042,19 @@ async function saveImage(cache, url){
   }
   return false;
 }
-async function downloadAllPhotos(){
-  const btn=document.getElementById('download-all-btn');
+async function downloadPhotos(btn, regionId){
   if(!('caches' in window)){ toast('Offline caching not supported in this browser'); return; }
+  const ids=regionId ? [regionId] : REGIONS.map(r=>r.id);
+  const buttons=document.querySelectorAll('[data-download]');
   const idleLabel=btn.textContent;
-  btn.disabled=true;
+  buttons.forEach(b=>{ b.disabled=true; });
   let failed=0;
   try{
     // Ask the browser not to clear saved pictures when the device runs low on space.
     if(navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(()=>{});
-    const cache=await caches.open(IMAGE_CACHE);
-    const list=await missingImageUrls();
+    await changeOpenedRegions(set=>ids.forEach(id=>set.add(id)));
+    const cache=await caches.open(IMAGE_CACHE), have=await savedImageUrls();
+    const list=[...new Set(ids.flatMap(imageUrls))].filter(u=>!have.has(u));
     let done=0, next=0;
     const label=()=>{ btn.textContent=`Downloading… ${done}/${list.length}`; };
     label();
@@ -866,16 +1065,16 @@ async function downloadAllPhotos(){
       }
     };
     await Promise.all(Array.from({length:6}, worker));
-    toast(failed ? `${failed} pictures did not download. Tap the button to try again.` : 'All photos are now available offline');
+    toast(failed ? `${failed} pictures did not download. Tap the button to try again.` : `${regionId?regionName(regionId):'Everything'} is now available offline`);
   } catch(e){
     toast('Could not save pictures on this device');
   }
-  btn.disabled=false;
+  buttons.forEach(b=>{ b.disabled=false; });
   btn.textContent=idleLabel;
   showOfflineStatus().catch(()=>{});
 }
 function exportData(){
-  const blob=new Blob([JSON.stringify({app:'wildlog',v:1,exported:Date.now(),sightings:loadSightings()},null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({app:'wildlog',v:1,exported:Date.now(),sightings:loadSightings().map(withRegion)},null,2)],{type:'application/json'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
   a.download='wildlog-backup-'+new Date().toISOString().slice(0,10)+'.json'; a.click();
 }
@@ -885,7 +1084,7 @@ function importData(e){
   r.onload=()=>{ try{
     const d=JSON.parse(r.result); if(!Array.isArray(d.sightings)) throw 0;
     const cur=loadSightings(); const ids=new Set(cur.map(s=>s.id));
-    let added=0; for(const s of d.sightings){ if(!ids.has(s.id)){ cur.push(s); added++; } }
+    let added=0; for(const s of d.sightings){ if(!ids.has(s.id)){ cur.push(withRegion(s)); added++; } }
     saveSightings(cur); toast('Imported '+added+' sightings'); go('dex');
   }catch(err){ alert('Could not read that backup file.'); } };
   r.readAsText(f);
@@ -899,7 +1098,7 @@ function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg
 
 app.innerHTML='<p class="empty">Loading species guide…</p>';
 loadSpeciesData().then(render).catch(err=>{
-  app.innerHTML=`<div class="empty">Couldn't load species.json.<br>
+  app.innerHTML=`<div class="empty">Couldn't load the species guide.<br>
     <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/</small></div>`;
 });
 
@@ -907,7 +1106,7 @@ if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
     navigator.serviceWorker.register('sw.js', {scope:'./'}).catch(e=>console.warn('Service worker registration failed', e));
     // Fetch any thumbnails or maps that failed to download on an earlier visit.
-    navigator.serviceWorker.ready.then(reg=>reg.active.postMessage('fill-images'));
+    changeOpenedRegions(()=>{}).then(fillSmallImages);
   });
 }
 </script>

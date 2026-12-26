@@ -1,0 +1,132 @@
+{
+  "download_bytes": 21160084,
+  "regions": [
+    {
+      "id": "southern-africa",
+      "name": "Southern Africa",
+      "basemap": "maps/southern-africa.json",
+      "bounds": [
+        [
+          -35.2,
+          11.5
+        ],
+        [
+          -8.5,
+          41
+        ]
+      ],
+      "example": [
+        -25.746,
+        28.188
+      ],
+      "subcategories": {
+        "mammals": [
+          "Cats",
+          "Canids & hyenas",
+          "Other carnivores",
+          "Pangolins",
+          "Elephants & hyraxes",
+          "Rhinos & horses",
+          "Antelope & other ungulates",
+          "Pigs & hippos",
+          "Primates",
+          "Rodents & small mammals",
+          "Bats & shrews",
+          "Whales, dolphins & seals",
+          "Other"
+        ],
+        "birds": [
+          "Raptors",
+          "Owls & nightjars",
+          "Gamebirds",
+          "Waterfowl",
+          "Waders",
+          "Herons, storks & ibises",
+          "Bustards & secretary bird",
+          "Kingfishers, bee-eaters & rollers",
+          "Hornbills, hoopoes & woodpeckers",
+          "Pigeons, parrots & cuckoos",
+          "Larks & pipits",
+          "Other large/medium passerines",
+          "Weavers, bishops & finches",
+          "Sunbirds & other small passerines",
+          "Other"
+        ]
+      },
+      "download_bytes": 19945269
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "basemap": "maps/india.json",
+      "bounds": [
+        [
+          6.5,
+          68
+        ],
+        [
+          36,
+          97.5
+        ]
+      ],
+      "example": [
+        21.17,
+        79.65
+      ],
+      "subcategories": {
+        "mammals": [
+          "Cats",
+          "Canids & hyenas",
+          "Bears",
+          "Other carnivores",
+          "Pangolins",
+          "Elephants",
+          "Rhinos & wild asses",
+          "Antelope, wild cattle & goats",
+          "Deer",
+          "Pigs",
+          "Primates",
+          "Rodents & small mammals",
+          "Bats & shrews",
+          "Dolphins & dugong"
+        ],
+        "birds": [
+          "Raptors",
+          "Owls & nightjars",
+          "Gamebirds",
+          "Waterfowl",
+          "Waders",
+          "Gulls & terns",
+          "Herons, storks & ibises",
+          "Bustards",
+          "Kingfishers, bee-eaters & rollers",
+          "Hornbills, hoopoes & woodpeckers",
+          "Pigeons, parrots & cuckoos",
+          "Larks, pipits & wagtails",
+          "Flycatchers & chats",
+          "Babblers & laughingthrushes",
+          "Other large/medium passerines",
+          "Weavers, sparrows & munias",
+          "Sunbirds & other small passerines",
+          "Other"
+        ],
+        "reptiles": [
+          "Vipers, cobras & kraits",
+          "Other snakes",
+          "Crocodiles & gharials",
+          "Turtles & tortoises",
+          "Geckos",
+          "Other lizards"
+        ],
+        "amphibians": [
+          "Toads",
+          "Tree & bush frogs",
+          "Narrow-mouthed frogs",
+          "Other frogs",
+          "Newts & caecilians"
+        ]
+      },
+      "download_bytes": 1558506
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Animals of Southern Africa",
-  "short_name": "SA Animals",
-  "description": "Offline field guide and sighting logbook for Southern African birds and mammals.",
+  "name": "Animals of the World",
+  "short_name": "World Animals",
+  "description": "Offline field guide and sighting logbook for wildlife, region by region.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
@@ -9,8 +9,8 @@
   "background_color": "#0f1a12",
   "theme_color": "#1f3d2b",
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "icons/globe-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/globe-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/globe-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

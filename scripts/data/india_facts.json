@@ -1,0 +1,88 @@
+{
+  "_comment": "Researched texts for the India species, keyed by the exact scientific_name in species_india.csv; a species is only built once it is in here. Written in our own words after reading the page in 'source' (never copied). New species: description, source, and optionally venomous ('dangerous' or 'mild'), wiki_title (when Wikipedia spells the name differently), photo (a Commons file name, when the Wikipedia lead image won't do), photo_sex, second_photo_sex, skip_photos (signs rejected by eye), inat_name (when iNaturalist uses another name). Species that already have an entry from another region keep its description; 'note' adds what is different in India. map_bounds [west, south, east, north] drops zoo animals and mistakes outside the known range.",
+
+  "Panthera pardus": {
+    "note": "In India the leopard lives in most forested country, including the Western Ghats, the central Indian hills and the Himalayan foothills. Where tigers are common it keeps out of their way.",
+    "source": "https://en.wikipedia.org/wiki/Leopard"
+  },
+  "Panthera leo": {
+    "note": "India's only wild lions live in and around Gir National Park in Gujarat. Males there have a thinner mane than African lions, so the ears usually show, and they tend to live apart from the females instead of in one large pride.",
+    "source": "https://en.wikipedia.org/wiki/Lion",
+    "map_bounds": [68, 20.3, 73, 23.5]
+  },
+  "Elanus caeruleus": {
+    "source": "https://en.wikipedia.org/wiki/Black-winged_kite"
+  },
+  "Spilopelia senegalensis": {
+    "source": "https://en.wikipedia.org/wiki/Laughing_dove"
+  },
+  "Panthera tigris": {
+    "description": "India's largest cat and impossible to mistake: an orange coat with black, mostly upright stripes, and white on the belly, cheeks and above the eyes. The tail is ringed and about half as long as the body. Lives alone and is usually seen at first or last light, on a forest track or cooling off in water, which it enters readily. Its roar carries far, but alarm calls of deer and monkeys are often the first hint that one is near. Head and body 1.4-2.8m, plus a tail of up to 1.1m.",
+    "source": "https://en.wikipedia.org/wiki/Tiger"
+  },
+  "Elephas maximus": {
+    "description": "Smaller-eared than its African relatives, with two domes on the forehead and a rounded or level back, so the top of the head is its highest point. The grey skin often fades to freckled pink on the trunk and ears, and the trunk ends in a single finger. Only males carry large tusks, and some have none. Family herds feed for much of the day in forest and tall grass, and drink daily. Bulls stand about 2.75m at the shoulder, cows about 2.4m.",
+    "source": "https://en.wikipedia.org/wiki/Asian_elephant"
+  },
+  "Manis crassicaudata": {
+    "description": "Looks like a walking pine cone: large, overlapping, earth-coloured scales cover everything except the belly and inner legs. The head is small and pointed, the tail thick, and the front claws very long for tearing open termite mounds. Comes out at night, alone and unhurried, and spends the day in a burrow; when frightened it rolls into a ball. Freshly dug holes at mounds are a likelier find than the animal itself. About 84-122cm including the tail.",
+    "source": "https://en.wikipedia.org/wiki/Indian_pangolin"
+  },
+  "Dugong dugon": {
+    "description": "A heavy, smooth, grey-brown sea mammal that grazes seagrass in shallow, sheltered water. Told from a dolphin by its blunt, downturned snout, the lack of a back fin, and its slow roll at the surface to breathe; the tail is forked like a dolphin's. Algae can give the back a greenish tinge. Fewer than 250 are thought to remain in Indian waters, including the Gulf of Kutch and the Gulf of Mannar. Usually up to 3m long.",
+    "source": "https://en.wikipedia.org/wiki/Dugong"
+  },
+  "Bos gaurus": {
+    "description": "A huge, muscular wild ox with a high ridge along the shoulders and pale stockings on all four legs. Bulls are nearly black, cows and young animals browner, and both carry upcurved, yellowish horns with black tips below a pale, bulging forehead. Grazes and browses in small herds in hilly forest, often at night where people are about. When uneasy it gives a whistling snort. Bulls stand about 1.9m at the shoulder; give them plenty of room.",
+    "source": "https://en.wikipedia.org/wiki/Gaur"
+  },
+  "Pavo cristatus": {
+    "description": "The cock is unmistakable: glossy blue neck, a fan-shaped crest and a very long train of eyespots, which he raises and shivers in display. The hen is brown with a white face, a green sheen on the lower neck and no train. Small groups feed on the ground in open forest, farmland and villages, and fly up into tall trees at dusk to sleep. The loud, wailing \"may-awe\" is heard most before and during the rains. Cocks measure 1-1.2m, or over 2m with a full train.",
+    "source": "https://en.wikipedia.org/wiki/Indian_peafowl",
+    "photo_sex": "male", "second_photo_sex": "female"
+  },
+  "Ardeotis nigriceps": {
+    "description": "A very tall, heavy ground bird of open grassland, about a metre high, with a sandy-brown back, a pale head and neck, and a neat black cap. The male has a black band across the breast, which is broken or missing in the smaller female. Walks slowly and stays wary at a distance. Displaying males puff out a throat pouch and give a deep boom that carries hundreds of metres. Critically endangered: as few as 150 were thought to be left in 2018.",
+    "source": "https://en.wikipedia.org/wiki/Great_Indian_bustard"
+  },
+  "Coracias benghalensis": {
+    "description": "Looks dull brown and pinkish while perched on a roadside wire, then flashes bands of bright and dark blue across the wings and tail as it takes off. Big-headed and short-necked, with a stout bill, and usually alone or in a pair. Drops to the ground to grab beetles and other insects. In the breeding season it tumbles and rolls through the air with harsh, repeated calls. Common in farmland and open scrub. 30-34cm long.",
+    "source": "https://en.wikipedia.org/wiki/Indian_roller"
+  },
+  "Naja naja": {
+    "description": "A thick-bodied snake best known for the wide hood it spreads when threatened, often with a pale spectacle-shaped mark on the back of it. Colour varies from yellowish or brown to almost black, usually with dark bands across the throat. Found in farmland, forest and even towns, sheltering in termite mounds, embankments and rock piles, often near water. Highly venomous and one of the snakes behind most serious bites in India: keep well back. Usually 1-1.5m long.",
+    "source": "https://en.wikipedia.org/wiki/Indian_cobra",
+    "venomous": "dangerous"
+  },
+  "Daboia russelii": {
+    "description": "A stout, rough-looking viper with a flat, triangular head and three rows of large dark brown spots, each ringed with black and edged in white or yellow, running down a tan or brown back. Mostly active at night in grassy, bushy country and farmland, where it lies still and is easily stepped on. When disturbed it coils and hisses extremely loudly. Highly venomous and one of the snakes behind most serious bites in India: keep well back. About 1.2m long on average.",
+    "source": "https://en.wikipedia.org/wiki/Russell%27s_viper",
+    "venomous": "dangerous"
+  },
+  "Ahaetulla oxyrhynca": {
+    "description": "A pencil-thin, bright grass-green snake with a long, sharply pointed snout and a thin white line along each side of the belly. Its large eyes have sideways pupils, a good mark of a vine snake. Active by day in bushes, hedges and trees, where it sways and holds still like a twig while hunting lizards and frogs. Lives in the drier lowlands of the peninsula, including villages and parks. Mildly venomous: a bite can cause pain, swelling and numbness for a few days. Can pass 1.5m in length.",
+    "source": "https://en.wikipedia.org/wiki/Ahaetulla_oxyrhyncha",
+    "wiki_title": "Ahaetulla oxyrhyncha",
+    "venomous": "mild"
+  },
+  "Gavialis gangeticus": {
+    "description": "A very long, slim crocodilian told at once by its extremely narrow snout, lined with more than a hundred fine, interlocking teeth for catching fish. Grown males carry a round knob on the tip of the nose, through which they make a hiss that can be heard some way off. Hardly ever leaves the water except to bask or nest on sandbanks of large northern rivers such as the Chambal. Critically endangered. Females reach 2.6-4.5m, males 3-6m.",
+    "source": "https://en.wikipedia.org/wiki/Gharial"
+  },
+  "Geochelone elegans": {
+    "description": "A small, high-domed tortoise whose black shell is covered in stars: on each plate, thin yellow lines spread out from a yellow centre, and the plates are often raised into humps. In dry grass the pattern breaks up its outline surprisingly well. Lives in dry scrub, grassland and thorny country. Heavily poached for the pet trade, so be careful about sharing exact locations. Up to about 25cm long.",
+    "source": "https://en.wikipedia.org/wiki/Indian_star_tortoise"
+  },
+  "Nasikabatrachus sahyadrensis": {
+    "description": "A swollen-looking, dark purple-grey frog with a tiny head, a pointed pig-like snout and short, sturdy limbs. Found only in the Western Ghats, where it lives underground and eats termites; it comes up for roughly two weeks a year to breed as the monsoon breaks. Listen then beside temporary streams for a drawn-out, harsh, chicken-like cluck, which males give from under a thin layer of soil. About 7cm long, with males far smaller than females.",
+    "source": "https://en.wikipedia.org/wiki/Purple_frog"
+  },
+  "Rhacophorus malabaricus": {
+    "description": "A large, slender tree frog, plain bright green above and pale yellow below, with big orange-red webs between its fingers and toes. It spreads these to glide between trees, covering up to about 12m in a leap. By day it sits tight on leaves; in the rains look for it at night on plants over pools and streams in the Western Ghats, in forest as well as plantations. The similar false Malabar gliding frog has black marbling on its back. Up to about 10cm long.",
+    "source": "https://en.wikipedia.org/wiki/Malabar_gliding_frog"
+  },
+  "Hoplobatrachus tigerinus": {
+    "description": "One of India's biggest frogs, olive-green or brown with dark blotches and often a thin yellow line down the middle of the back. In the breeding season males turn bright yellow and blow up two vivid blue sacs beside the throat, a startling sight in flooded fields after the first heavy rain. Lives in and around paddies, ponds and ditches. Toes are fully webbed, fingers not webbed at all. Up to 17cm long.",
+    "source": "https://en.wikipedia.org/wiki/Hoplobatrachus_tigerinus"
+  }
+}

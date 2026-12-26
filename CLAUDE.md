@@ -1,37 +1,56 @@
-# Animals of Southern Africa
+# Animals of the World
 
 A wildlife sighting logbook — a Progressive Web App (PWA) for identifying and
-recording wildlife and plants of Southern Africa. Think "field guide + personal
+recording wildlife, region by region (Southern Africa, and India as a trial). Think "field guide + personal
 Pokédex." Built to work fully offline in the bush and to be shared with friends.
 
 ## What it does
-- **Guide**: browse by category → subcategory → species. Each species page shows
+- **Regions**: the start screen lists the regions; tapping one opens its guide.
+  No toggle or switch between regions, just a back link.
+- **Guide**: browse the open region by category → subcategory → species. Each species page shows
   photo(s) with credits, an original "how to recognise it in the wild" description,
   a distribution map, and (where available) spoor and droppings.
-- **Log a sighting**: pick a species (dropdown or search), set the location via
+- **Log a sighting**: pick a region (defaults to the open one) and a species (dropdown or search), set the location via
   current GPS / pick-on-map / manual lat-long, set date & time, add notes, and
   attach a photo from the camera roll (or camera).
 - **Edit/delete** existing sightings.
-- **My Sightings**: a Pokédex of species seen, with three views: Chronological (full
-  log), By Category (species seen, with counts) and Map View (a dot per sighting on an
+- **My Sightings**: a Pokédex of species seen, with four views: Chronological (full
+  log), By Category (species seen, with counts), By Region and Map View (a dot per sighting on an
   offline map).
-- **Search**: in the guide and on the log screen.
+- **Search**: in the guide and on the log screen, within the open/chosen region.
 - **Backup**: JSON export/import in Settings.
-- **Offline**: service worker caches the app, data, thumbnails and maps; a
-  "Download everything for offline" button pre-fetches all full images.
+- **Offline**: service worker caches the app and data, plus the thumbnails and maps
+  of regions the user has opened. Settings has "Download all" and a download (with
+  its size) and remove button per region. Unopened regions are never downloaded by
+  themselves; removing a download never touches sightings.
 
 ## Architecture
 - `index.html` — the whole app (single file, inline CSS/JS). (Originally wildlog.html.)
-- `species.json` — all species data (names, category, subcategory, image filenames,
-  credits, description), loaded by the app.
-- `images/` — bundled, resized images (photos, thumbnails, distribution maps).
-- `scripts/build_species.py` — pipeline that reads species.csv and builds
-  species.json + images from Wikimedia Commons (main photos) and GBIF
-  (taxonomy, distribution maps, other photos).
-- `maps/southern-africa.json` — offline vector basemap for Map View, built from
+- `regions.json` — the regions: name, subcategory order, map bounds, offline basemap,
+  download size (written by the build scripts). Adding a region also needs
+  `icons/header-<region>.png` (listed in `sw.js`).
+- `species.json` — all species, **one entry per species** however many regions it
+  lives in. `regions` in the entry holds what differs per region: subcategory, map,
+  and sometimes a local common name or an extra note. Species are matched at species
+  level (some names include a subspecies). **Never change an existing `id`**: stored
+  sightings and backups refer to it.
+- `images/` — bundled, resized images (photos, thumbnails, distribution maps:
+  `map.png` for Southern Africa, `map-<region>.png` for others).
+- `scripts/build_species.py` — Southern Africa: reads species.csv, builds from
+  Wikimedia Commons (main photos) and GBIF (taxonomy, maps, other photos).
+- `scripts/build_region.py` — other regions: reads e.g. species_india.csv and
+  `scripts/data/india_facts.json` (researched texts with their source URL and
+  `venomous` flag; a species is only built once it is in there). `--texts`, `--maps`
+  and `--sizes` redo just that part. Maps are marked `approximate` when iNaturalist
+  hides the exact locations of most records.
+- `maps/<region>.json` — offline vector basemaps for Map View, built from
   Natural Earth (public domain) by `scripts/build_basemap.py`.
-- User sightings live in the browser (localStorage/IndexedDB) on each device —
-  NOT in the repo.
+- `sw.js` — bump `CACHE_VERSION` when the app, species.json or regions.json changes.
+  Saved pictures and maps are never re-fetched: a replaced one needs a new filename.
+- User sightings live in the browser (localStorage, key `wildlog_sightings_v1`) on
+  each device — NOT in the repo. Every sighting stores its `region`; ones without
+  (older versions, old backups) are Southern Africa. Keep the storage keys and cache
+  names as they are, and never drop a sighting with an unknown species id or region.
 
 ## Hard rules
 - **Data sources**: main species photos from **Wikimedia Commons** (the lead image
@@ -39,13 +58,15 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   GBIF photos are only a fallback or an extra photo. Distribution and taxonomy
   from **GBIF** (open data). Use openly licensed images only, keep each image's
   licence + attribution and show a credit line.
-- **Descriptions are original** — never copy text from any source.
+- **Descriptions are original** — never copy text from any source. Look up the facts
+  first and store the source URL. Mark venomous species clearly.
 - **Never** use any content from the original "Wildlife V2" app.
 - Offline-first: everything the field user needs must work with no signal (maps for
   *picking* a location are the one online-only feature).
-- Paths must be **relative** (hosted from a GitHub Pages sub-path).
-- No emojis in the UI. Dark-green theme; logo is the African continent in sand on
-  dark green.
+- Paths must be **relative** (hosted from a GitHub Pages sub-path), and nothing may
+  depend on the repo name: it will be renamed to "animals-of-the-world".
+- No emojis in the UI. Dark-green theme; sand on dark green icons: a globe for the
+  app and region screen, Africa inside Southern Africa, India inside India.
 - Do not commit secrets (relevant once a backend is added — use host env vars).
 
 ## Hosting
@@ -53,8 +74,10 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 - Workflow: change → commit → `git push` → live site updates automatically.
 
 ## Scope & roadmap
-- Current dataset: **birds and mammals** (~350 species). Reptiles, insects and
+- Southern Africa: **birds and mammals** (370 species). Reptiles, insects and
   plants to be added later by expanding `species.csv` and re-running the build.
+- India: a **trial of 20 species** in four classes. The other species in
+  `species_india.csv` (593 in total) are built only after Boaz approves the trial.
 - **Next major feature**: friends following each other — a social "feed" tab to the
   right of My Sightings, showing friends' recent sightings. This needs a backend
   (accounts + database + sync), e.g. Supabase or Firebase. It changes the app from
