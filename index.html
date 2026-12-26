@@ -634,6 +634,7 @@ function renderSettings(){
     <h2>Offline access</h2>
     <p class="blurb">The guide's text, thumbnails and distribution maps are already available offline after your first visit. Full-size photos are cached automatically as you view each species, or you can fetch them all now — handy before heading out of signal range.</p>
     <button class="btn secondary" id="download-all-btn" onclick="downloadAllPhotos()">Download all photos for offline (~17MB)</button>
+    <p><small class="note" id="offline-status"></small></p>
 
     <h2>Backup</h2>
     <p class="blurb">Your sightings are stored on this device. Export a backup regularly, and to move to a new phone.</p>
@@ -642,37 +643,72 @@ function renderSettings(){
     <input type="file" accept="application/json" id="imp" onchange="importData(event)">
     <button class="btn ghost" onclick="wipe()" style="margin-top:24px;color:var(--danger)">Erase all sightings</button>
     <p><small class="note">Prototype v0.1 — ${SPECIES.length} sample species. Photos are stored in the browser, so keep backups.</small></p>`;
+  showOfflineStatus().catch(()=>{});
 }
 function showSettings(){ go('settings'); }
 
-async function downloadAllPhotos(){
-  const btn=document.getElementById('download-all-btn');
-  if(!('caches' in window)){ toast('Offline caching not supported in this browser'); return; }
+const IMAGE_CACHE='wildlog-images'; // same name as in sw.js
+function allImageUrls(){
   const urls=new Set();
   for(const s of SPECIES){
     const imgs=s.images||{};
     for(const role of ['primary','secondary','spoor','droppings','thumb','map']){
-      if(imgs[role] && imgs[role].file) urls.add(imgs[role].file);
+      if(imgs[role] && imgs[role].file) urls.add(new URL(imgs[role].file, document.baseURI).href);
     }
   }
-  const list=[...urls];
-  let done=0;
+  return [...urls];
+}
+async function missingImageUrls(){
+  const cache=await caches.open(IMAGE_CACHE);
+  const have=new Set((await cache.keys()).map(r=>r.url));
+  return allImageUrls().filter(u=>!have.has(u));
+}
+async function showOfflineStatus(){
+  if(!('caches' in window)) return;
+  const total=allImageUrls().length;
+  const missing=(await missingImageUrls()).length;
+  const el=document.getElementById('offline-status');
+  if(el) el.textContent = missing ? `${total-missing} of ${total} pictures saved on this device.` : `All ${total} pictures are saved on this device.`;
+}
+async function saveImage(cache, url){
+  for(let attempt=0; attempt<3; attempt++){
+    if(attempt) await new Promise(r=>setTimeout(r, 500*attempt));
+    try{
+      const res=await fetch(url);
+      if(res.ok){ await cache.put(url, res); return true; }
+      if(res.body) await res.body.cancel(); // an unread response would hold up the next app update
+    } catch(e){ /* flaky signal or storage full: retry, then report it as missing */ }
+  }
+  return false;
+}
+async function downloadAllPhotos(){
+  const btn=document.getElementById('download-all-btn');
+  if(!('caches' in window)){ toast('Offline caching not supported in this browser'); return; }
+  const idleLabel=btn.textContent;
   btn.disabled=true;
-  const label=()=>{ btn.textContent=`Downloading… ${done}/${list.length}`; };
-  label();
-  const CONCURRENCY=6;
-  let next=0;
-  async function worker(){
-    while(next<list.length){
-      const url=list[next++];
-      try{ await fetch(url); } catch(e){ /* keep going, offline or a flaky request shouldn't stop the rest */ }
-      done++; label();
-    }
+  let failed=0;
+  try{
+    // Ask the browser not to clear saved pictures when the device runs low on space.
+    if(navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(()=>{});
+    const cache=await caches.open(IMAGE_CACHE);
+    const list=await missingImageUrls();
+    let done=0, next=0;
+    const label=()=>{ btn.textContent=`Downloading… ${done}/${list.length}`; };
+    label();
+    const worker=async()=>{
+      while(next<list.length){
+        if(!await saveImage(cache, list[next++])) failed++;
+        done++; label();
+      }
+    };
+    await Promise.all(Array.from({length:6}, worker));
+    toast(failed ? `${failed} pictures did not download. Tap the button to try again.` : 'All photos are now available offline');
+  } catch(e){
+    toast('Could not save pictures on this device');
   }
-  await Promise.all(Array.from({length:CONCURRENCY}, worker));
   btn.disabled=false;
-  btn.textContent='Download all photos for offline (~17MB)';
-  toast('All photos are now available offline');
+  btn.textContent=idleLabel;
+  showOfflineStatus().catch(()=>{});
 }
 function exportData(){
   const blob=new Blob([JSON.stringify({app:'wildlog',v:1,exported:Date.now(),sightings:loadSightings()},null,2)],{type:'application/json'});
@@ -706,6 +742,8 @@ loadSpeciesData().then(render).catch(err=>{
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
     navigator.serviceWorker.register('sw.js', {scope:'./'}).catch(e=>console.warn('Service worker registration failed', e));
+    // Fetch any thumbnails or maps that failed to download on an earlier visit.
+    navigator.serviceWorker.ready.then(reg=>reg.active.postMessage('fill-images'));
   });
 }
 </script>

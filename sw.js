@@ -1,21 +1,23 @@
 /* Service worker for "Animals of Southern Africa".
  *
  * Two caches:
- *  - SHELL_CACHE: the app itself (HTML/manifest/icons) + species.json + every
- *    species' small thumbnail + distribution map. All precached on install
- *    so browsing/searching the whole guide works offline immediately.
- *  - PHOTO_CACHE: the larger primary/secondary/spoor/droppings photos,
- *    cache-first and filled in on demand as species pages are viewed (or all
- *    at once via the "Download everything for offline" button in Settings,
- *    which just fetches every photo URL -- this fetch handler does the
- *    actual caching either way).
+ *  - SHELL_CACHE: the app itself (HTML/manifest/icons) + species.json.
+ *    Replaced as a whole whenever CACHE_VERSION changes.
+ *  - IMAGE_CACHE: every species image. Thumbnails and distribution maps are
+ *    fetched on install, and any that failed are retried on later app starts.
+ *    Larger photos are added as species pages are viewed, or all at once via
+ *    the download button in Settings.
  *
- * Bump CACHE_VERSION on any deploy that changes cached files; old-versioned
- * caches are removed on activate.
+ * Bump CACHE_VERSION on any deploy that changes the app or species.json.
+ *
+ * IMAGE_CACHE is deliberately NOT versioned: people download photos before
+ * heading out of signal range, and an app update must not wipe them. An image
+ * is therefore never re-fetched once saved, so when replacing an existing
+ * image, give the new one a new filename.
  */
-const CACHE_VERSION = 'v4';
+const CACHE_VERSION = 'v6';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
-const PHOTO_CACHE = `wildlog-photos-${CACHE_VERSION}`;
+const IMAGE_CACHE = 'wildlog-images'; // same name as in index.html
 
 // Relative (no leading "/") so this works whether the site is hosted at a
 // domain root or a sub-path like username.github.io/reponame/.
@@ -23,6 +25,7 @@ const SHELL_FILES = [
   './',
   'index.html',
   'manifest.json',
+  'species.json',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -34,28 +37,60 @@ const SHELL_FILES = [
   'vendor/leaflet/images/marker-shadow.png',
 ];
 
+const IMAGE_ROOT = new URL('images/', self.registration.scope).href;
+
+// Copy images saved by earlier versions of the app into IMAGE_CACHE, so that
+// updating doesn't lose them.
+async function adoptOldImages() {
+  const images = await caches.open(IMAGE_CACHE);
+  const have = new Set((await images.keys()).map(r => r.url));
+  for (const name of await caches.keys()) {
+    if (!/^wildlog-(shell|photos)-/.test(name) || name === SHELL_CACHE) continue;
+    const old = await caches.open(name);
+    for (const req of await old.keys()) {
+      if (!req.url.startsWith(IMAGE_ROOT) || have.has(req.url)) continue;
+      const res = await old.match(req);
+      if (res) {
+        await images.put(req.url, res);
+        have.add(req.url);
+      }
+    }
+  }
+}
+
+// Fetch whichever thumbnails and maps aren't saved yet. Failures are left for
+// the next app start.
+async function fillSmallImages() {
+  const shell = await caches.open(SHELL_CACHE);
+  const res = await shell.match('species.json');
+  if (!res) return;
+  const images = await caches.open(IMAGE_CACHE);
+  const have = new Set((await images.keys()).map(r => r.url));
+  const missing = new Set();
+  for (const s of await res.json()) {
+    const imgs = s.images || {};
+    for (const img of [imgs.thumb, imgs.map]) {
+      if (!img || !img.file) continue;
+      const url = new URL(img.file, self.registration.scope).href;
+      if (!have.has(url)) missing.add(url);
+    }
+  }
+  const urls = [...missing];
+  const BATCH = 16;
+  for (let i = 0; i < urls.length; i += BATCH) {
+    await Promise.all(urls.slice(i, i + BATCH).map(u => images.add(u).catch(() => {})));
+  }
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
     await cache.addAll(SHELL_FILES);
     try {
-      const res = await fetch('species.json');
-      await cache.put('species.json', res.clone());
-      const data = await res.json();
-      const smallUrls = new Set();
-      for (const s of data) {
-        const imgs = s.images || {};
-        if (imgs.thumb && imgs.thumb.file) smallUrls.add(imgs.thumb.file);
-        if (imgs.map && imgs.map.file) smallUrls.add(imgs.map.file);
-      }
-      const urls = [...smallUrls];
-      const BATCH = 16;
-      for (let i = 0; i < urls.length; i += BATCH) {
-        await Promise.all(urls.slice(i, i + BATCH).map(u => cache.add(u).catch(() => {})));
-      }
+      await adoptOldImages();
+      await fillSmallImages();
     } catch (e) {
-      // offline install, or species.json hiccup -- shell/icons are still
-      // cached, thumbnails/maps just won't be until the next successful load
+      // e.g. storage full -- the app itself still works, images are retried later
     }
     self.skipWaiting();
   })());
@@ -63,12 +98,23 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    const keys = await caches.keys();
-    await Promise.all(keys
-      .filter(k => k !== SHELL_CACHE && k !== PHOTO_CACHE)
-      .map(k => caches.delete(k)));
+    // Again, for photos the previous version saved while this one installed.
+    // If it fails, keep the old caches rather than lose the photos.
+    let adopted = true;
+    try { await adoptOldImages(); } catch (e) { adopted = false; }
+    if (adopted) {
+      const keys = await caches.keys();
+      await Promise.all(keys
+        .filter(k => k !== SHELL_CACHE && k !== IMAGE_CACHE)
+        .map(k => caches.delete(k)));
+    }
     await self.clients.claim();
   })());
+});
+
+// Sent by the page each time the app starts.
+self.addEventListener('message', event => {
+  if (event.data === 'fill-images') event.waitUntil(fillSmallImages().catch(() => {}));
 });
 
 self.addEventListener('fetch', event => {
@@ -80,14 +126,16 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const shellHit = await caches.match(req, {cacheName: SHELL_CACHE});
     if (shellHit) return shellHit;
-    const photoHit = await caches.match(req, {cacheName: PHOTO_CACHE});
-    if (photoHit) return photoHit;
+    const imageHit = await caches.match(req, {cacheName: IMAGE_CACHE});
+    if (imageHit) return imageHit;
 
     try {
       const res = await fetch(req);
-      if (res && res.ok && url.pathname.includes('/images/')) {
-        const cache = await caches.open(PHOTO_CACHE);
-        cache.put(req, res.clone());
+      if (res && res.ok && url.href.startsWith(IMAGE_ROOT)) {
+        const copy = res.clone();
+        event.waitUntil(caches.open(IMAGE_CACHE)
+          .then(cache => cache.put(req, copy))
+          .catch(() => {})); // e.g. storage full -- still show the photo
       }
       return res;
     } catch (err) {
