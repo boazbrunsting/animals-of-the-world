@@ -27467,5 +27467,1342 @@
     },
     "description": "A small, plump, reddish-brown frog of forest edge and river banks in the Western Ghats. The skin is rough with small warts, and it has a hard, shovel-like ridge on each hind foot for digging. It spends most of the year in the soil and comes out with the first monsoon rains, when the males call from wet ground.",
     "description_source": "https://en.wikipedia.org/wiki/Minervarya_rufescens"
+  },
+  {
+    "id": "cepf-burrowing-frog",
+    "category": "amphibians",
+    "common_name": "CEPF Burrowing Frog",
+    "scientific_name": "Minervarya cepfi",
+    "gbif": {
+      "taxon_key": 10811423,
+      "match_type": "EXACT",
+      "matched_name": "Minervarya cepfi (Garg & Biju, 2017)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Seshadri.K.S",
+        "source": "https://commons.wikimedia.org/wiki/File:Lateral_view_of_Minervarya_sahyadris.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/cepf-burrowing-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/cepf-burrowing-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/cepf-burrowing-frog/map-india.webp",
+          "occurrence_count": 53,
+          "inat_observations": 162,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small burrowing frog described in 2017 from Amboli in the hills of Maharashtra. Like its close relatives it is plump, brown and warty, with a digging ridge on the hind feet. It stays underground or under logs for most of the year and calls in the first weeks of the monsoon. It can hardly be told from the Malabar Wart Frog by eye.",
+    "description_source": "https://news.mongabay.com/2017/06/photos-four-new-species-of-burrowing-frogs-discovered-in-india/"
+  },
+  {
+    "id": "mangalore-burrowing-frog",
+    "category": "amphibians",
+    "common_name": "Mangalore Burrowing Frog",
+    "scientific_name": "Sphaerotheca dobsonii",
+    "gbif": {
+      "taxon_key": 5218238,
+      "match_type": "EXACT",
+      "matched_name": "Sphaerotheca dobsonii (Boulenger, 1882)",
+      "rank": "SPECIES",
+      "family": "Dicroglossidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Uajith",
+        "source": "https://commons.wikimedia.org/wiki/File:Sphaerotheca_dobsonii-Mollem.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/mangalore-burrowing-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/mangalore-burrowing-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/mangalore-burrowing-frog/map-india.webp",
+          "occurrence_count": 75,
+          "inat_observations": 159,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stout, round frog with a large head and short snout that digs itself into sandy soil with a sharp, shovel-shaped ridge on the hind foot. Greyish to purplish brown, faintly marbled, with a black streak from the snout through the eye to the shoulder and a yellowish belly. Appears after heavy rain in peninsular India. About 5-6cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Sphaerotheca_dobsonii"
+  },
+  {
+    "id": "kottigehara-dancing-frog",
+    "category": "amphibians",
+    "common_name": "Kottigehara Dancing Frog",
+    "scientific_name": "Micrixalus kottigeharensis",
+    "gbif": {
+      "taxon_key": 2429512,
+      "match_type": "EXACT",
+      "matched_name": "Micrixalus kottigeharensis (Rao, 1937)",
+      "rank": "SPECIES",
+      "family": "Micrixalidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Micrixalus_kottigeharensis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kottigehara-dancing-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kottigehara-dancing-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/kottigehara-dancing-frog/map-india.webp",
+          "occurrence_count": 112,
+          "inat_observations": 155,
+          "inat_hidden": 155,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small stream frog of the Western Ghats in Karnataka, best known from around Agumbe and Kottigehara. Brown and reddish, matching wet stones. The male dances: it stretches out one hind leg after the other and spreads the white-webbed toes to warn rivals. Look on rocks in shady, fast streams during the monsoon. Males 2.2-2.4cm, females up to 3.3cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Micrixalus_kottigeharensis"
+  },
+  {
+    "id": "bombay-night-frog",
+    "category": "amphibians",
+    "common_name": "Bombay Night Frog",
+    "scientific_name": "Nyctibatrachus humayuni",
+    "gbif": {
+      "taxon_key": 2429276,
+      "match_type": "EXACT",
+      "matched_name": "Nyctibatrachus humayuni Bhaduri & Kripalani, 1955",
+      "rank": "SPECIES",
+      "family": "Nyctibatrachidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Nikhilmore nimo",
+        "source": "https://commons.wikimedia.org/wiki/File:Nyctibatrachus_humayuni_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bombay-night-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bombay-night-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/bombay-night-frog/map-india.webp",
+          "occurrence_count": 47,
+          "inat_observations": 98,
+          "inat_hidden": 98,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A plump, wrinkled frog of forest streams in the northern Western Ghats. Mottled dark grey or brown with a broad head, forward-facing eyes and an upright slit pupil, which is typical of night frogs. The male has orange glands on the thighs. Pairs lay their eggs on leaves and rocks hanging over the water. Active at night. About 4.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bombay_night_frog"
+  },
+  {
+    "id": "meowing-night-frog",
+    "category": "amphibians",
+    "common_name": "Meowing Night Frog",
+    "scientific_name": "Nyctibatrachus poocha",
+    "gbif": {
+      "taxon_key": 10821636,
+      "match_type": "EXACT",
+      "matched_name": "Nyctibatrachus poocha Biju, Van Bocxlaer, Mahony, Dinesh, Radhakrishnan, Zachariah, Giri & Bossuyt, 2011",
+      "rank": "SPECIES",
+      "family": "Nyctibatrachidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Davidraju_Nyc.poocha_(2).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/meowing-night-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/meowing-night-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other frogs",
+        "map": {
+          "file": "images/meowing-night-frog/map-india.webp",
+          "occurrence_count": 46,
+          "inat_observations": 87,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, brown, wrinkled frog that hides under stones and in cracks beside forest streams in the hills around Munnar. Its call sounds like a kitten, and poocha means cat in Malayalam. Like other night frogs it has a wide head and slit pupils. Listen after dark near slow, shaded water.",
+    "description_source": "https://en.wikipedia.org/wiki/Meowing_night_frog"
+  },
+  {
+    "id": "asian-common-toad",
+    "category": "amphibians",
+    "common_name": "Asian Common Toad",
+    "scientific_name": "Duttaphrynus melanostictus",
+    "gbif": {
+      "taxon_key": 2422538,
+      "match_type": "EXACT",
+      "matched_name": "Duttaphrynus melanostictus (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "LiCheng Shih",
+        "source": "https://commons.wikimedia.org/wiki/File:Duttaphrynus_melanostictus_at_Niaosong_Wetland_Park,_Kaohsiung_2022-01-23_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-common-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-common-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/asian-common-toad/map-india.webp",
+          "occurrence_count": 5167,
+          "inat_observations": 7875,
+          "inat_hidden": 5
+        }
+      }
+    },
+    "description": "The big, warty toad of gardens, streets and house steps. Yellowish to reddish brown, with black-tipped spines on the warts, black ridges around the eyes and a long, raised gland behind each eye. Sits under lamps at night to catch insects. The skin gives off a milky poison, so wash your hands after touching one. Up to about 15cm, usually less.",
+    "description_source": "https://en.wikipedia.org/wiki/Duttaphrynus_melanostictus"
+  },
+  {
+    "id": "indus-valley-toad",
+    "category": "amphibians",
+    "common_name": "Indus Valley Toad",
+    "scientific_name": "Duttaphrynus stomaticus",
+    "gbif": {
+      "taxon_key": 5785368,
+      "match_type": "EXACT",
+      "matched_name": "Duttaphrynus stomaticus (L\u00fctken, 1864)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Muhammad Sharif Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Bufo_stomaticus04.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indus-valley-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indus-valley-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/indus-valley-toad/map-india.webp",
+          "occurrence_count": 22,
+          "inat_observations": 877,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized toad of dry plains, farmland and towns in the north and centre. Grey to olive with darker marbling and fewer, flatter warts than the Asian Common Toad, and without the bony black ridges on its head. There are three dark bands on the forearm. Comes out at night, often in numbers after rain. About 5-8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Firouzophrynus_stomaticus"
+  },
+  {
+    "id": "himalayan-toad",
+    "category": "amphibians",
+    "common_name": "Himalayan Toad",
+    "scientific_name": "Duttaphrynus himalayanus",
+    "gbif": {
+      "taxon_key": 2422531,
+      "match_type": "EXACT",
+      "matched_name": "Duttaphrynus himalayanus (G\u00fcnther, 1864)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:HimalayanToads.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/himalayan-toad/map-india.webp",
+          "occurrence_count": 102,
+          "inat_observations": 224,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, plain brown toad of Himalayan slopes, from about 1,000m to over 3,000m. It has very long, thick glands behind the eyes, at least as long as the head, low, blunt ridges above the eyes, and uneven, porous warts. Found near streams, in fields and on paths on wet evenings. Up to about 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Duttaphrynus_himalayanus"
+  },
+  {
+    "id": "malabar-tree-toad",
+    "category": "amphibians",
+    "common_name": "Malabar Tree Toad",
+    "scientific_name": "Pedostibes tuberculosus",
+    "gbif": {
+      "taxon_key": 2422956,
+      "match_type": "EXACT",
+      "matched_name": "Pedostibes tuberculosus G\u00fcnther, 1876",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Malabar_tree_toad_from_agumbe.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-tree-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-tree-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/malabar-tree-toad/map-india.webp",
+          "occurrence_count": 464,
+          "inat_observations": 194,
+          "inat_hidden": 194,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The only toad in India that lives in trees. Slender, brownish grey and warty, with darker sides, a white band from below the eye to the arm and wide discs on the fingers and toes. Lives in evergreen forest of the Western Ghats and climbs at night; in the rains it breeds in shallow pools at streams. About 4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_tree_toad"
+  },
+  {
+    "id": "schneider-s-toad",
+    "category": "amphibians",
+    "common_name": "Schneider's Toad",
+    "scientific_name": "Duttaphrynus scaber",
+    "gbif": {
+      "taxon_key": 5785366,
+      "match_type": "EXACT",
+      "matched_name": "Duttaphrynus scaber (Schneider, 1799)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Davidraju_D.scaberimg_f_10.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/schneider-s-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/schneider-s-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/schneider-s-toad/map-india.webp",
+          "occurrence_count": 120,
+          "inat_observations": 195,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, plump, short-legged toad of grassland, scrub and fields in the southern plains. Greyish to reddish brown with rough warts, blunt ridges on the head and often dark patches on the back. Buries itself in dry weather and calls from temporary pools on rainy nights. Much smaller than the Asian Common Toad. About 3-4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Duttaphrynus_scaber"
+  },
+  {
+    "id": "amboli-tiger-toad",
+    "category": "amphibians",
+    "common_name": "Amboli Tiger Toad",
+    "scientific_name": "Xanthophryne tigerina",
+    "gbif": {
+      "taxon_key": 9094612,
+      "match_type": "EXACT",
+      "matched_name": "Xanthophryne tigerina Biju, Van Bocxlaer, Giri, Loader & Bossuyt, 2009",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sumeet Moghe",
+        "source": "https://commons.wikimedia.org/wiki/File:Xanthophryne_tigerina_mating.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/amboli-tiger-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/amboli-tiger-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/amboli-tiger-toad/map-india.webp",
+          "occurrence_count": 11,
+          "inat_observations": 129,
+          "inat_hidden": 129,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, yellowish toad with dark, tiger-like stripes on the back and sides and no webbing between fingers and toes. It lives only on rocky, lateritic plateaus around Amboli in Maharashtra. Easiest to see in the first weeks of the monsoon, when it breeds in shallow pools on the rock. Endangered. 2.8-3.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Beduka_amboli"
+  },
+  {
+    "id": "malabar-torrent-toad",
+    "category": "amphibians",
+    "common_name": "Malabar Torrent Toad",
+    "scientific_name": "Ghatophryne ornata",
+    "gbif": {
+      "taxon_key": 5785372,
+      "match_type": "EXACT",
+      "matched_name": "Ghatophryne ornata (G\u00fcnther, 1876)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Ornate_Toad.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-torrent-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-torrent-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/malabar-torrent-toad/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 122,
+          "inat_hidden": 122,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A slender, nearly black to brick-red toad of fast forest streams in the Western Ghats of southern Karnataka. The surprise is below: the belly is bright red to dark with round, bright yellow spots, which it shows when in danger. Walks slowly over wet rocks and leaves. Rare. About 2.5-3.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blaira_ornata"
+  },
+  {
+    "id": "ladakh-toad",
+    "category": "amphibians",
+    "common_name": "Ladakh Toad",
+    "scientific_name": "Bufotes latastii",
+    "gbif": {
+      "taxon_key": 10857609,
+      "match_type": "EXACT",
+      "matched_name": "Bufotes latastii (Boulenger, 1882)",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "Muhammad Sharif Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Bufo_latastii.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ladakh-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ladakh-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/ladakh-toad/map-india.webp",
+          "occurrence_count": 17,
+          "inat_observations": 19,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The toad of Ladakh and Kashmir. Olive with blackish spots or marbling, flat, uneven warts, kidney-shaped glands behind the eyes and no bony ridges on the head. Look near streams, irrigation channels and wet meadows at dusk; it survives at altitudes where almost no other amphibian does. 4.5-6cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bufotes_latastii"
+  },
+  {
+    "id": "andaman-bush-toad",
+    "category": "amphibians",
+    "common_name": "Andaman Bush Toad",
+    "scientific_name": "Blythophryne beryet",
+    "gbif": {
+      "taxon_key": 10795599,
+      "match_type": "EXACT",
+      "matched_name": "Blythophryne beryet Chandramouli, Vasudevan, Harikrishnan, Dutta, Janani, Sharma, Das & Aggarwal, 2016",
+      "rank": "SPECIES",
+      "family": "Bufonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Chandramouli SR, Vasudevan K, Harikrishnan S, Dutta SK, Janani SJ, Sharma R, Das I, Aggarwal RK",
+        "source": "https://commons.wikimedia.org/wiki/File:Blythophryne_beryet_05.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/andaman-bush-toad/primary.webp"
+      },
+      "thumb": {
+        "file": "images/andaman-bush-toad/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Toads",
+        "map": {
+          "file": "images/andaman-bush-toad/map-india.webp",
+          "occurrence_count": 6,
+          "inat_observations": 9,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very small brown toad of evergreen forest in the Andaman Islands, only described in 2016. Unlike most toads it has widened tips to its fingers and toes and climbs onto leaves and low plants at night. It breeds in water held by plants and tree holes. About 2.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Blythophryne"
+  },
+  {
+    "id": "chunam-tree-frog",
+    "category": "amphibians",
+    "common_name": "Chunam Tree Frog",
+    "scientific_name": "Polypedates maculatus",
+    "gbif": {
+      "taxon_key": 2423776,
+      "match_type": "EXACT",
+      "matched_name": "Polypedates maculatus (Gray, 1830)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sujith V Gopalan",
+        "source": "https://commons.wikimedia.org/wiki/File:Polypedates_maculatus_Calicut.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/chunam-tree-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/chunam-tree-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/chunam-tree-frog/map-india.webp",
+          "occurrence_count": 1949,
+          "inat_observations": 3856,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The tree frog that most often comes into houses, sitting on walls, in bathrooms and behind pictures. Slim, smooth, yellowish to chestnut or grey, with darker spots, a dark patch behind the eye and round yellow spots on the back of the thighs. Large round pads on the toes. The call is a quick rattle, like knocking on wood. 7-8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Polypedates_maculatus"
+  },
+  {
+    "id": "waynad-bush-frog",
+    "category": "amphibians",
+    "common_name": "Waynad Bush Frog",
+    "scientific_name": "Pseudophilautus wynaadensis",
+    "gbif": {
+      "taxon_key": 5785955,
+      "match_type": "EXACT",
+      "matched_name": "Pseudophilautus wynaadensis (Jerdon, 1853)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Uajith",
+        "source": "https://commons.wikimedia.org/wiki/File:Pseudophilautus_Wynadensis-Chamakkav.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/waynad-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/waynad-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/waynad-bush-frog/map-india.webp",
+          "occurrence_count": 1102,
+          "inat_observations": 2103,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A small, slender bush frog of forest and plantations in the southern Western Ghats. Grey, brown or reddish, variable even in one place, with a dark black patch on the upper part of the eardrum. Calls from low bushes on wet nights with a sharp, repeated \"tick\". 2.4-2.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Pseudophilautus_wynaadensis"
+  },
+  {
+    "id": "western-tree-frog",
+    "category": "amphibians",
+    "common_name": "Western Tree Frog",
+    "scientific_name": "Polypedates occidentalis",
+    "gbif": {
+      "taxon_key": 2423789,
+      "match_type": "EXACT",
+      "matched_name": "Polypedates occidentalis Das & Dutta, 2006",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Anagha devi",
+        "source": "https://commons.wikimedia.org/wiki/File:Western_tree_frog-Polypedates_occidentalis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/western-tree-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/western-tree-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/western-tree-frog/map-india.webp",
+          "occurrence_count": 366,
+          "inat_observations": 742,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A brown tree frog of bushes in moist forest on the west side of the Western Ghats. It has a dark hourglass pattern on the back that ends in a trident shape, a large eardrum and a clear fold of skin from the eye to the shoulder. The Chunam Tree Frog has yellow spots on the thighs. Males up to 5.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Western_tree_frog"
+  },
+  {
+    "id": "amboli-bush-frog",
+    "category": "amphibians",
+    "common_name": "Amboli Bush Frog",
+    "scientific_name": "Pseudophilautus amboli",
+    "gbif": {
+      "taxon_key": 5785933,
+      "match_type": "EXACT",
+      "matched_name": "Pseudophilautus amboli (Biju & Bossuyt, 2009)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Ikshan Ganpathi",
+        "source": "https://commons.wikimedia.org/wiki/File:Amboli_Bush_Frog_calling.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/amboli-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/amboli-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/amboli-bush-frog/map-india.webp",
+          "occurrence_count": 313,
+          "inat_observations": 521,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A fairly large bush frog known from Amboli and a few other places in the northern Western Ghats. Stocky and blackish to dark brown, with big finger pads, a dark eardrum and a lemon-yellow throat with fine black spots. Calls at night from bushes, even along roads and in gardens. Critically Endangered. 3.4-3.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Pseudophilautus_amboli"
+  },
+  {
+    "id": "coorg-yellow-bush-frog",
+    "category": "amphibians",
+    "common_name": "Coorg Yellow Bush Frog",
+    "scientific_name": "Raorchestes luteolus",
+    "gbif": {
+      "taxon_key": 5785811,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes luteolus (Kuramoto & Joshy, 2003)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_luteolus_-Agumbe.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/coorg-yellow-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/coorg-yellow-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/coorg-yellow-bush-frog/map-india.webp",
+          "occurrence_count": 342,
+          "inat_observations": 459,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small yellow to golden-brown frog of roadside bushes and coffee plantations in Kodagu and nearby hills. Often has broken, light brown lines along the back. The best mark is the eye: light brown with a blue-green outer ring. Males call loudly from leaves on monsoon nights. 2.4-2.9cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_luteolus"
+  },
+  {
+    "id": "variable-bush-frog",
+    "category": "amphibians",
+    "common_name": "Variable Bush Frog",
+    "scientific_name": "Raorchestes akroparallagi",
+    "gbif": {
+      "taxon_key": 10868137,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes akroparallagi (Biju & Bossuyt, 2009)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_akroparallagi_David_Raju.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/variable-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/variable-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/variable-bush-frog/map-india.webp",
+          "occurrence_count": 214,
+          "inat_observations": 387,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, mostly green bush frog of the Western Ghats in Kerala, in forest, plantations and gardens. Its name means extreme variation: some are plain green, others have brown, white or reddish blotches, even within one place. Sits on leaves at night. Males 1.9-2.3cm, females 2.6-2.7cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_akroparallagi"
+  },
+  {
+    "id": "winged-gliding-frog",
+    "category": "amphibians",
+    "common_name": "Winged Gliding Frog",
+    "scientific_name": "Rhacophorus lateralis",
+    "gbif": {
+      "taxon_key": 5217288,
+      "match_type": "EXACT",
+      "matched_name": "Rhacophorus lateralis Boulenger, 1883",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhacophorus_lateralis_Coorg.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/winged-gliding-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/winged-gliding-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/winged-gliding-frog/map-india.webp",
+          "occurrence_count": 236,
+          "inat_observations": 307,
+          "inat_hidden": 307,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, slender green tree frog, or brown when disturbed, with a clear yellow line on each side from the nostril to the groin. The webbed feet let it glide a little. Lives in forest and coffee plantations of Kodagu, Wayanad and nearby hills. The pair folds a leaf around its foam nest above water. About 3cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rhacophorus_lateralis"
+  },
+  {
+    "id": "anil-s-bush-frog",
+    "category": "amphibians",
+    "common_name": "Anil's Bush Frog",
+    "scientific_name": "Raorchestes anili",
+    "gbif": {
+      "taxon_key": 5785846,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes anili (Biju & Bossuyt, 2006)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_anili_David_Raju.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/anil-s-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/anil-s-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/anil-s-bush-frog/map-india.webp",
+          "occurrence_count": 161,
+          "inat_observations": 258,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, light brown bush frog of roadside plants and gardens in the hills of Kerala, at about 840-1,150m. Dark brown marks run from the front to the hind legs on each side and meet in the middle of the back. There is a pale bar between the eyes. Active on wet nights. Males 2.3-2.5cm, females about 2.9cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_anili"
+  },
+  {
+    "id": "kodaikanal-bush-frog",
+    "category": "amphibians",
+    "common_name": "Kodaikanal Bush Frog",
+    "scientific_name": "Raorchestes dubois",
+    "gbif": {
+      "taxon_key": 5785800,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes dubois (Biju & Bossuyt, 2006)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Rao.dubois_(3).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kodaikanal-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kodaikanal-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/kodaikanal-bush-frog/map-india.webp",
+          "occurrence_count": 121,
+          "inat_observations": 229,
+          "inat_hidden": 229,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tiny green frog of the high Palni Hills around Kodaikanal. The back carries a V-shaped mark from the eyes to the rear, with a scatter of black, brown, silver and purple spots, and the eye is golden brown. The tips of the toes are white. Calls from bushes and grass, also in gardens. Males about 2cm, females 2.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_dubois"
+  },
+  {
+    "id": "ponmudi-bush-frog",
+    "category": "amphibians",
+    "common_name": "Ponmudi Bush Frog",
+    "scientific_name": "Raorchestes ponmudi",
+    "gbif": {
+      "taxon_key": 5785809,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes ponmudi (Biju & Bossuyt, 2005)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_ponmudi_side.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ponmudi-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ponmudi-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/ponmudi-bush-frog/map-india.webp",
+          "occurrence_count": 176,
+          "inat_observations": 222,
+          "inat_hidden": 222,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large bush frog of high forest in the southern Western Ghats, first found at Ponmudi in Kerala. Brown, with two dark lines from the eyes to the rear that cross and form an X on the back, and a pale bar between the eyes. Unusually, the males are larger than the females. Calls from tree trunks and branches. Nearly 4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_ponmudi"
+  },
+  {
+    "id": "kudremukh-bush-frog",
+    "category": "amphibians",
+    "common_name": "Kudremukh Bush Frog",
+    "scientific_name": "Raorchestes tuberohumerus",
+    "gbif": {
+      "taxon_key": 5785838,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes tuberohumerus (Kuramoto & Joshy, 2003)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Girish Gowda",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_tuberohumerus_from_agumbe.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kudremukh-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kudremukh-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/kudremukh-bush-frog/map-india.webp",
+          "occurrence_count": 115,
+          "inat_observations": 166,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny grey to light brown bush frog of forest edge, plantations and gardens in the central Western Ghats, at 500-1,500m. The skin has small, spiny points, the eye is golden brown, and yellow patches marked with brown show in the groin when it moves. Calls from low bushes on rainy nights. About 2cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_tuberohumerus"
+  },
+  {
+    "id": "jayaram-s-bush-frog",
+    "category": "amphibians",
+    "common_name": "Jayaram's Bush Frog",
+    "scientific_name": "Raorchestes jayarami",
+    "gbif": {
+      "taxon_key": 10753565,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes jayarami (Biju & Bossuyt, 2009)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Froggydame",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_Raorchestes_jayarami_calling.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/jayaram-s-bush-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/jayaram-s-bush-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/jayaram-s-bush-frog/map-india.webp",
+          "occurrence_count": 112,
+          "inat_observations": 160,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small bush frog of forest patches and sholas in the Anamalai hills around Valparai. Usually bright green, either plain or with dots and blotches of darker green or yellow. Rests under leaves by day and calls from bushes on wet nights. Lives in only a few scattered places. Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_jayarami"
+  },
+  {
+    "id": "false-malabar-gliding-frog",
+    "category": "amphibians",
+    "common_name": "False Malabar Gliding Frog",
+    "scientific_name": "Rhacophorus pseudomalabaricus",
+    "gbif": {
+      "taxon_key": 5217279,
+      "match_type": "EXACT",
+      "matched_name": "Rhacophorus pseudomalabaricus Vasudevan & Dutta, 2000",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Kalyanvarma",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhacophorus_pseudomalabaricus.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/false-malabar-gliding-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/false-malabar-gliding-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/false-malabar-gliding-frog/map-india.webp",
+          "occurrence_count": 105,
+          "inat_observations": 132,
+          "inat_hidden": 132,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A brilliant green gliding frog of the Anamalai and Cardamom hills, with large webs of yellow to orange-red between fingers and toes. Young ones have a network of fine black lines, like the veins of a leaf, which fades with age. Comes down from the treetops in the monsoon to make foam nests over pools. Males 4.7-5.4cm, females up to 7.2cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rhacophorus_pseudomalabaricus"
+  },
+  {
+    "id": "star-eyed-ghat-tree-frog",
+    "category": "amphibians",
+    "common_name": "Star-eyed Ghat Tree Frog",
+    "scientific_name": "Ghatixalus asterops",
+    "gbif": {
+      "taxon_key": 2423855,
+      "match_type": "EXACT",
+      "matched_name": "Ghatixalus asterops Biju, Roelants & Bossuyt, 2008",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Harsimran 'Dino' Singh Aulakh",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghatixalus_asterops.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/star-eyed-ghat-tree-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/star-eyed-ghat-tree-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/star-eyed-ghat-tree-frog/map-india.webp",
+          "occurrence_count": 62,
+          "inat_observations": 81,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A tree frog of streams in high shola forest of the southern Western Ghats. Grey or yellowish brown with darker marks, yellow on the sides and bluish white on the feet. The name comes from its brown eye, in which thick golden lines form a star around the pupil. Sits on plants and rocks by the water at night. Males about 4cm, female 5.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Ghatixalus_asterops"
+  },
+  {
+    "id": "white-lipped-treefrog",
+    "category": "amphibians",
+    "common_name": "White-lipped Treefrog",
+    "scientific_name": "Zhangixalus smaragdinus",
+    "gbif": {
+      "taxon_key": 10799780,
+      "match_type": "EXACT",
+      "matched_name": "Zhangixalus smaragdinus (Blyth, 1852)",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "David V. Raju",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhacophorus_maximus-1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-lipped-treefrog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-lipped-treefrog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/white-lipped-treefrog/map-india.webp",
+          "occurrence_count": 32,
+          "inat_observations": 72,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A big, bright green tree frog of the eastern Himalaya and north-east with a white line along the lower lip and side and large, webbed hands and feet. Lives high in the canopy and comes down in the rains to build foam nests on branches above ponds. Among the largest tree frogs of the region. About 7-10cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Zhangixalus_smaragdinus"
+  },
+  {
+    "id": "kalakad-gliding-frog",
+    "category": "amphibians",
+    "common_name": "Kalakad Gliding Frog",
+    "scientific_name": "Rhacophorus calcadensis",
+    "gbif": {
+      "taxon_key": 5217314,
+      "match_type": "EXACT",
+      "matched_name": "Rhacophorus calcadensis Ahl, 1927",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Seshadri.K.S",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhacophorus_calcadensis.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kalakad-gliding-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kalakad-gliding-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/kalakad-gliding-frog/map-india.webp",
+          "occurrence_count": 24,
+          "inat_observations": 64,
+          "inat_hidden": 64,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A tree frog of rainforest in the southern Western Ghats, found from the ground to high in the canopy. Pale greenish brown with mottled sides, webbed fingers and toes, fringes of skin along the arms and legs, and a small pointed spur on each heel. Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Rhacophorus_calcadensis"
+  },
+  {
+    "id": "resplendent-shrubfrog",
+    "category": "amphibians",
+    "common_name": "Resplendent Shrubfrog",
+    "scientific_name": "Raorchestes resplendens",
+    "gbif": {
+      "taxon_key": 9047657,
+      "match_type": "EXACT",
+      "matched_name": "Raorchestes resplendens Biju, Shouche, Dubois, Dutta & Bossuyt, 2010",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "David V. Raju",
+        "source": "https://commons.wikimedia.org/wiki/File:Raorchestes_resplendens.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/resplendent-shrubfrog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/resplendent-shrubfrog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/resplendent-shrubfrog/map-india.webp",
+          "occurrence_count": 53,
+          "inat_observations": 55,
+          "inat_hidden": 55,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, bright orange-red frog with many swollen glands on its back and legs, short limbs and red eyes. It lives only in bamboo clumps and grass on the highest slopes of Eravikulam National Park, around Anamudi. No other Indian frog looks like it. It crawls more than it jumps. Critically Endangered. 2.3-2.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Raorchestes_resplendens"
+  },
+  {
+    "id": "twin-spotted-flying-frog",
+    "category": "amphibians",
+    "common_name": "Twin-spotted Flying Frog",
+    "scientific_name": "Rhacophorus bipunctatus",
+    "gbif": {
+      "taxon_key": 5217255,
+      "match_type": "EXACT",
+      "matched_name": "Rhacophorus bipunctatus Ahl, 1927",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "David V. Raju",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhacophorus_bipunctatus_Davidraju_img_f2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/twin-spotted-flying-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/twin-spotted-flying-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/twin-spotted-flying-frog/map-india.webp",
+          "occurrence_count": 14,
+          "inat_observations": 29,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A small tree frog of the north-east with a pointed snout. The back is bright green to violet-brown without a pattern, the sides and toes are brilliant yellow to orange, and there is almost always a large black spot behind the arm. The fully webbed feet are used for gliding. Seen at forest pools in the rains. 3.7-6cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rhacophorus_bipunctatus"
+  },
+  {
+    "id": "large-ghats-tree-frog",
+    "category": "amphibians",
+    "common_name": "Large Ghats Tree Frog",
+    "scientific_name": "Ghatixalus magnus",
+    "gbif": {
+      "taxon_key": 8637283,
+      "match_type": "EXACT",
+      "matched_name": "Ghatixalus magnus Abraham, Mathew, Cyriac, Zachariah, Raju & Zachariah, 2015",
+      "rank": "SPECIES",
+      "family": "Rhacophoridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Froggydame",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghatixalus_magnus_(Large_Ghats_Tree_Frog).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/large-ghats-tree-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/large-ghats-tree-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/large-ghats-tree-frog/map-india.webp",
+          "occurrence_count": 14,
+          "inat_observations": 18,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "Probably the largest tree frog of India, found near waterfalls and streams in the hills of Kerala and Tamil Nadu. Rusty yellow with small, brighter spots, brown sides with white lines, a yellow stripe down each side of the snout and turquoise feet with yellow toe pads. The eye is purplish grey with dark veins. 7-8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Ghatixalus_magnus"
+  },
+  {
+    "id": "jerdon-s-tree-frog",
+    "category": "amphibians",
+    "common_name": "Jerdon's Tree Frog",
+    "scientific_name": "Hyla annectans",
+    "gbif": {
+      "taxon_key": 2427569,
+      "match_type": "EXACT",
+      "matched_name": "Hyla annectans (Jerdon, 1870)",
+      "rank": "SPECIES",
+      "family": "Hylidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Jayaditya Purkayastha",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyla_annectans_(Jerdon,_1870)_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/jerdon-s-tree-frog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/jerdon-s-tree-frog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Tree & bush frogs",
+        "map": {
+          "file": "images/jerdon-s-tree-frog/map-india.webp",
+          "occurrence_count": 12,
+          "inat_observations": 11,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A smooth, bright green tree frog of the hills of the north-east. A dark, pale-edged band runs from the nostril through the eye to the side and breaks up into black spots on a yellow groin. Sits on leaves and grass around flooded rice fields and pools and calls in loud choruses at night. About 3-4cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Hyla_annectans"
   }
 ]
