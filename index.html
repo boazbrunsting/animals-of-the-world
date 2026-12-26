@@ -256,19 +256,25 @@ function renderGuide(){
     </button>`;
   }
   catsHtml+='</div>';
-  app.innerHTML=`
+  app.innerHTML=withGuideSearch(`<h2>Browse the guide</h2>${catsHtml}`);
+}
+
+// Search bar shared by the guide's menu pages (guide, category, subcategory).
+// Always searches every species; results replace the page's content while typing.
+function withGuideSearch(content){
+  return `
     <input type="search" class="search" id="guide-search" placeholder="Search species by name…" oninput="onGuideSearch(this.value)" autocomplete="off">
     <div id="guide-search-results"></div>
-    <div id="guide-categories"><h2>Browse the guide</h2>${catsHtml}</div>
+    <div id="guide-content">${content}</div>
   `;
 }
 
 function onGuideSearch(q){
   const resultsEl=document.getElementById('guide-search-results');
-  const catsEl=document.getElementById('guide-categories');
+  const contentEl=document.getElementById('guide-content');
   const needle=q.trim();
-  if(!needle){ resultsEl.innerHTML=''; catsEl.style.display=''; return; }
-  catsEl.style.display='none';
+  if(!needle){ resultsEl.innerHTML=''; contentEl.style.display=''; return; }
+  contentEl.style.display='none';
   const matches=speciesSearchMatches(needle);
   const shown=matches.slice(0,40);
   let h=`<h2>${matches.length} match${matches.length===1?'':'es'}</h2><div class="search-results">`;
@@ -303,7 +309,7 @@ function renderCategory(catId){
     </button>`;
   }
   h+='</div>';
-  app.innerHTML=h;
+  app.innerHTML=withGuideSearch(h);
 }
 
 function renderSubcategory(arg){
@@ -314,7 +320,7 @@ function renderSubcategory(arg){
   for(const s of SPECIES.filter(x=>x.cat===catId && x.subcat===subcat)){
     h+=speciesRow(s, s.sci, sightingsFor(s.id).length || '');
   }
-  app.innerHTML=h;
+  app.innerHTML=withGuideSearch(h);
 }
 
 function speciesRow(s, subtitle, badge){
