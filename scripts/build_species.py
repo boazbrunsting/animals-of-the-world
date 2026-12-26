@@ -78,7 +78,8 @@ DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 MAMMAL_SUBCATEGORIES = [
     "Cats", "Canids & hyenas", "Other carnivores", "Elephants & hyraxes",
     "Rhinos & horses", "Antelope & other ungulates", "Pigs & hippos",
-    "Primates", "Rodents & small mammals", "Bats & shrews", "Other",
+    "Primates", "Rodents & small mammals", "Bats & shrews",
+    "Whales, dolphins & seals", "Other",
 ]
 BIRD_SUBCATEGORIES = [
     "Raptors", "Owls & nightjars", "Gamebirds", "Waterfowl", "Waders",
@@ -113,6 +114,8 @@ MAMMAL_FAMILY_SUBCAT = {
     "Molossidae": "Bats & shrews", "Rhinolophidae": "Bats & shrews",
     "Hipposideridae": "Bats & shrews", "Soricidae": "Bats & shrews",
     "Erinaceidae": "Bats & shrews",
+    "Delphinidae": "Whales, dolphins & seals", "Balaenidae": "Whales, dolphins & seals",
+    "Otariidae": "Whales, dolphins & seals",
 }
 BIRD_FAMILY_SUBCAT = {
     "Accipitridae": "Raptors", "Falconidae": "Raptors", "Pandionidae": "Raptors",

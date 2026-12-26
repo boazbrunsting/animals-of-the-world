@@ -10905,7 +10905,7 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
   },
   {
     "id": "southern-right-whale",
@@ -10937,7 +10937,7 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
   },
   {
     "id": "short-beaked-common-dolphin",
@@ -10969,14 +10969,14 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
   },
   {
     "id": "common-bottlenose-dolphin",
     "category": "mammals",
     "common_name": "Common Bottlenose Dolphin",
     "scientific_name": "Tursiops truncatus",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 2440447,
       "match_type": "EXACT",
@@ -11008,7 +11008,7 @@
     "category": "mammals",
     "common_name": "Indo-Pacific Bottlenose Dolphin",
     "scientific_name": "Tursiops aduncus",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 2440455,
       "match_type": "EXACT",
@@ -11040,7 +11040,7 @@
     "category": "mammals",
     "common_name": "Indian Ocean Humpback Dolphin",
     "scientific_name": "Sousa plumbea",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 2440506,
       "match_type": "EXACT",
@@ -11072,7 +11072,7 @@
     "category": "mammals",
     "common_name": "Heaviside's Dolphin",
     "scientific_name": "Cephalorhynchus heavisidii",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220041,
       "match_type": "EXACT",
@@ -11104,7 +11104,7 @@
     "category": "mammals",
     "common_name": "Dusky Dolphin",
     "scientific_name": "Lagenorhynchus obscurus",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220077,
       "match_type": "EXACT",
@@ -11136,7 +11136,7 @@
     "category": "mammals",
     "common_name": "Risso's Dolphin",
     "scientific_name": "Grampus griseus",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220027,
       "match_type": "EXACT",
@@ -11168,7 +11168,7 @@
     "category": "mammals",
     "common_name": "Striped Dolphin",
     "scientific_name": "Stenella coeruleoalba",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220055,
       "match_type": "EXACT",
@@ -11200,7 +11200,7 @@
     "category": "mammals",
     "common_name": "Pantropical Spotted Dolphin",
     "scientific_name": "Stenella attenuata",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220050,
       "match_type": "EXACT",
@@ -11232,7 +11232,7 @@
     "category": "mammals",
     "common_name": "Spinner Dolphin",
     "scientific_name": "Stenella longirostris",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 5220060,
       "match_type": "EXACT",
@@ -11264,7 +11264,7 @@
     "category": "mammals",
     "common_name": "Fraser's Dolphin",
     "scientific_name": "Lagenodelphis hosei",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 2440493,
       "match_type": "EXACT",
@@ -11296,7 +11296,7 @@
     "category": "mammals",
     "common_name": "Rough-Toothed Dolphin",
     "scientific_name": "Steno bredanensis",
-    "subcategory": "Other",
+    "subcategory": "Whales, dolphins & seals",
     "gbif": {
       "taxon_key": 2440433,
       "match_type": "EXACT",
@@ -11319,39 +11319,6 @@
       },
       "thumb": {
         "file": "images/rough-toothed-dolphin/thumb.jpg"
-      }
-    },
-    "flags": []
-  },
-  {
-    "id": "southern-right-whale-dolphin",
-    "category": "mammals",
-    "common_name": "Southern Right Whale Dolphin",
-    "scientific_name": "Lissodelphis peronii",
-    "subcategory": "Other",
-    "gbif": {
-      "taxon_key": 2440464,
-      "match_type": "EXACT",
-      "matched_name": "Lissodelphis peronii (Lac\u00e9p\u00e8de, 1804)",
-      "rank": "SPECIES",
-      "family": "Delphinidae"
-    },
-    "description": "Impossible to confuse with any other dolphin in the region: a thin, streamlined animal, jet black above and pure white below, with no dorsal fin at all. The white extends over the beak and flippers. Moves in graceful, low, bouncing leaps, sometimes in schools of hundreds, over deep, cold water. Most local records come from the Benguela Current off Namibia, particularly offshore of Luderitz. Up to about 3m long.",
-    "images": {
-      "primary": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "turismosorca",
-        "source": "https://www.gbif.org/occurrence/6520502354",
-        "publisher": "iNaturalist",
-        "file": "images/southern-right-whale-dolphin/primary.jpg"
-      },
-      "map": {
-        "file": "images/southern-right-whale-dolphin/map.png",
-        "occurrence_count": 6
-      },
-      "thumb": {
-        "file": "images/southern-right-whale-dolphin/thumb.jpg"
       }
     },
     "flags": []
