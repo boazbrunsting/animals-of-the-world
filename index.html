@@ -550,7 +550,8 @@ function renderSpecies({id, region:wanted}){
   if(here.map && here.map.file){
     h+=`<h2>Where it's found</h2>
       <img class="map-img" src="${here.map.file}" alt="${escapeHtml(regionName(region)+' distribution map for '+name)}" loading="lazy">`;
-    if(here.map.approximate) h+=`<div class="flag">Approximate</div>
+    if(here.map.occurrence_count===0) h+=`<small class="note">No recorded sightings since 1980 in the open data, so nothing is marked.</small>`;
+    else if(here.map.approximate) h+=`<div class="flag">Approximate</div>
       <small class="note">Exact locations of this species are hidden to protect it, so this map may be incomplete or slightly off.</small>`;
   }
 

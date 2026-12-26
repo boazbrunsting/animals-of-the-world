@@ -49,6 +49,8 @@ import build_species as bs
 ROOT, DATA_DIR, IMAGES_DIR = bs.ROOT, bs.DATA_DIR, bs.IMAGES_DIR
 REGIONS_PATH = ROOT / "regions.json"
 INAT_API = "https://api.inaturalist.org/v1/observations"
+INAT_TAXA = "https://api.inaturalist.org/v1/taxa"
+ADHOC_API = "https://api.gbif.org/v2/map/occurrence/adhoc/4/%d/%d.mvt"
 DENSITY_API = "https://api.gbif.org/v2/map/occurrence/density/2/%d/%d.mvt"
 
 # How to build a region; what the app itself needs to know is in regions.json.
@@ -78,8 +80,8 @@ def get_patiently(url, params=None):
     for attempt in range(10):
         try:
             resp = bs.session.get(url, params=params, timeout=60)
-        except requests.RequestException:
-            if attempt == 9:
+        except requests.RequestException as e:
+            if attempt == 9 or "403 Forbidden" in str(e):   # a host the proxy doesn't allow
                 raise
             time.sleep(5)
             continue
@@ -125,7 +127,8 @@ def resized_url(info):
 
 
 def find_photos(rows, facts):
-    """{scientific name: photo info} using a few batched queries."""
+    """{scientific name: photo info} using a few batched queries. "photo" in the
+    facts names another Commons file, or is "gbif" (or "gbif:<record number>") if Commons has no good one."""
     files = {r["scientific_name"]: facts[r["scientific_name"]].get("photo") for r in rows}
     todo = [name for name, file in files.items() if not file]
     for i in range(0, len(todo), 50):
@@ -137,7 +140,7 @@ def find_photos(rows, facts):
         for name in batch:
             files[name] = by_title.get(follow(q, titles[name]))
     photos = {}
-    names = [n for n in files if files[n]]
+    names = [n for n in files if files[n] and not files[n].startswith("gbif")]
     for i in range(0, len(names), 25):
         batch = names[i:i + 25]
         q = wiki_query(bs.COMMONS_ACTION_API, titles="|".join("File:" + files[n] for n in batch),
@@ -178,10 +181,10 @@ def save_webp(im, dest, max_dim, quality):
 
 def save_from_url(url, dest, max_dim, quality):
     time.sleep(1)
-    resp = get_patiently(url)
-    if not resp.ok:
-        return False
     try:
+        resp = get_patiently(url)
+        if not resp.ok:
+            return False
         im = ImageOps.exif_transpose(Image.open(io.BytesIO(resp.content)))
         if min(im.size) < 80:
             return False
@@ -189,7 +192,7 @@ def save_from_url(url, dest, max_dim, quality):
             im = im.convert("RGBA")
             im = Image.alpha_composite(Image.new("RGBA", im.size, (15, 26, 18, 255)), im)
         save_webp(im, dest, max_dim, quality)
-    except OSError:
+    except OSError:                    # includes requests' own errors
         return False
     return True
 
@@ -226,7 +229,12 @@ def build_images(row, sid, fact, photo, taxon_key, cfg, blocklist, flags):
         add("primary", photo["url"], photo["credit"], quality=78,
             **({"sex": fact["photo_sex"]} if fact.get("photo_sex") else {}))
     if "primary" not in images:
-        found = gbif_photo(taxon_key, cfg["country"], exclude)
+        record = (fact.get("photo") or "").partition("gbif:")[2]
+        if record:
+            rec = bs.session.get(f"https://api.gbif.org/v1/occurrence/{record}").json()
+            found = rec["media"][0]["identifier"], bs.build_credit(rec["media"][0], rec)
+        else:
+            found = gbif_photo(taxon_key, cfg["country"], exclude)
         if found:
             exclude.add(found[0])
             add("primary", *found)
@@ -306,6 +314,33 @@ def density_cells(taxon_key, cfg, inside):
             for (left, top), n in cells.items()]
 
 
+def add_named_cells(cells, name, cfg, inside):
+    """Add the records that GBIF keeps under a newer name it doesn't recognise
+    yet, and so doesn't count for the species. Only the "adhoc" map can search
+    by name. It returns loose points, on tiles a quarter of the size."""
+    import mapbox_vector_tile
+    size, total = CELL * TILE / 4096, {}
+    for lon, lat, _, n in cells:
+        total[round((lon + 180) / size), round((90 - lat) / size) - 1] = n
+    for x, y in ((x * 4 + i, y * 4 + j) for x, y in cfg["tiles"] for i in range(4) for j in range(4)):
+        resp = get_patiently(ADHOC_API % (x, y), {
+            "verbatimScientificName": name, "year": f"{SINCE},{time.gmtime().tm_year}",
+            "srs": "EPSG:4326", "mode": "GEO_CENTROID"})
+        if resp.status_code == 204 or not resp.content:
+            continue
+        resp.raise_for_status()
+        layer = mapbox_vector_tile.decode(resp.content, default_options={"y_coord_down": True}).get("occurrence")
+        for f in layer["features"] if layer else []:
+            px, py = (c / layer["extent"] for c in f["geometry"]["coordinates"])
+            if not (0 <= px < 1 and 0 <= py < 1):
+                continue               # belongs to the next tile
+            lon, down = -180 + TILE / 4 * (x + px), TILE / 4 * (y + py)
+            if inside(round(lon, 2), round(90 - down, 2)):
+                key = (int((lon + 180) // size), int(down // size))
+                total[key] = total.get(key, 0) + f["properties"]["total"]
+    return [(-180 + i * size, 90 - (j + 1) * size, size, n) for (i, j), n in total.items()]
+
+
 def render_map(region, cells, dest):
     """Same look as build_species.render_map, with the region's own outline."""
     import matplotlib
@@ -337,9 +372,15 @@ def render_map(region, cells, dest):
 def inat_counts(name, cfg):
     """(all, hidden) verifiable iNaturalist observations in the region."""
     counts = []
+    # By id if possible: a search by name also finds similar names
+    time.sleep(1)
+    resp = get_patiently(INAT_TAXA, {"q": name, "per_page": 30})
+    resp.raise_for_status()
+    ids = [t["id"] for t in resp.json()["results"] if t["name"] == name and t["is_active"]]
+    taxon = {"taxon_id": ids[0]} if ids else {"taxon_name": name}
     for extra in ({}, {"taxon_geoprivacy": "obscured,private,obscured_private"}):
         time.sleep(1)
-        resp = get_patiently(INAT_API, {"taxon_name": name, "place_id": cfg["inat_place"],
+        resp = get_patiently(INAT_API, {**taxon, "place_id": cfg["inat_place"],
                                         "verifiable": "true", "per_page": 0, **extra})
         resp.raise_for_status()
         counts.append(resp.json()["total_results"])
@@ -347,7 +388,10 @@ def inat_counts(name, cfg):
 
 
 def build_map(row, region, sid, fact, taxon_key, cfg, flags):
-    cells = density_cells(taxon_key, cfg, country_test(region))
+    # "gbif_names_only": GBIF counts e.g. dogs as wolves, the recorded name doesn't
+    cells = [] if fact.get("gbif_names_only") else density_cells(taxon_key, cfg, country_test(region))
+    for name in fact.get("gbif_names", []):
+        cells = add_named_cells(cells, name, cfg, country_test(region))
     if fact.get("map_bounds"):         # drop zoo animals and mistakes outside the known range
         w, s, e, n = fact["map_bounds"]
         cells = [c for c in cells if w <= c[0] + c[2] / 2 <= e and s <= c[1] + c[2] / 2 <= n]
@@ -405,7 +449,7 @@ def set_texts(entry, here, fact, shared):
         entry["venomous"] = fact["venomous"]
 
 
-def refresh(region, maps):
+def refresh(region, maps, only):
     """Texts or maps only, for species that are already built."""
     cfg = BUILD[region]
     facts = read_json(DATA_DIR / f"{region}_facts.json")
@@ -414,7 +458,7 @@ def refresh(region, maps):
         rows = {r["common_name"].lower(): r for r in csv.DictReader(f)}
     for s in species:
         here = s["regions"].get(region)
-        if here:
+        if here and (not only or s["id"] in only):
             row = rows[here.get("common_name", s["common_name"]).lower()]
             fact = facts[row["scientific_name"]]
             if maps:
@@ -440,6 +484,7 @@ def build(region, only, force):
         if m and m.get("speciesKey"):
             by_gbif.setdefault(m["speciesKey"], s["id"])
 
+    by_name = {s["scientific_name"]: s["id"] for s in species}
     with open(ROOT / cfg["csv"], newline="", encoding="utf-8-sig") as f:
         rows = [r for r in csv.DictReader(f) if r["scientific_name"] in facts]
     todo = []
@@ -451,7 +496,8 @@ def build(region, only, force):
         if not match:
             sys.exit(f"{name}: no GBIF match")
         # "matches" settles the cases where GBIF lumps species that are now split
-        sid = matches[name] if name in matches else by_gbif.get(match.get("speciesKey"))
+        sid = matches[name] if name in matches else (
+            by_name.get(name) or by_gbif.get(match.get("speciesKey")))
         slug = sid or bs.slugify(row["common_name"])
         if not sid and slug in by_id and by_id[slug]["scientific_name"] != name:
             sys.exit(f"{name}: id {slug} is already used by {by_id[slug]['scientific_name']}")
@@ -513,13 +559,14 @@ def main():
     ap.add_argument("--maps", action="store_true", help="only redraw the maps")
     ap.add_argument("--sizes", action="store_true", help="only refresh the download sizes")
     args = ap.parse_args()
+    only = set(args.only.split(",")) if args.only else None
     if not args.sizes:
         if not args.region:
             ap.error("name a region, or use --sizes")
         if args.texts or args.maps:
-            refresh(args.region, args.maps)
+            refresh(args.region, args.maps, only)
         else:
-            build(args.region, set(args.only.split(",")) if args.only else None, args.force)
+            build(args.region, only, args.force)
     write_sizes()
 
 

@@ -1203,14 +1203,14 @@
       "india": {
         "subcategory": "Sunbirds & other small passerines",
         "common_name": "Barn Swallow",
-        "note": "Most barn swallows in India are winter visitors; some breed in the Himalaya.",
-        "note_source": "https://en.wikipedia.org/wiki/Barn_swallow",
         "map": {
           "file": "images/barn-swallow-european-swallow/map-india.webp",
           "occurrence_count": 262605,
           "inat_observations": 2630,
           "inat_hidden": 0
-        }
+        },
+        "note": "Most barn swallows in India are winter visitors; some breed in the Himalaya.",
+        "note_source": "https://en.wikipedia.org/wiki/Barn_swallow"
       }
     }
   },
@@ -1323,14 +1323,14 @@
       "india": {
         "subcategory": "Raptors",
         "common_name": "Bearded Vulture",
-        "note": "In India it lives only in the high Himalaya, where it is often seen gliding along slopes in places like Ladakh and Spiti.",
-        "note_source": "https://en.wikipedia.org/wiki/Bearded_vulture",
         "map": {
           "file": "images/bearded-vulture-lammergeier/map-india.webp",
           "occurrence_count": 6819,
           "inat_observations": 218,
           "inat_hidden": 0
-        }
+        },
+        "note": "In India it lives only in the high Himalaya, where it is often seen gliding along slopes in places like Ladakh and Spiti.",
+        "note_source": "https://en.wikipedia.org/wiki/Bearded_vulture"
       }
     }
   },
@@ -1515,14 +1515,14 @@
       },
       "india": {
         "subcategory": "Raptors",
-        "note": "One of the most common birds of prey in Indian towns, often circling in numbers over markets and rubbish dumps.",
-        "note_source": "https://en.wikipedia.org/wiki/Black_kite",
         "map": {
           "file": "images/black-kite/map-india.webp",
           "occurrence_count": 768160,
           "inat_observations": 11143,
           "inat_hidden": 3
-        }
+        },
+        "note": "One of the most common birds of prey in Indian towns, often circling in numbers over markets and rubbish dumps.",
+        "note_source": "https://en.wikipedia.org/wiki/Black_kite"
       }
     }
   },
@@ -3052,14 +3052,14 @@
       },
       "india": {
         "subcategory": "Waders",
-        "note": "In India it is a winter visitor to marshes, lake shores and mudflats.",
-        "note_source": "https://en.wikipedia.org/wiki/Common_greenshank",
         "map": {
           "file": "images/common-greenshank/map-india.webp",
           "occurrence_count": 68230,
           "inat_observations": 1856,
           "inat_hidden": 1
-        }
+        },
+        "note": "In India it is a winter visitor to marshes, lake shores and mudflats.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_greenshank"
       }
     }
   },
@@ -3181,14 +3181,14 @@
       },
       "india": {
         "subcategory": "Other large/medium passerines",
-        "note": "The Common Myna is at home in India: this is where it comes from, and people have taken it to other parts of the world, southern Africa included.",
-        "note_source": "https://en.wikipedia.org/wiki/Common_myna",
         "map": {
           "file": "images/common-myna/map-india.webp",
           "occurrence_count": 1232228,
           "inat_observations": 12694,
           "inat_hidden": 0
-        }
+        },
+        "note": "The Common Myna is at home in India: this is where it comes from, and people have taken it to other parts of the world, southern Africa included.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_myna"
       }
     }
   },
@@ -3310,14 +3310,14 @@
       },
       "india": {
         "subcategory": "Waders",
-        "note": "In India it is a winter visitor to the edges of all kinds of water; some breed along Himalayan streams.",
-        "note_source": "https://en.wikipedia.org/wiki/Common_sandpiper",
         "map": {
           "file": "images/common-sandpiper/map-india.webp",
           "occurrence_count": 206444,
           "inat_observations": 3140,
           "inat_hidden": 0
-        }
+        },
+        "note": "In India it is a winter visitor to the edges of all kinds of water; some breed along Himalayan streams.",
+        "note_source": "https://en.wikipedia.org/wiki/Common_sandpiper"
       }
     }
   },
@@ -4272,14 +4272,14 @@
       },
       "india": {
         "subcategory": "Other",
-        "note": "In India it is mostly a winter visitor to large lakes, mainly in the north and west.",
-        "note_source": "https://en.wikipedia.org/wiki/Great_white_pelican",
         "map": {
           "file": "images/great-white-pelican/map-india.webp",
           "occurrence_count": 13372,
           "inat_observations": 460,
           "inat_hidden": 3
-        }
+        },
+        "note": "In India it is mostly a winter visitor to large lakes, mainly in the north and west.",
+        "note_source": "https://en.wikipedia.org/wiki/Great_white_pelican"
       }
     }
   },
@@ -4547,7 +4547,7 @@
         "common_name": "Striated Heron",
         "map": {
           "file": "images/green-backed-heron-striated-heron/map-india.webp",
-          "occurrence_count": 118,
+          "occurrence_count": 33096,
           "inat_observations": 1057,
           "inat_hidden": 0
         }
@@ -5044,14 +5044,14 @@
       "india": {
         "subcategory": "Pigeons, parrots & cuckoos",
         "common_name": "Pied Cuckoo",
-        "note": "In much of India this cuckoo arrives just before the rains and is a traditional sign of the coming monsoon.",
-        "note_source": "https://en.wikipedia.org/wiki/Jacobin_cuckoo",
         "map": {
           "file": "images/jacobin-cuckoo/map-india.webp",
           "occurrence_count": 76690,
           "inat_observations": 1837,
           "inat_hidden": 0
-        }
+        },
+        "note": "In much of India this cuckoo arrives just before the rains and is a traditional sign of the coming monsoon.",
+        "note_source": "https://en.wikipedia.org/wiki/Jacobin_cuckoo"
       }
     }
   },
@@ -5470,15 +5470,15 @@
       },
       "india": {
         "subcategory": "Raptors",
-        "note": "Birds that breed in India are slightly smaller and have a pale or yellowish bill. Those that arrive from the north-west have a dark grey tip to it.",
-        "note_source": "https://en.wikipedia.org/wiki/Egyptian_vulture",
         "map": {
           "file": "images/egyptian-vulture/map-india.webp",
           "occurrence_count": 34025,
           "inat_observations": 1086,
           "inat_hidden": 1086,
           "approximate": true
-        }
+        },
+        "note": "Birds that breed in India are slightly smaller and have a pale or yellowish bill. Those that arrive from the north-west have a dark grey tip to it.",
+        "note_source": "https://en.wikipedia.org/wiki/Egyptian_vulture"
       }
     }
   },
@@ -6650,14 +6650,14 @@
       },
       "india": {
         "subcategory": "Kingfishers, bee-eaters & rollers",
-        "note": "In India it lives mainly along slow rivers, lakes and ponds of the plains. On fast Himalayan rivers it is replaced by the larger, shaggy-crested Crested Kingfisher.",
-        "note_source": "https://en.wikipedia.org/wiki/Pied_kingfisher",
         "map": {
           "file": "images/pied-kingfisher/map-india.webp",
           "occurrence_count": 146882,
           "inat_observations": 2871,
           "inat_hidden": 0
-        }
+        },
+        "note": "In India it lives mainly along slow rivers, lakes and ponds of the plains. On fast Himalayan rivers it is replaced by the larger, shaggy-crested Crested Kingfisher.",
+        "note_source": "https://en.wikipedia.org/wiki/Pied_kingfisher"
       }
     }
   },
@@ -8964,14 +8964,14 @@
       "india": {
         "subcategory": "Raptors",
         "common_name": "Osprey",
-        "note": "In India it is a winter visitor to rivers, large lakes and the coast.",
-        "note_source": "https://en.wikipedia.org/wiki/Osprey",
         "map": {
           "file": "images/western-osprey/map-india.webp",
           "occurrence_count": 37616,
           "inat_observations": 984,
           "inat_hidden": 0
-        }
+        },
+        "note": "In India it is a winter visitor to rivers, large lakes and the coast.",
+        "note_source": "https://en.wikipedia.org/wiki/Osprey"
       }
     }
   },
@@ -9011,14 +9011,14 @@
       },
       "india": {
         "subcategory": "Larks, pipits & wagtails",
-        "note": "In India it is a winter visitor to wet meadows and the edges of water.",
-        "note_source": "https://en.wikipedia.org/wiki/Western_yellow_wagtail",
         "map": {
           "file": "images/western-yellow-wagtail/map-india.webp",
           "occurrence_count": 93211,
           "inat_observations": 3079,
           "inat_hidden": 0
-        }
+        },
+        "note": "In India it is a winter visitor to wet meadows and the edges of water.",
+        "note_source": "https://en.wikipedia.org/wiki/Western_yellow_wagtail"
       }
     }
   },
@@ -10197,8 +10197,8 @@
         "map": {
           "file": "images/house-rat/map-india.webp",
           "occurrence_count": 278,
-          "inat_observations": 800,
-          "inat_hidden": 18
+          "inat_observations": 268,
+          "inat_hidden": 0
         }
       }
     }
@@ -11430,14 +11430,14 @@
       },
       "india": {
         "subcategory": "Cats",
-        "note": "Very rare in India, where perhaps fewer than a hundred remain, in dry scrub and ravines of Rajasthan and Gujarat.",
-        "note_source": "https://en.wikipedia.org/wiki/Caracal",
         "map": {
           "file": "images/caracal/map-india.webp",
           "occurrence_count": 1,
-          "inat_observations": 1814,
+          "inat_observations": 0,
           "inat_hidden": 0
-        }
+        },
+        "note": "Very rare in India, where perhaps fewer than a hundred remain, in dry scrub and ravines of Rajasthan and Gujarat.",
+        "note_source": "https://en.wikipedia.org/wiki/Caracal"
       }
     }
   },
@@ -11496,14 +11496,15 @@
       "india": {
         "subcategory": "Cats",
         "common_name": "Asiatic Wildcat",
-        "note": "The wildcat of north-western India looks different from the African one: pale sandy, with many small dark spots instead of faint stripes, and a thin tail with a few rings and a black tip. It lives in the dry scrub and desert of Rajasthan and Gujarat.",
-        "note_source": "https://en.wikipedia.org/wiki/African_wildcat",
         "map": {
           "file": "images/african-wild-cat/map-india.webp",
           "occurrence_count": 33,
-          "inat_observations": 2889,
-          "inat_hidden": 48
-        }
+          "inat_observations": 42,
+          "inat_hidden": 42,
+          "approximate": true
+        },
+        "note": "The wildcat of north-western India looks different from the African one: pale sandy, with many small dark spots instead of faint stripes, and a thin tail with a few rings and a black tip. It lives in the dry scrub and desert of Rajasthan and Gujarat.",
+        "note_source": "https://en.wikipedia.org/wiki/African_wildcat"
       }
     }
   },
@@ -12673,6 +12674,17 @@
         "map": {
           "file": "images/indian-ocean-humpback-dolphin/map.png",
           "occurrence_count": 300
+        }
+      },
+      "india": {
+        "subcategory": "Dolphins & dugong",
+        "common_name": "Indian Humpback Dolphin",
+        "map": {
+          "file": "images/indian-ocean-humpback-dolphin/map-india.webp",
+          "occurrence_count": 171,
+          "inat_observations": 224,
+          "inat_hidden": 224,
+          "approximate": true
         }
       }
     }
@@ -16493,16 +16505,14 @@
         "file": "images/blue-whistling-thrush/thumb.webp"
       }
     },
-    "flags": [
-      "iNaturalist found 60 observations for this name, the CSV says 1453; set inat_name"
-    ],
+    "flags": [],
     "regions": {
       "india": {
         "subcategory": "Flycatchers & chats",
         "map": {
           "file": "images/blue-whistling-thrush/map-india.webp",
           "occurrence_count": 85547,
-          "inat_observations": 60,
+          "inat_observations": 1453,
           "inat_hidden": 0
         }
       }
@@ -16680,9 +16690,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 4.0",
-        "creator": "Arunshank",
-        "source": "https://commons.wikimedia.org/wiki/File:Taiga_Flycatcher.jpg",
+        "license": "CC BY 4.0",
+        "creator": "Lawrence Hylton",
+        "source": "https://commons.wikimedia.org/wiki/File:Ficedula_albicilla_364834101_(cropped).jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/taiga-flycatcher/primary.webp"
       },
@@ -17504,20 +17514,17 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Omkar S Damle",
-        "source": "https://www.gbif.org/occurrence/6130948538",
-        "publisher": "iNaturalist",
+        "license": "CC BY-SA 2.0",
+        "creator": "Estulif",
+        "source": "https://commons.wikimedia.org/wiki/File:Satyr_Tragopan.jpg",
+        "publisher": "Wikimedia Commons",
         "file": "images/satyr-tragopan/primary.webp"
       },
       "thumb": {
         "file": "images/satyr-tragopan/thumb.webp"
       }
     },
-    "flags": [
-      "no Wikimedia photo; used a GBIF photo"
-    ],
+    "flags": [],
     "regions": {
       "india": {
         "subcategory": "Gamebirds",
@@ -17959,8 +17966,8 @@
         "subcategory": "Herons, storks & ibises",
         "map": {
           "file": "images/eastern-cattle-egret/map-india.webp",
-          "occurrence_count": 96,
-          "inat_observations": 10163,
+          "occurrence_count": 666980,
+          "inat_observations": 10164,
           "inat_hidden": 1
         }
       }
@@ -19724,7 +19731,7 @@
         "subcategory": "Larks, pipits & wagtails",
         "map": {
           "file": "images/jerdon-s-bushlark/map-india.webp",
-          "occurrence_count": 37,
+          "occurrence_count": 63622,
           "inat_observations": 1721,
           "inat_hidden": 0
         }
@@ -20314,9 +20321,8 @@
         "map": {
           "file": "images/common-crane/map-india.webp",
           "occurrence_count": 17000,
-          "inat_observations": 1727,
-          "inat_hidden": 915,
-          "approximate": true
+          "inat_observations": 506,
+          "inat_hidden": 3
         }
       }
     },
@@ -20534,9 +20540,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 4.0",
-        "creator": "Swardeepak",
-        "source": "https://commons.wikimedia.org/wiki/File:Bdrongo-Sandeep1.jpg",
+        "license": "CC BY-SA 2.0",
+        "creator": "Lip Kee from Singapore, Republic of Singapore",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_drongo_-_Flickr_-_Lip_Kee.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/black-drongo/primary.webp"
       },
@@ -23011,8 +23017,8 @@
         "subcategory": "Raptors",
         "map": {
           "file": "images/shikra/map-india.webp",
-          "occurrence_count": 1101,
-          "inat_observations": 6796,
+          "occurrence_count": 344776,
+          "inat_observations": 6799,
           "inat_hidden": 1
         }
       }
@@ -23913,7 +23919,7 @@
         "map": {
           "file": "images/brook-s-house-gecko/map-india.webp",
           "occurrence_count": 128,
-          "inat_observations": 1855,
+          "inat_observations": 629,
           "inat_hidden": 0
         }
       }
@@ -24069,7 +24075,7 @@
         "map": {
           "file": "images/common-leopard-gecko/map-india.webp",
           "occurrence_count": 12,
-          "inat_observations": 72,
+          "inat_observations": 22,
           "inat_hidden": 0
         }
       }
@@ -24810,7 +24816,7 @@
         "subcategory": "Other lizards",
         "map": {
           "file": "images/indian-kangaroo-lizard/map-india.webp",
-          "occurrence_count": 2,
+          "occurrence_count": 28,
           "inat_observations": 43,
           "inat_hidden": 43,
           "approximate": true
@@ -25957,8 +25963,8 @@
         "map": {
           "file": "images/elongated-tortoise/map-india.webp",
           "occurrence_count": 41,
-          "inat_observations": 89,
-          "inat_hidden": 89,
+          "inat_observations": 13,
+          "inat_hidden": 13,
           "approximate": true
         }
       }
@@ -25980,9 +25986,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY 4.0",
-        "creator": "SAMEER KULKARNI",
-        "source": "https://commons.wikimedia.org/wiki/File:Batagur_baska_362503963_(cropped).jpg",
+        "license": "CC BY-SA 3.0",
+        "creator": "Ventus55",
+        "source": "https://commons.wikimedia.org/wiki/File:N%C3%B6rdliche_Batagur-Schildkr%C3%B6te.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/northern-river-terrapin/primary.webp"
       },
@@ -26141,8 +26147,8 @@
     "images": {
       "primary": {
         "license": "CC BY-SA 4.0",
-        "creator": "Girish Gowda",
-        "source": "https://commons.wikimedia.org/wiki/File:Different_morphs_of_Malabar_pit_viper.jpg",
+        "creator": "Umakant S Chavan",
+        "source": "https://commons.wikimedia.org/wiki/File:Malabar_Pit_Viper_GM.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/malabarian-pit-viper/primary.webp"
       },
@@ -26340,9 +26346,9 @@
     },
     "images": {
       "primary": {
-        "license": "Public domain",
-        "creator": "Nelly de Rooij",
-        "source": "https://commons.wikimedia.org/wiki/File:ValakadynRooij.jpg",
+        "license": "CC BY 4.0",
+        "creator": "Shaunak Modi",
+        "source": "https://commons.wikimedia.org/wiki/File:Hydrophis_schistosus_by_Shaunak_Modi,_iNaturalist.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/beaked-sea-snake/primary.webp"
       },
@@ -26502,7 +26508,7 @@
       "primary": {
         "license": "CC BY 4.0",
         "creator": "Name",
-        "source": "https://commons.wikimedia.org/wiki/File:Gloydius_himalayanus_189212012.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gloydius_himalayanus_189211920.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/himalayan-pit-viper/primary.webp"
       },
@@ -26517,7 +26523,7 @@
         "map": {
           "file": "images/himalayan-pit-viper/map-india.webp",
           "occurrence_count": 55,
-          "inat_observations": 81,
+          "inat_observations": 82,
           "inat_hidden": 0
         }
       }
@@ -26798,7 +26804,7 @@
         }
       }
     },
-    "description": "A small, smooth, plump frog of the forests of the Western Ghats that breeds in rainwater inside tree hollows. Brown to reddish with a darker area on the back and pale edges, and widened finger tips for climbing. Easiest to find by its call on wet nights: a short, hollow, vibrating note every three seconds or so.",
+    "description": "A small, smooth, plump frog of the forests of the Western Ghats that breeds in rainwater inside tree hollows. Grey to dark brown with a broad golden to reddish-brown band along each side of the back, and widened finger tips for climbing. Easiest to find by its call on wet nights: a short, hollow, vibrating note every three seconds or so.",
     "description_source": "https://en.wikipedia.org/wiki/Uperodon_triangularis"
   },
   {
@@ -26910,7 +26916,7 @@
         "map": {
           "file": "images/asian-painted-frog/map-india.webp",
           "occurrence_count": 39,
-          "inat_observations": 1794,
+          "inat_observations": 40,
           "inat_hidden": 0
         }
       }
@@ -26988,7 +26994,7 @@
         "subcategory": "Newts & caecilians",
         "map": {
           "file": "images/peninsular-caecilian/map-india.webp",
-          "occurrence_count": 3,
+          "occurrence_count": 32,
           "inat_observations": 67,
           "inat_hidden": 0
         }
@@ -27263,7 +27269,7 @@
         "subcategory": "Other frogs",
         "map": {
           "file": "images/widespread-fungoid-frog/map-india.webp",
-          "occurrence_count": 38,
+          "occurrence_count": 403,
           "inat_observations": 602,
           "inat_hidden": 0
         }
@@ -28187,9 +28193,9 @@
     },
     "images": {
       "primary": {
-        "license": "Public domain",
-        "creator": "John Gerrard Keulemans",
-        "source": "https://commons.wikimedia.org/wiki/File:AnasAlbigularisKeulemans.jpg",
+        "license": "CC BY-SA 4.0",
+        "creator": "Drsssuresh1961",
+        "source": "https://commons.wikimedia.org/wiki/File:Andaman_teal,_Andaman_islands_1.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/andaman-teal/primary.webp"
       },
@@ -28873,8 +28879,8 @@
         "map": {
           "file": "images/wild-water-buffalo/map-india.webp",
           "occurrence_count": 386,
-          "inat_observations": 983,
-          "inat_hidden": 501,
+          "inat_observations": 493,
+          "inat_hidden": 493,
           "approximate": true
         }
       }
@@ -29318,9 +29324,9 @@
     },
     "images": {
       "primary": {
-        "license": "Public domain",
-        "creator": "Philip Sclater",
-        "source": "https://commons.wikimedia.org/wiki/File:The_book_of_antelopes_(1894)_Pantholops_hodgsoni.png",
+        "license": "CC0",
+        "creator": "Simon Tonge",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiru_(Pantholops_hodgsonii)_02.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/tibetan-antelope-chiru/primary.webp"
       },
@@ -29517,17 +29523,20 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 3.0",
-        "creator": "Seshadri.K.S",
-        "source": "https://commons.wikimedia.org/wiki/File:Lateral_view_of_Minervarya_sahyadris.jpg",
-        "publisher": "Wikimedia Commons",
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Shraddha Tripathi",
+        "source": "https://www.gbif.org/occurrence/6400458982",
+        "publisher": "iNaturalist",
         "file": "images/cepf-burrowing-frog/primary.webp"
       },
       "thumb": {
         "file": "images/cepf-burrowing-frog/thumb.webp"
       }
     },
-    "flags": [],
+    "flags": [
+      "no Wikimedia photo; used a GBIF photo"
+    ],
     "regions": {
       "india": {
         "subcategory": "Other frogs",
@@ -29769,7 +29778,7 @@
         "subcategory": "Toads",
         "map": {
           "file": "images/indus-valley-toad/map-india.webp",
-          "occurrence_count": 22,
+          "occurrence_count": 409,
           "inat_observations": 877,
           "inat_hidden": 0
         }
@@ -29926,7 +29935,7 @@
         "subcategory": "Toads",
         "map": {
           "file": "images/amboli-tiger-toad/map-india.webp",
-          "occurrence_count": 11,
+          "occurrence_count": 90,
           "inat_observations": 129,
           "inat_hidden": 129,
           "approximate": true
@@ -29966,7 +29975,7 @@
         "subcategory": "Toads",
         "map": {
           "file": "images/malabar-torrent-toad/map-india.webp",
-          "occurrence_count": 3,
+          "occurrence_count": 83,
           "inat_observations": 122,
           "inat_hidden": 122,
           "approximate": true
@@ -29990,9 +29999,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 2.5",
-        "creator": "Muhammad Sharif Khan",
-        "source": "https://commons.wikimedia.org/wiki/File:Bufo_latastii.jpg",
+        "license": "CC BY 4.0",
+        "creator": "Kseniia Marianna Prondzynska",
+        "source": "https://commons.wikimedia.org/wiki/File:Bufotes_latastii,_Pakistan.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/ladakh-toad/primary.webp"
       },
@@ -30029,9 +30038,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY 4.0",
+        "license": "CC BY-SA 4.0",
         "creator": "Chandramouli SR, Vasudevan K, Harikrishnan S, Dutta SK, Janani SJ, Sharma R, Das I, Aggarwal RK",
-        "source": "https://commons.wikimedia.org/wiki/File:Blythophryne_beryet_05.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Blythophryne_beryet.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/andaman-bush-toad/primary.webp"
       },
@@ -32395,15 +32404,13 @@
         "file": "images/tibetan-sand-plover/thumb.webp"
       }
     },
-    "flags": [
-      "no records for the india map"
-    ],
+    "flags": [],
     "regions": {
       "india": {
         "subcategory": "Waders",
         "map": {
           "file": "images/tibetan-sand-plover/map-india.webp",
-          "occurrence_count": 0,
+          "occurrence_count": 31355,
           "inat_observations": 2699,
           "inat_hidden": 0
         }
@@ -32442,7 +32449,7 @@
         "subcategory": "Waders",
         "map": {
           "file": "images/little-ringed-plover/map-india.webp",
-          "occurrence_count": 102,
+          "occurrence_count": 91527,
           "inat_observations": 2299,
           "inat_hidden": 0
         }
@@ -33089,20 +33096,17 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "sarwaanosuchus",
-        "source": "https://www.gbif.org/occurrence/6133607519",
-        "publisher": "iNaturalist",
+        "license": "CC0",
+        "creator": "Justin Philbois",
+        "source": "https://commons.wikimedia.org/wiki/File:Megaderma_spasma_390625257.jpg",
+        "publisher": "Wikimedia Commons",
         "file": "images/lesser-false-vampire-bat/primary.webp"
       },
       "thumb": {
         "file": "images/lesser-false-vampire-bat/thumb.webp"
       }
     },
-    "flags": [
-      "no Wikimedia photo; used a GBIF photo"
-    ],
+    "flags": [],
     "regions": {
       "india": {
         "subcategory": "Bats & shrews",
@@ -33136,14 +33140,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Sloth_Bear_Washington_DC.JPG",
         "publisher": "Wikimedia Commons",
         "file": "images/sloth-bear/primary.webp"
-      },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Deepa Mohan",
-        "source": "https://www.gbif.org/occurrence/6567459880",
-        "publisher": "iNaturalist",
-        "file": "images/sloth-bear/spoor.webp"
       },
       "droppings": {
         "license": "CC BY-NC 4.0",
@@ -33337,14 +33333,6 @@
         "publisher": "Wikimedia Commons",
         "file": "images/golden-jackal/primary.webp"
       },
-      "droppings": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "chintan sheth",
-        "source": "https://www.gbif.org/occurrence/4134068447",
-        "publisher": "iNaturalist",
-        "file": "images/golden-jackal/droppings.webp"
-      },
       "thumb": {
         "file": "images/golden-jackal/thumb.webp"
       }
@@ -33383,14 +33371,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Dhole_(Asiatic_wild_dog)_cropped.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/dhole/primary.webp"
-      },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Joel P Emmanuel",
-        "source": "https://www.gbif.org/occurrence/5087292673",
-        "publisher": "iNaturalist",
-        "file": "images/dhole/spoor.webp"
       },
       "thumb": {
         "file": "images/dhole/thumb.webp"
@@ -33490,7 +33470,7 @@
         "map": {
           "file": "images/red-fox/map-india.webp",
           "occurrence_count": 354,
-          "inat_observations": 755,
+          "inat_observations": 361,
           "inat_hidden": 0
         }
       }
@@ -33536,9 +33516,10 @@
         "subcategory": "Canids & hyenas",
         "map": {
           "file": "images/grey-wolf/map-india.webp",
-          "occurrence_count": 3024,
-          "inat_observations": 4664,
-          "inat_hidden": 273
+          "occurrence_count": 197,
+          "inat_observations": 263,
+          "inat_hidden": 263,
+          "approximate": true
         }
       }
     },
@@ -33564,14 +33545,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Striped_hyena_in_Bhigwan_August_2025_by_Tisha_Mukherjee_07_(cropped).jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/striped-hyaena/primary.webp"
-      },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Anohit Singh",
-        "source": "https://www.gbif.org/occurrence/6907321914",
-        "publisher": "iNaturalist",
-        "file": "images/striped-hyaena/spoor.webp"
       },
       "droppings": {
         "license": "CC0 (Public Domain)",
@@ -33620,14 +33593,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:FelisChausMunsiari1.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/jungle-cat/primary.webp"
-      },
-      "droppings": {
-        "license": "CC BY 4.0",
-        "license_url": "http://creativecommons.org/licenses/by/4.0/",
-        "creator": "Hopeland",
-        "source": "https://www.gbif.org/occurrence/3985825807",
-        "publisher": "iNaturalist",
-        "file": "images/jungle-cat/droppings.webp"
       },
       "thumb": {
         "file": "images/jungle-cat/thumb.webp"
@@ -33715,14 +33680,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_bengalensis_2-D%C3%A9coupe.JPG",
         "publisher": "Wikimedia Commons",
         "file": "images/mainland-leopard-cat/primary.webp"
-      },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Simon Gorta",
-        "source": "https://www.gbif.org/occurrence/4138412566",
-        "publisher": "iNaturalist",
-        "file": "images/mainland-leopard-cat/spoor.webp"
       },
       "droppings": {
         "license": "CC BY-NC 4.0",
@@ -33819,14 +33776,6 @@
         "publisher": "Wikimedia Commons",
         "file": "images/fishing-cat/primary.webp"
       },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Karan Matalia",
-        "source": "https://www.gbif.org/occurrence/3499413600",
-        "publisher": "iNaturalist",
-        "file": "images/fishing-cat/spoor.webp"
-      },
       "thumb": {
         "file": "images/fishing-cat/thumb.webp"
       }
@@ -33918,8 +33867,8 @@
         "map": {
           "file": "images/eurasian-lynx/map-india.webp",
           "occurrence_count": 9,
-          "inat_observations": 19578,
-          "inat_hidden": 1
+          "inat_observations": 13,
+          "inat_hidden": 0
         }
       }
     },
@@ -33940,9 +33889,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY 3.0",
-        "creator": "Johan Embr\u00e9us (Embreus (talk))",
-        "source": "https://commons.wikimedia.org/wiki/File:Marbled_cat_borneo.jpg",
+        "license": "CC0",
+        "creator": "James Eaton",
+        "source": "https://commons.wikimedia.org/wiki/File:Pardofelis_marmorata_-_James_Eaton_-_339015539_(cropped).jpeg",
         "publisher": "Wikimedia Commons",
         "file": "images/marbled-cat/primary.webp"
       },
@@ -34177,14 +34126,6 @@
         "publisher": "Wikimedia Commons",
         "file": "images/northern-red-muntjac/primary.webp"
       },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Spencer Barrett",
-        "source": "https://www.gbif.org/occurrence/6334334030",
-        "publisher": "iNaturalist",
-        "file": "images/northern-red-muntjac/spoor.webp"
-      },
       "droppings": {
         "license": "CC BY-NC 4.0",
         "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
@@ -34346,8 +34287,8 @@
     "images": {
       "primary": {
         "license": "CC BY-SA 4.0",
-        "creator": "User:\u05de\u05e0\u05d7\u05dd.\u05d0\u05dc",
-        "source": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%99%D7%99%D7%9C_%D7%9E%D7%95%D7%A9%D7%A7_%D7%94%D7%94%D7%99%D7%9E%D7%9C%D7%90%D7%99%D7%94_-_%D7%90%D7%99%D7%95%D7%A8_%D7%A9%D7%9C_%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9-%D7%9E%D7%A0%D7%97%D7%9D.%D7%90%D7%9C.png",
+        "creator": "Gurung pratap",
+        "source": "https://commons.wikimedia.org/wiki/File:Musk_Deer.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/himalayan-musk-deer/primary.webp"
       },
@@ -34425,9 +34366,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 4.0",
-        "creator": "Hans Hillewaert",
-        "source": "https://commons.wikimedia.org/wiki/File:Panolia_eldii_thamin.jpg",
+        "license": "CC BY-SA 3.0",
+        "creator": "Diamond Oina",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangai_(Rucervus_eldii_eldii).JPG",
         "publisher": "Wikimedia Commons",
         "file": "images/sangai-eld-s-deer/primary.webp"
       },
@@ -34517,14 +34458,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Common_Palm_Civet_(Paradoxurus_hermaphroditus)_(7781509830).jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/asian-palm-civet/primary.webp"
-      },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Aditya Satish",
-        "source": "https://www.gbif.org/occurrence/4872341720",
-        "publisher": "iNaturalist",
-        "file": "images/asian-palm-civet/spoor.webp"
       },
       "droppings": {
         "license": "CC BY-NC 4.0",
@@ -34738,14 +34671,6 @@
         "publisher": "Wikimedia Commons",
         "file": "images/small-indian-civet/primary.webp"
       },
-      "spoor": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "nikhil rangari",
-        "source": "https://www.gbif.org/occurrence/6871290251",
-        "publisher": "iNaturalist",
-        "file": "images/small-indian-civet/spoor.webp"
-      },
       "droppings": {
         "license": "CC BY-NC 4.0",
         "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
@@ -34792,14 +34717,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Martes_flavigula,_yellow-throated_marten.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/yellow-throated-marten/primary.webp"
-      },
-      "droppings": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Subhayan Biswas",
-        "source": "https://www.gbif.org/occurrence/5215901933",
-        "publisher": "iNaturalist",
-        "file": "images/yellow-throated-marten/droppings.webp"
       },
       "thumb": {
         "file": "images/yellow-throated-marten/thumb.webp"
@@ -34926,18 +34843,25 @@
       "rank": "SPECIES",
       "family": "Mustelidae"
     },
-    "images": {},
-    "flags": [
-      "could not download/save primary image",
-      "no Wikimedia photo; used a GBIF photo",
-      "no licensed photo found (Wikipedia or GBIF)"
-    ],
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0 de",
+        "creator": "Jutta234",
+        "source": "https://commons.wikimedia.org/wiki/File:Aonyx_cinerea_-_Zoo_Frankfurt_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-small-clawed-otter/primary.webp"
+      },
+      "thumb": {
+        "file": "images/asian-small-clawed-otter/thumb.webp"
+      }
+    },
+    "flags": [],
     "regions": {
       "india": {
         "subcategory": "Other carnivores",
         "map": {
           "file": "images/asian-small-clawed-otter/map-india.webp",
-          "occurrence_count": 4,
+          "occurrence_count": 21,
           "inat_observations": 44,
           "inat_hidden": 44,
           "approximate": true
@@ -35291,14 +35215,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Northern_plains_gray_langur.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/bengal-sacred-langur/primary.webp"
-      },
-      "droppings": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Devendra Bhardwaj",
-        "source": "https://www.gbif.org/occurrence/6869147895",
-        "publisher": "iNaturalist",
-        "file": "images/bengal-sacred-langur/droppings.webp"
       },
       "thumb": {
         "file": "images/bengal-sacred-langur/thumb.webp"
@@ -35755,8 +35671,9 @@
         "map": {
           "file": "images/terai-sacred-langur/map-india.webp",
           "occurrence_count": 99,
-          "inat_observations": 952,
-          "inat_hidden": 98
+          "inat_observations": 93,
+          "inat_hidden": 93,
+          "approximate": true
         }
       }
     },
@@ -35834,8 +35751,8 @@
         "map": {
           "file": "images/northern-pig-tailed-macaque/map-india.webp",
           "occurrence_count": 48,
-          "inat_observations": 499,
-          "inat_hidden": 499,
+          "inat_observations": 58,
+          "inat_hidden": 58,
           "approximate": true
         }
       }
@@ -35938,25 +35855,29 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 3.0",
-        "creator": "Chermundy",
-        "source": "https://commons.wikimedia.org/wiki/File:Kashmir_Gray_Langur_area.png",
-        "publisher": "Wikimedia Commons",
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Rishit",
+        "source": "https://www.gbif.org/occurrence/6273937315",
+        "publisher": "iNaturalist",
         "file": "images/chamba-sacred-langur/primary.webp"
       },
       "thumb": {
         "file": "images/chamba-sacred-langur/thumb.webp"
       }
     },
-    "flags": [],
+    "flags": [
+      "no Wikimedia photo; used a GBIF photo"
+    ],
     "regions": {
       "india": {
         "subcategory": "Primates",
         "map": {
           "file": "images/chamba-sacred-langur/map-india.webp",
           "occurrence_count": 27,
-          "inat_observations": 894,
-          "inat_hidden": 40
+          "inat_observations": 35,
+          "inat_hidden": 35,
+          "approximate": true
         }
       }
     },
@@ -36057,9 +35978,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 3.0",
-        "creator": "Alexxx1979",
-        "source": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg",
+        "license": "CC BY 3.0",
+        "creator": "Wildmishra",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_Wild_Ass_(106032407).jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/indian-wild-ass/primary.webp"
       },
@@ -36074,8 +35995,8 @@
         "map": {
           "file": "images/indian-wild-ass/map-india.webp",
           "occurrence_count": 8,
-          "inat_observations": 486,
-          "inat_hidden": 277,
+          "inat_observations": 276,
+          "inat_hidden": 276,
           "approximate": true
         }
       }
@@ -36305,14 +36226,6 @@
         "source": "https://www.gbif.org/occurrence/2549981569",
         "publisher": "iNaturalist",
         "file": "images/indian-hare/spoor.webp"
-      },
-      "droppings": {
-        "license": "CC BY-NC 4.0",
-        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
-        "creator": "Farhan Ahmed",
-        "source": "https://www.gbif.org/occurrence/6179494394",
-        "publisher": "iNaturalist",
-        "file": "images/indian-hare/droppings.webp"
       },
       "thumb": {
         "file": "images/indian-hare/thumb.webp"
@@ -36903,9 +36816,9 @@
     },
     "images": {
       "primary": {
-        "license": "Public domain",
-        "creator": "Thomas Hardwicke",
-        "source": "https://commons.wikimedia.org/wiki/File:Tatera_indica_Hardwicke.jpg",
+        "license": "CC BY-SA 4.0",
+        "creator": "World Life Expectancy",
+        "source": "https://commons.wikimedia.org/wiki/File:Tatera-indica.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/indian-gerbil/primary.webp"
       },
@@ -37138,17 +37051,20 @@
     },
     "images": {
       "primary": {
-        "license": "Public domain",
-        "creator": "Unknown",
-        "source": "https://commons.wikimedia.org/wiki/File:Rattus_tanezumi_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam.png",
-        "publisher": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Ankur Nandi",
+        "source": "https://www.gbif.org/occurrence/6480332809",
+        "publisher": "iNaturalist",
         "file": "images/oriental-house-rat/primary.webp"
       },
       "thumb": {
         "file": "images/oriental-house-rat/thumb.webp"
       }
     },
-    "flags": [],
+    "flags": [
+      "no Wikimedia photo; used a GBIF photo"
+    ],
     "regions": {
       "india": {
         "subcategory": "Rodents & small mammals",
@@ -37233,8 +37149,8 @@
         "map": {
           "file": "images/red-giant-flying-squirrel/map-india.webp",
           "occurrence_count": 40,
-          "inat_observations": 265,
-          "inat_hidden": 29
+          "inat_observations": 35,
+          "inat_hidden": 0
         }
       }
     },
@@ -37255,9 +37171,9 @@
     },
     "images": {
       "primary": {
-        "license": "CC BY-SA 3.0",
-        "creator": "Prashanthns",
-        "source": "https://commons.wikimedia.org/wiki/File:Petaurista_petaurista.JPG",
+        "license": "CC BY 4.0",
+        "creator": "Subhadra Devi",
+        "source": "https://commons.wikimedia.org/wiki/File:Petaurista_albiventer_191069029.jpg",
         "publisher": "Wikimedia Commons",
         "file": "images/white-bellied-giant-flying-squirrel/primary.webp"
       },
