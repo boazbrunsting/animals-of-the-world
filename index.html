@@ -99,7 +99,7 @@
   .gps .val.ok{color:var(--accent)}
   .sighting{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:10px}
   .sighting .meta{font-size:12.5px; color:var(--muted); display:flex; gap:10px; flex-wrap:wrap; margin-bottom:4px}
-  .sighting img{width:100%; border-radius:10px; margin-top:8px; display:block}
+  .sighting img{width:100%; border-radius:10px; margin-top:8px; display:block; background:var(--card2)}
   .empty{color:var(--muted); text-align:center; padding:40px 20px}
   /* belt-and-suspenders alongside body's own padding-bottom above: a real,
      non-fixed block sitting after all page content, so there's guaranteed
@@ -169,6 +169,11 @@
   .offline-region .n{font-weight:600}
   .offline-region .btn{margin:10px 0 0; padding:12px}
   .offline-region .back{margin:8px 0 0; padding:4px 0; color:var(--danger); font-size:14px}
+  .problem{max-width:608px; margin:16px auto; padding:14px; border:1px solid var(--danger); border-radius:14px; background:var(--card); font-size:14px}
+  .problem b{color:var(--danger)}
+  body>.problem{margin:16px 16px 0}
+  .usage{display:flex; justify-content:space-between; gap:12px; padding:10px 2px; border-bottom:1px solid var(--line); font-size:14px}
+  .usage + small{display:block; margin-top:8px}
   .photo-preview{width:100%; border-radius:12px; margin-bottom:10px; display:block}
 </style>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -179,6 +184,7 @@
   <h1 id="app-title">Animals of the World</h1>
   <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
 </header>
+<div id="storage-problem" class="problem" role="alert" hidden></div>
 <main id="app"></main>
 <div class="nav-spacer" aria-hidden="true"></div>
 
@@ -190,6 +196,8 @@
 <div class="toast" id="toast"></div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="storage.js"></script>
+<script src="backup.js"></script>
 <script>
 // explicit, rather than relying on Leaflet's own script-tag auto-detection
 if(typeof L!=='undefined') L.Icon.Default.imagePath='vendor/leaflet/images/';
@@ -208,7 +216,7 @@ let REGIONS = [];
 let allDownloadBytes = 0; // less than the regions' sum, since they share photos
 let SPECIES = [];
 let speciesById = {};
-const FIRST_REGION='southern-africa'; // the only region there was before regions existed
+const FIRST_REGION=Store.FIRST_REGION;
 
 async function fetchJson(file){
   const res = await fetch(file);
@@ -243,27 +251,116 @@ function speciesIn(regionId){
   return regionId===FIRST_REGION ? list : list.sort((a,b)=>nameIn(a,regionId).localeCompare(nameIn(b,regionId)));
 }
 
-/* ---------- Data store (local, on-device) ---------- */
-const KEY='wildlog_sightings_v1';
-function loadSightings(){ try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]} }
-function saveSightings(a){ localStorage.setItem(KEY, JSON.stringify(a)); }
-// Every sighting stores the region it was made in. Those from before there were
-// regions, on this device or in an old backup, are all from Southern Africa.
-function withRegion(s){ return s.region ? s : {...s, region:FIRST_REGION}; }
-function addMissingRegions(){
-  const all=loadSightings();
-  if(all.every(s=>s.region)) return;
-  // If storage is too full to add them, the old list stays as it was and this
-  // runs again at the next start.
-  try{ saveSightings(all.map(withRegion)); }catch(e){ console.warn('Could not add regions to sightings', e); }
-}
-addMissingRegions();
-function sightingsFor(id){ return loadSightings().map(withRegion).filter(s=>s.speciesId===id).sort((a,b)=>b.date-a.date); }
+/* ---------- Sightings (kept by Store, see storage.js) ---------- */
+function sightingsFor(id){ return Store.sightings().filter(s=>s.speciesId===id).sort((a,b)=>b.date-a.date); }
 // species id -> number of sightings in a region
 function sightingCounts(regionId){
   const counts=new Map();
-  for(const s of loadSightings()) if(withRegion(s).region===regionId) counts.set(s.speciesId,(counts.get(s.speciesId)||0)+1);
+  for(const s of Store.sightings()) if(s.region===regionId) counts.set(s.speciesId,(counts.get(s.speciesId)||0)+1);
   return counts;
+}
+function newId(){ return Date.now()+'-'+[...crypto.getRandomValues(new Uint8Array(8))].map(b=>b.toString(16).padStart(2,'0')).join(''); }
+// Why storing something failed, in words for the user.
+function storageError(e){
+  if(e && e.name==='QuotaExceededError') return 'There is no space left for this app on this device. Free some space on the device, or remove an offline download in Settings.';
+  if(e && e.name==='StorageNotReady') return 'The storage on this device could not be opened. Close the app completely and open it again.';
+  return 'The device reported a storage problem'+(e && e.message ? ` (${e.message})` : '')+'.';
+}
+const STORAGE_PROBLEMS={
+  upgrade:'Your sightings could not be moved to the new storage yet. Nothing has been deleted, but you can’t add or change sightings until this works. Free some space on the device, then try again.',
+  unreadable:'An older list of sightings on this device is damaged and could not be read. It has been left as it is.',
+  unavailable:'This browser does not let the app store anything, so sightings can’t be saved. Private browsing can cause this.',
+};
+function showStorageProblem(){
+  const el=document.getElementById('storage-problem'), problem=Store.problem();
+  el.hidden=!problem;
+  el.innerHTML=problem ? `${STORAGE_PROBLEMS[problem]}${problem==='unreadable'?'':'<button class="btn secondary" onclick="retryStorage()">Try again</button>'}` : '';
+}
+async function retryStorage(){ await Store.open(); showStorageProblem(); if(view.name!=='log') render(); }
+
+/* ---------- Photos of sightings ---------- */
+// Cards only name their photo; the picture is read from storage when it comes
+// near the screen and let go again when it is far away, so that a long list with
+// hundreds of photos doesn't fill the phone's memory.
+const photoObserver=new IntersectionObserver(entries=>{
+  for(const {target:img, isIntersecting} of entries) isIntersecting ? showPhoto(img) : dropPhoto(img);
+},{rootMargin:'1000px 0px'});
+const shownPhotos=new Set();
+async function showPhoto(img){
+  if(img.src || img.dataset.wanted) return;
+  img.dataset.wanted='1';
+  const file=await Store.photoFile(img.dataset.photo).catch(()=>null);
+  if(!img.dataset.wanted || !img.isConnected) return;
+  if(!file){ img.outerHTML='<div class="flag">This photo could not be read.</div>'; return; }
+  img.src=URL.createObjectURL(file);
+  shownPhotos.add(img);
+}
+function dropPhoto(img){
+  delete img.dataset.wanted;
+  if(!shownPhotos.delete(img)) return;
+  if(img.naturalWidth) img.style.aspectRatio=`${img.naturalWidth}/${img.naturalHeight}`; // keep its place
+  URL.revokeObjectURL(img.src); img.removeAttribute('src');
+}
+function watchPhotos(){ document.querySelectorAll('img[data-photo]').forEach(img=>photoObserver.observe(img)); }
+function dropAllPhotos(){ photoObserver.disconnect(); [...shownPhotos].forEach(dropPhoto); }
+function sightingPhoto(id){
+  if(!id) return '';
+  if(!Store.hasFile(id)) return '<div class="flag" style="margin-top:8px">The photo is not on this device. Import a full backup to get it back.</div>';
+  const p=Store.photo(id)||{};
+  return `<img data-photo="${escapeHtml(id)}" alt="" style="aspect-ratio:${p.width>0&&p.height>0 ? p.width+'/'+p.height : '4/3'}" onload="this.style.aspectRatio='auto'">`;
+}
+
+const PHOTO_MAX_EDGE=1600, PHOTO_TARGET_BYTES=400e3;
+// Date and time the photo was taken, from the EXIF data of a JPEG or HEIC, as
+// local time ("2026-08-10T07:31:05", plus "+02:00" if known); '' if missing.
+function exifTakenAt(buffer){
+  const bytes=new Uint8Array(buffer), data=new DataView(buffer);
+  const EXIF=[0x45,0x78,0x69,0x66,0,0];
+  for(let at=bytes.indexOf(EXIF[0]); at!==-1 && at<bytes.length-16; at=bytes.indexOf(EXIF[0],at+1)){
+    if(!EXIF.every((b,i)=>bytes[at+i]===b)) continue;
+    const tiff=at+6, order=data.getUint16(tiff);
+    if(order!==0x4949 && order!==0x4D4D) continue;
+    const le=order===0x4949;
+    try{
+      const entries=dir=>{
+        const found={}, count=data.getUint16(tiff+dir,le);
+        for(let i=0;i<count;i++){ const e=tiff+dir+2+12*i; found[data.getUint16(e,le)]={at:e+8, count:data.getUint32(e+4,le)}; }
+        return found;
+      };
+      const text=(e,length)=>e && e.count>=length ? String.fromCharCode(...bytes.subarray(tiff+data.getUint32(e.at,le), tiff+data.getUint32(e.at,le)+length)) : '';
+      const pointer=entries(data.getUint32(tiff+4,le))[0x8769];
+      if(!pointer) return '';
+      const exif=entries(data.getUint32(pointer.at,le));
+      const m=text(exif[0x9003],19).match(/^(\d{4}):(\d\d):(\d\d) (\d\d:\d\d:\d\d)$/);
+      if(!m || m[1]==='0000') return '';
+      const zone=text(exif[0x9011],6);
+      return `${m[1]}-${m[2]}-${m[3]}T${m[4]}${/^[+-]\d\d:\d\d$/.test(zone)?zone:''}`;
+    }catch(e){ return ''; }
+  }
+  return '';
+}
+// Reads the details of the chosen file, then makes the smaller copy we keep.
+async function preparePhoto(file){
+  const takenAt=await file.arrayBuffer().then(exifTakenAt).catch(()=>'');
+  const url=URL.createObjectURL(file), img=new Image(), canvas=document.createElement('canvas');
+  try{
+    img.src=url; await img.decode();
+    const w=img.naturalWidth, h=img.naturalHeight;
+    let blob;
+    // lower the quality first, then the size, until it is small enough
+    shrink: for(const edge of [PHOTO_MAX_EDGE, 1400, 1200]){
+      const scale=Math.min(1, edge/Math.max(w,h));
+      canvas.width=Math.round(w*scale); canvas.height=Math.round(h*scale);
+      canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+      for(const quality of [.85,.75,.65,.55]){
+        blob=await new Promise(r=>canvas.toBlob(r,'image/jpeg',quality));
+        if(!blob) throw new Error('Could not compress the photo');
+        if(blob.size<=PHOTO_TARGET_BYTES) break shrink;
+      }
+    }
+    return {file:blob, photo:Store.newPhoto('p-'+newId(), {originalName:file.name||'', takenAt, originalWidth:w, originalHeight:h,
+      type:blob.type, size:blob.size, width:canvas.width, height:canvas.height})};
+  } finally { URL.revokeObjectURL(url); canvas.width=canvas.height=0; }
 }
 
 /* ---------- App state / rendering ---------- */
@@ -279,6 +376,7 @@ function openSpecies(id, regionId){ go('species',{id, region:regionId}); }
 function render(){
   if(view.name==='regions') region=null;
   if(view.name==='guide' && !region) view={name:'regions'};
+  dropAllPhotos();
   app.className='fade'; app.innerHTML='';
   const n=view.name;
   if(n==='regions') renderRegions();
@@ -289,6 +387,7 @@ function render(){
   else if(n==='log') renderLog(view.arg);
   else if(n==='dex') renderDex();
   else if(n==='settings') renderSettings();
+  watchPhotos();
   const inside=region && ['guide','category','subcategory','species','log'].includes(view.name);
   document.getElementById('logo').src=`icons/header-${inside?region:'world'}.png`;
   document.getElementById('app-title').textContent='Animals of '+(inside?regionName(region):'the World');
@@ -480,42 +579,47 @@ function renderSpecies({id, region:wanted}){
 function sightingCard(g, showName){
   const s=speciesById[g.speciesId];
   const d=new Date(g.date);
-  const loc = g.lat!=null ? `${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : 'No location';
-  const maplink = g.lat!=null ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
+  const loc = hasLocation(g) ? `${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : 'No location';
+  const maplink = hasLocation(g) ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
   return `<div class="sighting">
     <div class="meta">
       ${showName?`<b style="color:var(--ink)">${s?nameIn(s,g.region):'Not in the guide: '+escapeHtml(String(g.speciesId))}</b><span>${escapeHtml(regionName(g.region))}</span>`:''}
       <span>${d.toLocaleDateString()} ${d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</span>
       <span>${loc}${maplink}</span>
     </div>
-    ${g.notes?`<div>${escapeHtml(g.notes)}</div>`:''}
-    ${g.photo?`<img src="${g.photo}" alt="">`:''}
+    ${g.notes?`<div>${escapeHtml(String(g.notes))}</div>`:''}
+    ${sightingPhoto(g.photoId)}
     <div style="margin-top:8px; display:flex; gap:16px">
-      <button class="back" onclick="go('log',{editId:'${g.id}'})">Edit</button>
-      <button class="back" style="color:var(--danger)" onclick="delSighting('${g.id}')">Delete</button>
+      <button class="back" onclick="go('log',{editId:${jsArg(g.id)}})">Edit</button>
+      <button class="back" style="color:var(--danger)" onclick="delSighting(${jsArg(g.id)})">Delete</button>
     </div>
   </div>`;
 }
 
-let draft={lat:null,lng:null,acc:null,photo:null};
+// The photo of a draft: photoId is the stored one, newPhoto {photo, file} one
+// that was just chosen, preparing a promise while that is being compressed.
+let draft={};
+// What the user entered when saving failed. Kept until it is saved or discarded,
+// so they can go to Settings to make space and come back.
+let unsaved=null;
+function discardUnsaved(){ unsaved=null; go('log'); }
 function renderLog(arg){
   setNav('log');
-  const editId = (arg && typeof arg==='object' && arg.editId) ? arg.editId : null;
-  const editing = editId ? loadSightings().map(withRegion).find(s=>s.id===editId) : null;
-  if(editId && !editing) return go('log'); // stale edit link -- start fresh rather than break
-  const preId = editing ? editing.speciesId : (typeof arg==='string' ? arg : null);
-  draft = editing
-    ? {lat:editing.lat, lng:editing.lng, acc:editing.acc, photo:editing.photo}
-    : {lat:null,lng:null,acc:null,photo:null};
+  let editId = (arg && typeof arg==='object' && arg.editId) ? arg.editId : null;
+  const kept = unsaved && (arg===undefined || editId && editId===unsaved.editId) ? unsaved : null;
+  if(kept) editId=kept.editId;
+  const editing = editId ? Store.sighting(editId) : null;
+  if(editId && !editing){ unsaved=null; return go('log'); } // stale edit link -- start fresh rather than break
+  const preId = kept ? kept.speciesId : editing ? editing.speciesId : (typeof arg==='string' ? arg : null);
+  draft = kept ? kept.draft : editing
+    ? {lat:editing.lat, lng:editing.lng, acc:editing.acc, photoId:editing.photoId}
+    : {lat:null,lng:null,acc:null,photoId:null};
   pickMapInstance=null; pickMarker=null; pickedLatLng=null;
 
   logEditing=editing;
-  logRegion=editing ? editing.region : region || [localStorage.getItem(LAST_REGION_KEY)].find(regionInfo) || FIRST_REGION;
+  logRegion=kept ? kept.region : editing ? editing.region : region || [Store.pref(LAST_REGION_KEY)].find(regionInfo) || FIRST_REGION;
   const regionIds=[...new Set([...REGIONS.map(r=>r.id), logRegion])];
   const example=(regionInfo(logRegion)||REGIONS[0]).example;
-  const photoPreview = draft.photo
-    ? `<img class="photo-preview" id="photo-preview" src="${draft.photo}" alt=""><button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>`
-    : '';
   app.innerHTML=`<h2>${editing?'Edit sighting':'Log a sighting'}</h2>
     <label>Region</label>
     <select id="f-region" onchange="setLogRegion(this.value)">${regionIds.map(r=>`<option value="${escapeHtml(r)}" ${r===logRegion?'selected':''}>${escapeHtml(regionName(r))}</option>`).join('')}</select>
@@ -553,16 +657,20 @@ function renderLog(arg){
     <label>Date &amp; time</label>
     <input type="datetime-local" id="f-date">
     <label>Notes</label>
-    <textarea id="f-notes" placeholder="Behaviour, group size, weather, who you were with…">${editing?escapeHtml(editing.notes||''):''}</textarea>
+    <textarea id="f-notes" placeholder="Behaviour, group size, weather, who you were with…">${kept?escapeHtml(kept.notes):editing?escapeHtml(String(editing.notes||'')):''}</textarea>
     <label>Photo (optional)</label>
-    <div id="photo-preview-wrap">${photoPreview}</div>
+    <div id="photo-preview-wrap"></div>
     <input type="file" accept="image/*" id="f-photo" onchange="grabPhoto(event)">
-    <button class="btn" onclick="saveSighting(${editId?`'${editId}'`:'null'})">${editing?'Save changes':'Save sighting'}</button>
-    ${editing?`<button class="btn ghost" type="button" style="color:var(--danger);margin-top:8px" onclick="deleteEditingSighting('${editId}')">Delete sighting</button>`:''}`;
+    <div id="save-error" class="problem" role="alert" hidden></div>
+    <button class="btn" id="save-btn" onclick="saveSighting(${jsArg(editId)})">${editing?'Save changes':'Save sighting'}</button>
+    ${kept?'<button class="btn ghost" type="button" onclick="discardUnsaved()">Discard and start over</button>':''}
+    ${editing?`<button class="btn ghost" type="button" style="color:var(--danger);margin-top:8px" onclick="deleteEditingSighting(${jsArg(editId)})">Delete sighting</button>`:''}`;
 
   const dt = editing ? new Date(editing.date) : new Date();
   dt.setMinutes(dt.getMinutes()-dt.getTimezoneOffset());
-  document.getElementById('f-date').value=dt.toISOString().slice(0,16);
+  document.getElementById('f-date').value=kept ? kept.when : dt.toISOString().slice(0,16);
+  if(kept) showSaveError(kept.error);
+  showDraftPhoto();
   updateLocationDisplay();
 }
 let logRegion=null, logEditing=null;
@@ -686,63 +794,92 @@ function grabGPS(){
     updateLocationDisplay();
   }, err=>{ el.textContent='Could not get location: '+err.message; }, {enableHighAccuracy:true, timeout:15000, maximumAge:0});
 }
-function grabPhoto(e){
+async function grabPhoto(e){
   const file=e.target.files[0]; if(!file) return;
-  const reader=new FileReader();
-  reader.onload=()=>{ resizeImage(reader.result, 1024, d=>{
-    draft.photo=d;
-    const wrap=document.getElementById('photo-preview-wrap');
-    if(wrap) wrap.innerHTML=`<img class="photo-preview" id="photo-preview" src="${d}" alt=""><button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>`;
-    toast('Photo attached');
-  }); };
-  reader.readAsDataURL(file);
+  const d=draft;
+  const preparing=d.preparing=preparePhoto(file);
+  showDraftPhoto();
+  let result=null, failed=false;
+  try{ result=await preparing; }catch(err){ failed=true; console.warn('Could not read the photo', err); }
+  if(d.preparing!==preparing) return; // removed, or another one chosen meanwhile
+  d.preparing=null;
+  if(result) d.newPhoto=result;
+  if(d!==draft || !document.getElementById('photo-preview-wrap')) return;
+  showDraftPhoto();
+  if(failed){
+    document.getElementById('f-photo').value='';
+    showSaveError('This photo could not be read, so it was not attached. Try another photo, or a JPEG copy of it.', 'Photo not attached');
+  } else toast('Photo attached');
 }
 function removeDraftPhoto(){
-  draft.photo=null;
-  const wrap=document.getElementById('photo-preview-wrap');
-  if(wrap) wrap.innerHTML='';
-  const input=document.getElementById('f-photo');
-  if(input) input.value='';
+  draft.preparing=draft.newPhoto=draft.photoId=null;
+  document.getElementById('f-photo').value='';
+  showDraftPhoto();
 }
-function resizeImage(dataUrl, max, cb){
-  const img=new Image();
-  img.onload=()=>{
-    let{width:w,height:h}=img;
-    if(w>max||h>max){ const r=Math.min(max/w,max/h); w=Math.round(w*r); h=Math.round(h*r); }
-    const cv=document.createElement('canvas'); cv.width=w; cv.height=h;
-    cv.getContext('2d').drawImage(img,0,0,w,h);
-    cb(cv.toDataURL('image/jpeg',0.8));
-  };
-  img.src=dataUrl;
+let previewUrl=null;
+async function showDraftPhoto(){
+  const d=draft, wrap=document.getElementById('photo-preview-wrap');
+  const remove='<button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>';
+  if(previewUrl){ URL.revokeObjectURL(previewUrl); previewUrl=null; }
+  if(d.preparing){ wrap.innerHTML='<small class="note">Preparing photo…</small>'; return; }
+  if(!d.newPhoto && !d.photoId){ wrap.innerHTML=''; return; }
+  if(!d.newPhoto && !Store.hasFile(d.photoId)){ wrap.innerHTML=sightingPhoto(d.photoId)+remove; return; }
+  const file=d.newPhoto ? d.newPhoto.file : await Store.photoFile(d.photoId).catch(()=>null);
+  if(d!==draft || d.preparing || !wrap.isConnected || !(d.newPhoto || d.photoId)) return;
+  if(!file){ wrap.innerHTML='<div class="flag">This photo could not be read.</div>'+remove; return; }
+  if(previewUrl) URL.revokeObjectURL(previewUrl);
+  previewUrl=URL.createObjectURL(file);
+  wrap.innerHTML=`<img class="photo-preview" id="photo-preview" src="${previewUrl}" alt="">${remove}`;
 }
-function saveSighting(editId){
-  const sp=document.getElementById('f-species').value;
-  if(!sp){ toast('Choose a species first'); return; }
-  const date=new Date(document.getElementById('f-date').value).getTime()||Date.now();
-  const notes=document.getElementById('f-notes').value.trim();
-  const arr=loadSightings();
-  if(editId){
-    const idx=arr.findIndex(s=>s.id===editId);
-    if(idx===-1){ toast('Could not find that sighting'); go('dex'); return; }
-    arr[idx]={...arr[idx], speciesId:sp, region:logRegion, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo};
-    saveSightings(arr);
-    toast('Sighting updated');
-  } else {
-    arr.push({id:'s'+Date.now(), speciesId:sp, region:logRegion, date, lat:draft.lat, lng:draft.lng, acc:draft.acc, notes, photo:draft.photo});
-    saveSightings(arr);
-    toast('Sighting saved');
+function showSaveError(message, title){
+  const el=document.getElementById('save-error');
+  el.innerHTML=`<b>${title||'Not saved'}</b><br>${escapeHtml(message)}${title?'':'<br>Everything you entered is still here.'}`;
+  el.hidden=false;
+  el.scrollIntoView({block:'center'});
+}
+async function saveSighting(editId){
+  const speciesId=document.getElementById('f-species').value;
+  if(!speciesId){ toast('Choose a species first'); return; }
+  const button=document.getElementById('save-btn');
+  if(button.disabled) return;
+  const d=draft, when=document.getElementById('f-date').value, notes=document.getElementById('f-notes').value;
+  const regionId=logRegion, before=editId ? Store.sighting(editId) : null;
+  if(editId && !before){ toast('Could not find that sighting'); go('dex'); return; }
+  const label=button.textContent;
+  button.disabled=true; button.textContent='Saving…';
+  document.getElementById('save-error').hidden=true;
+  if(d.preparing){
+    await d.preparing.catch(()=>{});
+    await new Promise(r=>setTimeout(r)); // let grabPhoto() finish first
+    if(!d.newPhoto || d.preparing){ button.disabled=false; button.textContent=label; return; } // it says why
   }
-  if(speciesById[sp] && speciesById[sp].regions[logRegion]) openSpecies(sp, logRegion);
+  // a retry after a failure must not become a second sighting
+  const id=before ? before.id : d.id || (d.id='s'+newId());
+  const sighting={...before, id, speciesId, region:regionId, date:new Date(when).getTime()||Date.now(),
+    lat:d.lat, lng:d.lng, acc:d.acc, notes:notes.trim(), photoId:d.newPhoto ? d.newPhoto.photo.id : d.photoId};
+  try{ await Store.put([{sighting, ...d.newPhoto}]); }
+  catch(e){
+    console.error('Could not save the sighting', e);
+    unsaved={editId, speciesId, region:regionId, when, notes, draft:d, error:storageError(e)};
+    if(button.isConnected){ button.disabled=false; button.textContent=label; showSaveError(unsaved.error); }
+    else alert('The sighting was not saved. '+unsaved.error+' Open Log to try again; everything you entered is still there.');
+    return;
+  }
+  if(unsaved && unsaved.draft===d) unsaved=null;
+  Store.protect();
+  toast(editId ? 'Sighting updated' : 'Sighting saved');
+  if(!button.isConnected) return; // the user has moved on
+  if(speciesById[speciesId] && speciesById[speciesId].regions[regionId]) openSpecies(speciesId, regionId);
   else go('dex');
 }
-function delSighting(id){
-  if(!confirm('Delete this sighting?')) return;
-  saveSightings(loadSightings().filter(s=>s.id!==id));
-  render();
+async function removeSighting(id){
+  if(!confirm('Delete this sighting?')) return false;
+  try{ await Store.remove(id); return true; }
+  catch(e){ alert('The sighting was not deleted. '+storageError(e)); return false; }
 }
-function deleteEditingSighting(id){
-  if(!confirm('Delete this sighting?')) return;
-  saveSightings(loadSightings().filter(s=>s.id!==id));
+async function delSighting(id){ if(await removeSighting(id)) render(); }
+async function deleteEditingSighting(id){
+  if(!await removeSighting(id)) return;
   toast('Sighting deleted');
   go('dex');
 }
@@ -750,14 +887,14 @@ function deleteEditingSighting(id){
 /* ---------- My Sightings: chronological / by category / by region / map ---------- */
 const DEX_VIEWS=[['time','Chronological'],['category','By Category'],['region','By Region'],['map','Map View']];
 const DEX_VIEW_KEY='wildlog_dex_view';
-let dexView=localStorage.getItem(DEX_VIEW_KEY);
+let dexView=Store.pref(DEX_VIEW_KEY);
 if(!DEX_VIEWS.some(v=>v[0]===dexView)) dexView='time';
-function setDexView(v){ dexView=v; localStorage.setItem(DEX_VIEW_KEY,v); render(); }
+function setDexView(v){ dexView=v; Store.setPref(DEX_VIEW_KEY,v); render(); }
 
 function renderDex(){
   setNav('dex');
   if(dexMap){ dexMap.remove(); dexMap=null; }
-  const all=loadSightings().map(withRegion).sort((a,b)=>b.date-a.date);
+  const all=Store.sightings().sort((a,b)=>b.date-a.date);
   const seen=new Set(all.map(s=>s.speciesId));
   let h=`<h2>My sightings</h2>`;
   if(!all.length){
@@ -888,6 +1025,7 @@ function initDexMap(all){
     document.getElementById('dex-map-picked').innerHTML = picked.length
       ? `<h2>${picked.length} sighting${picked.length===1?'':'s'} here</h2>`+picked.map(g=>sightingCard(g,true)).join('')
       : located.length ? '<p class="empty" style="padding:20px">Tap a dot to see the sighting.</p>' : '';
+    watchPhotos();
   };
   // Pick by distance from the tap: easier than hitting a small dot with a
   // finger, and it returns every sighting where several dots overlap.
@@ -943,6 +1081,11 @@ function renderSettings(){
   app.innerHTML=`<button class="back" onclick="go('guide')">‹ Back</button>
     <h2>Settings</h2>
 
+    <h2>Space used on this device</h2>
+    <div class="usage"><span>My photos</span><b id="usage-photos"></b></div>
+    <div class="usage"><span>Offline downloads</span><b id="usage-offline">…</b></div>
+    <small class="note" id="usage-protected"></small>
+
     <h2>Offline access</h2>
     <p class="blurb">A region's text, thumbnails and distribution maps are saved for offline use when you first open it. Full-size photos are saved as you view each species, or you can fetch them all now, handy before heading out of signal range.</p>
     <button class="btn secondary" data-download onclick="downloadPhotos(this)">Download all (${formatSize(allDownloadBytes)})</button>
@@ -954,13 +1097,31 @@ function renderSettings(){
     </div>`).join('')}
 
     <h2>Backup</h2>
-    <p class="blurb">Your sightings are stored on this device. Export a backup regularly, and to move to a new phone.</p>
-    <button class="btn" onclick="exportData()">Export backup (.json)</button>
-    <label>Import a backup</label>
-    <input type="file" accept="application/json" id="imp" onchange="importData(event)">
+    <p class="blurb">Your sightings are stored on this device only. Make a backup regularly, and to move to a new phone. A full backup includes your photos; a quick backup only the sightings, so it is small enough to send easily.</p>
+    <button class="btn" data-backup onclick="exportData(this,true)">Full backup</button>
+    <button class="btn secondary" data-backup onclick="exportData(this,false)">Quick backup</button>
+    <div id="backup-ready"></div>
+    <label for="imp">Import a backup (.zip, or an older .json)</label>
+    <input type="file" accept=".zip,.json,application/zip,application/json" data-backup id="imp" onchange="importData(event)">
+    <small class="note" id="import-status"></small>
     <button class="btn ghost" onclick="wipe()" style="margin-top:24px;color:var(--danger)">Erase all sightings</button>
-    <p><small class="note">Prototype v0.1 — ${SPECIES.length} species. Photos are stored in the browser, so keep backups.</small></p>`;
+    <p><small class="note">Prototype v0.1 — ${SPECIES.length} species. Everything is stored in the browser, so keep backups.</small></p>`;
   showOfflineStatus().catch(()=>{});
+  showUsage().catch(()=>{});
+}
+async function showUsage(){
+  const {count, bytes}=Store.photoUsage();
+  document.getElementById('usage-photos').textContent=count ? `${count} photo${count===1?'':'s'}, ${formatSize(bytes)}` : 'None';
+  const isProtected=await Store.isProtected(), note=document.getElementById('usage-protected');
+  if(note) note.textContent=isProtected ? 'This device has agreed not to clear the app’s data when it runs low on space.'
+    : 'This device may clear the app’s data when it runs low on space, so keep a recent backup.';
+  if(!('caches' in window)) return;
+  let total=0;
+  for(const res of await (await caches.open(IMAGE_CACHE)).matchAll()){
+    total+=Number(res.headers.get('content-length')) || (await res.blob()).size;
+  }
+  const el=document.getElementById('usage-offline');
+  if(el) el.textContent=total ? formatSize(total) : 'None';
 }
 function showSettings(){ go('settings'); }
 
@@ -985,7 +1146,7 @@ function changeOpenedRegions(change){
   }).catch(e=>console.warn('Could not store the opened regions', e));
 }
 function noteRegionOpened(id){
-  localStorage.setItem(LAST_REGION_KEY, id);
+  Store.setPref(LAST_REGION_KEY, id);
   if(openedRegions && openedRegions.has(id)) return;
   changeOpenedRegions(set=>set.add(id)).then(fillSmallImages);
 }
@@ -1031,6 +1192,7 @@ async function removeDownload(id){
     toast(`Removed. Your sightings are still here.`);
   }catch(e){ toast('Could not remove the pictures'); }
   showOfflineStatus().catch(()=>{});
+  if(view.name==='settings') showUsage().catch(()=>{});
 }
 async function saveImage(cache, url){
   for(let attempt=0; attempt<3; attempt++){
@@ -1052,7 +1214,7 @@ async function downloadPhotos(btn, regionId){
   let failed=0;
   try{
     // Ask the browser not to clear saved pictures when the device runs low on space.
-    if(navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(()=>{});
+    Store.protect();
     await changeOpenedRegions(set=>ids.forEach(id=>set.add(id)));
     const cache=await caches.open(IMAGE_CACHE), have=await savedImageUrls();
     const list=[...new Set(ids.flatMap(imageUrls))].filter(u=>!have.has(u));
@@ -1073,35 +1235,79 @@ async function downloadPhotos(btn, regionId){
   buttons.forEach(b=>{ b.disabled=false; });
   btn.textContent=idleLabel;
   showOfflineStatus().catch(()=>{});
+  if(view.name==='settings') showUsage().catch(()=>{});
 }
-function exportData(){
-  const blob=new Blob([JSON.stringify({app:'wildlog',v:1,exported:Date.now(),sightings:loadSightings().map(withRegion)},null,2)],{type:'application/json'});
-  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
-  a.download='wildlog-backup-'+new Date().toISOString().slice(0,10)+'.json'; a.click();
+let backupUrl=null;
+function setBackupBusy(busy){ document.querySelectorAll('[data-backup]').forEach(el=>{ el.disabled=busy; }); }
+async function exportData(btn, withPhotos){
+  const label=btn.textContent;
+  setBackupBusy(true);
+  try{
+    const {blob, name, photos, missing}=await Backup.create({withPhotos, regions:REGIONS.map(({id,name})=>({id,name})),
+      onProgress:(done,total)=>{ btn.textContent=`Preparing… ${done}/${total}`; }});
+    if(backupUrl) URL.revokeObjectURL(backupUrl);
+    backupUrl=URL.createObjectURL(blob);
+    const ready=document.getElementById('backup-ready');
+    if(ready){
+      const n=Store.sightings().length;
+      ready.innerHTML=`<div class="offline-region"><div class="n">Backup ready</div>
+        <small class="note">${n} sighting${n===1?'':'s'}, ${withPhotos?`${photos} photo${photos===1?'':'s'}`:'no photos'}, ${blob.size<1e5?Math.ceil(blob.size/1000)+' KB':formatSize(blob.size)}.</small>
+        ${missing?`<div class="flag">${missing} photo${missing===1?' is':'s are'} not on this device, so not in this backup.</div>`:''}
+        <a class="btn secondary" style="text-align:center;text-decoration:none" href="${backupUrl}" download="${name}">Save the file again</a></div>`;
+      ready.querySelector('a').click();
+    }
+  }catch(e){
+    console.error('Could not make a backup', e);
+    alert('Could not make a backup. '+(e.forUser ? e.message : storageError(e)));
+  }
+  setBackupBusy(false);
+  btn.textContent=label;
 }
-function importData(e){
-  const f=e.target.files[0]; if(!f) return;
-  const r=new FileReader();
-  r.onload=()=>{ try{
-    const d=JSON.parse(r.result); if(!Array.isArray(d.sightings)) throw 0;
-    const cur=loadSightings(); const ids=new Set(cur.map(s=>s.id));
-    let added=0; for(const s of d.sightings){ if(!ids.has(s.id)){ cur.push(withRegion(s)); added++; } }
-    saveSightings(cur); toast('Imported '+added+' sightings'); go('dex');
-  }catch(err){ alert('Could not read that backup file.'); } };
-  r.readAsText(f);
+async function importData(e){
+  const file=e.target.files[0]; if(!file) return;
+  const status=document.getElementById('import-status');
+  const added=r=>`Imported ${r.added} sighting${r.added===1?'':'s'}`+(r.restored ? `, restored ${r.restored} photo${r.restored===1?'':'s'}` : '');
+  setBackupBusy(true);
+  try{
+    const result=await Backup.restore(file, (done,total)=>{ status.textContent=`Importing… ${done}/${total}`; });
+    Store.protect();
+    toast(added(result));
+    if(result.unreadable) alert(`${result.unreadable} photo${result.unreadable===1?'':'s'} in this backup could not be read. The sightings were imported without ${result.unreadable===1?'it':'them'}.`);
+    if(status.isConnected) go('dex');
+  }catch(err){
+    console.error('Could not import the backup', err);
+    alert(err.forUser ? err.message
+      : err.imported ? `The import stopped before the end. ${added(err.imported)}. ${storageError(err)} Then import the same file again to get the rest.`
+      : 'Could not read that backup file.');
+    if(status.isConnected){ status.textContent=''; e.target.value=''; showUsage().catch(()=>{}); }
+  }
+  setBackupBusy(false);
 }
-function wipe(){ if(confirm('Erase ALL sightings? This cannot be undone.')){ localStorage.removeItem(KEY); toast('All sightings erased'); go('guide'); } }
+async function wipe(){
+  if(!confirm('Erase ALL sightings and their photos? This cannot be undone.')) return;
+  try{ await Store.eraseAll(); }catch(e){ alert('The sightings were not erased. '+storageError(e)); return; }
+  unsaved=null; showStorageProblem();
+  toast('All sightings erased'); go('guide');
+}
 
 /* ---------- helpers ---------- */
+function jsArg(v){ return escapeHtml(JSON.stringify(v)); } // for use inside an onclick attribute
 function escapeHtml(s){ return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 let toastT;
 function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),1800); }
 
 app.innerHTML='<p class="empty">Loading species guide…</p>';
-loadSpeciesData().then(render).catch(err=>{
+Promise.all([loadSpeciesData(), Store.open()]).then(()=>{
+  showStorageProblem();
+  render();
+  if(Store.sightings().length) Store.protect();
+}).catch(err=>{
   app.innerHTML=`<div class="empty">Couldn't load the species guide.<br>
     <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/</small></div>`;
 });
+
+// Another tab may have changed something.
+document.addEventListener('visibilitychange', ()=>{ if(!document.hidden) Store.refresh().catch(()=>{}); });
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{

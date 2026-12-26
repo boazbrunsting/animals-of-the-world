@@ -18,14 +18,20 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   log), By Category (species seen, with counts), By Region and Map View (a dot per sighting on an
   offline map).
 - **Search**: in the guide and on the log screen, within the open/chosen region.
-- **Backup**: JSON export/import in Settings.
+- **Backup**: in Settings, a "Full backup" (.zip with a data file and separate photo
+  files) or "Quick backup" (the same without photos). All older backups still import.
 - **Offline**: service worker caches the app and data, plus the thumbnails and maps
   of regions the user has opened. Settings has "Download all" and a download (with
   its size) and remove button per region. Unopened regions are never downloaded by
   themselves; removing a download never touches sightings.
 
 ## Architecture
-- `index.html` — the whole app (single file, inline CSS/JS). (Originally wildlog.html.)
+- `index.html` — the app's screens (inline CSS/JS). (Originally wildlog.html.)
+- `storage.js` — `Store`, the only code that reads or saves the user's data. Its
+  functions are listed at the top. A future iPhone app (Capacitor) swaps in native
+  storage by providing the same functions, so never use IndexedDB or localStorage for
+  user data anywhere else.
+- `backup.js` — `Backup`, makes and imports backups (format described at the top).
 - `regions.json` — the regions: name, subcategory order, map bounds, offline basemap,
   download size (written by the build scripts). Adding a region also needs
   `icons/header-<region>.png` (listed in `sw.js`).
@@ -47,10 +53,27 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   Natural Earth (public domain) by `scripts/build_basemap.py`.
 - `sw.js` — bump `CACHE_VERSION` when the app, species.json or regions.json changes.
   Saved pictures and maps are never re-fetched: a replaced one needs a new filename.
-- User sightings live in the browser (localStorage, key `wildlog_sightings_v1`) on
-  each device — NOT in the repo. Every sighting stores its `region`; ones without
-  (older versions, old backups) are Southern Africa. Keep the storage keys and cache
-  names as they are, and never drop a sighting with an unknown species id or region.
+
+## Sightings, photos and backups
+- They live in the browser on each device (IndexedDB `wildlog`: `sightings`, `photos`
+  for details, `files` for the pictures as raw image bytes) — NOT in the repo. Not
+  Blobs, because Safari has a history of losing Blobs kept in IndexedDB.
+- Until December 2026 everything was one localStorage list, `wildlog_sightings_v1`,
+  which failed at about 5 MB. `Store.open()` moves that list over in one step, reads
+  everything back, and only then removes it. Keep this upgrade: phones may skip
+  versions. A version from before it doesn't see the moved sightings, so going back
+  to one means exporting first (it can't read .zip backups either).
+- Every sighting has a `region`; ones without (older versions, old backups) are
+  Southern Africa. Never drop a sighting with an unknown species id or region. Keep
+  the names of the storage keys, database and caches as they are.
+- Photos are at most 1600 px and 400 KB. Each has a unique `id`, an empty
+  `libraryLink` (for linking to the iPhone photo library later), and from before
+  compressing `originalName`, `takenAt`, `originalWidth` and `originalHeight`;
+  unknown ones stay blank (always so for photos from older versions).
+- Importing only adds. A sighting already on the device stays as it is, and only gets
+  its photo from the backup if it has none on the device. If the backup format
+  changes, raise `FORMAT` in `backup.js` and keep reading all earlier ones.
+- Saving can fail (full device): always tell the user and keep what they entered.
 
 ## Hard rules
 - **Data sources**: main species photos from **Wikimedia Commons** (the lead image
