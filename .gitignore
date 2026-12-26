@@ -3,3 +3,4 @@
 cache/
 
 scripts/data/ne_110m_countries.geojson
+__pycache__/
