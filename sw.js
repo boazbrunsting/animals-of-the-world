@@ -15,7 +15,7 @@
  * is therefore never re-fetched once saved, so when replacing an existing
  * image, give the new one a new filename.
  */
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v8';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = 'wildlog-images'; // same name as in index.html
 
@@ -86,7 +86,9 @@ async function fillSmallImages() {
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
-    await cache.addAll(SHELL_FILES);
+    // 'reload' skips the browser's own HTTP cache, which could otherwise store
+    // a recently loaded old copy of the app under the new version.
+    await cache.addAll(SHELL_FILES.map(u => new Request(u, {cache: 'reload'})));
     try {
       await adoptOldImages();
       await fillSmallImages();
