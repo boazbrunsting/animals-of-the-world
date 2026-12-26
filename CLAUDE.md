@@ -67,6 +67,8 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   depend on the repo name: it will be renamed to "animals-of-the-world".
 - No emojis in the UI. Dark-green theme; sand on dark green icons: a globe for the
   app and region screen, Africa inside Southern Africa, India inside India.
+  The header title follows along: "Animals of the World", "Animals of Southern
+  Africa", "Animals of India".
 - Do not commit secrets (relevant once a backend is added — use host env vars).
 
 ## Hosting

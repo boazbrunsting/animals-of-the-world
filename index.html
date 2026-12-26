@@ -176,7 +176,7 @@
 <body>
 <header>
   <img class="logo" id="logo" src="icons/header-world.png" alt="">
-  <h1>Animals of the World</h1>
+  <h1 id="app-title">Animals of the World</h1>
   <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
 </header>
 <main id="app"></main>
@@ -291,6 +291,7 @@ function render(){
   else if(n==='settings') renderSettings();
   const inside=region && ['guide','category','subcategory','species','log'].includes(view.name);
   document.getElementById('logo').src=`icons/header-${inside?region:'world'}.png`;
+  document.getElementById('app-title').textContent='Animals of '+(inside?regionName(region):'the World');
 }
 
 function renderRegions(){
