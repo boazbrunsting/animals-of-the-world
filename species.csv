@@ -139,6 +139,12 @@ Birds,Knob-Billed Duck,Sarkidiornis melanotos
 Birds,Kori Bustard,Ardeotis kori
 Birds,Lanner Falcon,Falco biarmicus
 Birds,Lappet-Faced Vulture,Torgos tracheliotus
+Birds,White-Backed Vulture,Gyps africanus
+Birds,Hooded Vulture,Necrosyrtes monachus
+Birds,White-Headed Vulture,Trigonoceps occipitalis
+Birds,Palm-Nut Vulture,Gypohierax angolensis
+Birds,Egyptian Vulture,Neophron percnopterus
+Birds,Rüppell's Vulture,Gyps rueppelli
 Birds,Laughing Dove,Streptopelia senegalensis
 Birds,Lilac-Breasted Roller,Coracias caudata
 Birds,Little Bee-Eater,Merops pusillus
@@ -314,8 +320,20 @@ Mammals,Dwarf Mongoose,Helogale parvula
 Mammals,Cape Fur Seal,Arctocephalus pusillus
 Mammals,Southern Right Whale,Eubalaena australis
 Mammals,Short-Beaked Common Dolphin,Delphinus delphis
+Mammals,Common Bottlenose Dolphin,Tursiops truncatus
+Mammals,Indo-Pacific Bottlenose Dolphin,Tursiops aduncus
+Mammals,Indian Ocean Humpback Dolphin,Sousa plumbea
+Mammals,Heaviside's Dolphin,Cephalorhynchus heavisidii
+Mammals,Dusky Dolphin,Lagenorhynchus obscurus
+Mammals,Risso's Dolphin,Grampus griseus
+Mammals,Striped Dolphin,Stenella coeruleoalba
+Mammals,Pantropical Spotted Dolphin,Stenella attenuata
+Mammals,Spinner Dolphin,Stenella longirostris
+Mammals,Fraser's Dolphin,Lagenodelphis hosei
+Mammals,Rough-Toothed Dolphin,Steno bredanensis
 Mammals,Giraffe,Giraffa camelopardalis
 Mammals,Plains Zebra,Equus quagga
+Mammals,Hartmann's Mountain Zebra,Equus zebra hartmannae
 Mammals,Elephant,Loxodonta africana
 Mammals,White Rhinoceros,Ceratotherium simum
 Mammals,Black Rhinoceros,Diceros bicornis
@@ -324,6 +342,7 @@ Mammals,Bushpig,Potamochoerus larvatus
 Mammals,Warthog,Phacochoerus africanus
 Mammals,Buffalo,Syncerus caffer
 Mammals,Blue Wildebeest,Connochaetes taurinus
+Mammals,Black Wildebeest,Connochaetes gnou
 Mammals,Red Hartebeest,Alcelaphus caama
 Mammals,Blesbok,Damaliscus pygargus phillipsi
 Mammals,Tsessebe,Damaliscus lunatus

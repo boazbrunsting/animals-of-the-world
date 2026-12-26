@@ -50,7 +50,7 @@ GBIF_API = "https://api.gbif.org/v1"
 WIKIPEDIA_SUMMARY_API = "https://en.wikipedia.org/api/rest_v1/page/summary"
 WIKIPEDIA_ACTION_API = "https://en.wikipedia.org/w/api.php"
 COMMONS_ACTION_API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "WildLog-hobby-app/0.1 (personal, non-commercial; contact: boazbrunsting@gmail.com)"
+USER_AGENT = "WildLog-hobby-app/0.1 (personal, non-commercial)"
 MIN_REQUEST_INTERVAL = 0.4  # seconds, be polite to GBIF
 MAX_IMAGE_DIM = 480
 JPEG_QUALITY = 80
@@ -78,7 +78,8 @@ DEAD_HOST_PREFIXES = ["http://houses.dicombe.com/"]
 MAMMAL_SUBCATEGORIES = [
     "Cats", "Canids & hyenas", "Other carnivores", "Elephants & hyraxes",
     "Rhinos & horses", "Antelope & other ungulates", "Pigs & hippos",
-    "Primates", "Rodents & small mammals", "Bats & shrews", "Other",
+    "Primates", "Rodents & small mammals", "Bats & shrews",
+    "Whales, dolphins & seals", "Other",
 ]
 BIRD_SUBCATEGORIES = [
     "Raptors", "Owls & nightjars", "Gamebirds", "Waterfowl", "Waders",
@@ -113,6 +114,8 @@ MAMMAL_FAMILY_SUBCAT = {
     "Molossidae": "Bats & shrews", "Rhinolophidae": "Bats & shrews",
     "Hipposideridae": "Bats & shrews", "Soricidae": "Bats & shrews",
     "Erinaceidae": "Bats & shrews",
+    "Delphinidae": "Whales, dolphins & seals", "Balaenidae": "Whales, dolphins & seals",
+    "Otariidae": "Whales, dolphins & seals",
 }
 BIRD_FAMILY_SUBCAT = {
     "Accipitridae": "Raptors", "Falconidae": "Raptors", "Pandionidae": "Raptors",

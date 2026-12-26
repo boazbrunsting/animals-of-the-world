@@ -4565,6 +4565,200 @@
     "subcategory": "Raptors"
   },
   {
+    "id": "white-backed-vulture",
+    "category": "birds",
+    "common_name": "White-Backed Vulture",
+    "scientific_name": "Gyps africanus",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 9487001,
+      "match_type": "EXACT",
+      "matched_name": "Gyps africanus Salvadori, 1865",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "The vulture most often seen at bushveld kills: a medium-large, brown to buff bird with a dark, thinly feathered neck, a blackish bill and dark eyes. The white lower back that gives it its name shows when it banks in flight or opens its wings, but is hidden at rest and absent in the darker, streaky young birds. Nests in loose groups in the crowns of tall trees, often along rivers, unlike the cliff-nesting Cape Vulture, which is bigger, paler and has honey-coloured eyes when adult. Hisses and squeals noisily in the scrum around a carcass. About 94cm long with a wingspan of around 2.2m.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin sk",
+        "source": "https://commons.wikimedia.org/wiki/File:2012-white-backed-vulture.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-backed-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/white-backed-vulture/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-backed-vulture/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "hooded-vulture",
+    "category": "birds",
+    "common_name": "Hooded Vulture",
+    "scientific_name": "Necrosyrtes monachus",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 2480715,
+      "match_type": "EXACT",
+      "matched_name": "Necrosyrtes monachus (Temminck, 1823)",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "A small, slim, dark brown vulture with a long, thin bill, a bare pinkish face and a woolly, pale hood over the back of the head and neck. The face flushes brighter red when the bird is excited. Too small to push in at a crowded carcass, it waits at the edges and picks off scraps, and will also take insects and dung. Usually alone or in pairs in the region, mostly in savanna within and around the larger reserves. In flight it looks broad-winged and short-tailed. About 65-75cm long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Hooded_vulture_(Necrosyrtes_monachus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hooded-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/hooded-vulture/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/hooded-vulture/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "white-headed-vulture",
+    "category": "birds",
+    "common_name": "White-Headed Vulture",
+    "scientific_name": "Trigonoceps occipitalis",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 2480408,
+      "match_type": "EXACT",
+      "matched_name": "Trigonoceps occipitalis (Burchell, 1824)",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "A striking, solidly built vulture with a slightly peaked white head, a pink face, an orange-red bill with a pale blue base, and a blackish body set off by a white belly. Females also show white inner wing feathers, which appear as a clear white patch in flight and are dark grey in males. Normally seen singly or in pairs, often among the first at a small carcass, and thought to kill some small prey itself. Thinly spread and largely restricted to big protected areas of savanna. About 80cm long with a wingspan of just over 2m.",
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "danpatrick",
+        "source": "https://commons.wikimedia.org/wiki/File:Trigonoceps_occipitalis_243893077.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-headed-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/white-headed-vulture/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/white-headed-vulture/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "palm-nut-vulture",
+    "category": "birds",
+    "common_name": "Palm-Nut Vulture",
+    "scientific_name": "Gypohierax angolensis",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 2480393,
+      "match_type": "EXACT",
+      "matched_name": "Gypohierax angolensis (Gmelin, 1788)",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "A small, mostly white vulture with black in the wings and a black tail tipped white, easily mistaken at a distance for an African Fish Eagle; look for the bare pinkish-red skin around the eye and the white, not chestnut, belly. Feeds largely on the fleshy husks of raffia and oil palm fruits, adding crabs, fish and other small animals. In South Africa it is a scarce resident of the raffia palm groves of northern KwaZulu-Natal, becoming more widespread northwards through Mozambique and Angola. Young birds are plain brown. About 60cm long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Steve Garvie from Dunfermline, Fife, Scotland",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Palm-nut_Vulture.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/palm-nut-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/palm-nut-vulture/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/palm-nut-vulture/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "egyptian-vulture",
+    "category": "birds",
+    "common_name": "Egyptian Vulture",
+    "scientific_name": "Neophron percnopterus",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 2480696,
+      "match_type": "EXACT",
+      "matched_name": "Neophron percnopterus (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "A small, slender vulture with dirty-white plumage, black flight feathers, a bare yellow face, a thin bill and a shaggy ruff of feathers on the nape. Overhead, the combination of black-and-white wings and a wedge-shaped white tail is distinctive; immatures are dark brown with the same outline. Known for cracking ostrich eggs by throwing stones at them. Now a rare visitor to Southern Africa, where it no longer appears to breed regularly, so any sighting is worth photographing and reporting. About 60-70cm long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rod Waddington",
+        "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Vulture,_Socotra.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/egyptian-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/egyptian-vulture/map.png",
+        "occurrence_count": 68
+      },
+      "thumb": {
+        "file": "images/egyptian-vulture/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "ruppell-s-vulture",
+    "category": "birds",
+    "common_name": "R\u00fcppell's Vulture",
+    "scientific_name": "Gyps rueppelli",
+    "subcategory": "Raptors",
+    "gbif": {
+      "taxon_key": 2480384,
+      "match_type": "FUZZY",
+      "matched_name": "Gyps rueppellii (A.E.Brehm, 1852)",
+      "rank": "SPECIES",
+      "family": "Accipitridae"
+    },
+    "description": "A large, dark vulture whose brown body feathers are edged with cream, giving adults a heavily scaled look, with a yellowish to orange bill and pale eyes. Immatures lack the bold scaling and have dark bills, and are hard to separate from young White-backed and Cape Vultures. Primarily a bird of East and West Africa, it turns up in small numbers in the region, usually among other vultures at a carcass or a Cape Vulture colony. It holds the record for the highest known bird flight, at over 11,000m. About 85-105cm long with a wingspan of up to 2.6m.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:R%C3%BCppell%27s_griffon_vulture_(Gyps_rueppelli_rueppelli)_Serengeti.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ruppell-s-vulture/primary.jpg"
+      },
+      "map": {
+        "file": "images/ruppell-s-vulture/map.png",
+        "occurrence_count": 33
+      },
+      "thumb": {
+        "file": "images/ruppell-s-vulture/thumb.jpg"
+      }
+    },
+    "flags": [
+      "low-confidence GBIF match (FUZZY, confidence=96) -> Gyps rueppellii (A.E.Brehm, 1852)"
+    ]
+  },
+  {
     "id": "laughing-dove",
     "category": "birds",
     "common_name": "Laughing Dove",
@@ -10711,7 +10905,7 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
   },
   {
     "id": "southern-right-whale",
@@ -10743,7 +10937,7 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
   },
   {
     "id": "short-beaked-common-dolphin",
@@ -10775,7 +10969,359 @@
       }
     },
     "flags": [],
-    "subcategory": "Other"
+    "subcategory": "Whales, dolphins & seals"
+  },
+  {
+    "id": "common-bottlenose-dolphin",
+    "category": "mammals",
+    "common_name": "Common Bottlenose Dolphin",
+    "scientific_name": "Tursiops truncatus",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 2440447,
+      "match_type": "EXACT",
+      "matched_name": "Tursiops truncatus (Montagu, 1821)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A big, robust, plain grey dolphin with a short, stubby beak, a tall curved dorsal fin and a paler belly that is usually unspotted. Off South Africa it is mostly met in deeper water away from the shore, while a separate inshore population lives along the central Namibian coast around Walvis Bay. Larger and heavier than the Indo-Pacific Bottlenose Dolphin, with a proportionally shorter beak. Often rides bow waves and may mix with pilot whales. Up to about 3.8m long.",
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "NASA",
+        "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-bottlenose-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/common-bottlenose-dolphin/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/common-bottlenose-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "indo-pacific-bottlenose-dolphin",
+    "category": "mammals",
+    "common_name": "Indo-Pacific Bottlenose Dolphin",
+    "scientific_name": "Tursiops aduncus",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 2440455,
+      "match_type": "EXACT",
+      "matched_name": "Tursiops aduncus (Ehrenberg, 1833)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "The dolphin most often seen surfing the breakers along the south and east coasts, from about False Bay to Mozambique. Grey above and paler below, with a fairly long, slender beak and, in many adults, dark speckling on the belly. Stays close inshore, frequently just behind the surf line, in groups ranging from a handful to several hundred. Slimmer than the Common Bottlenose Dolphin, which generally keeps further out to sea. Around 2.4-2.6m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 1.0",
+        "creator": "Aude Steiner",
+        "source": "https://commons.wikimedia.org/wiki/File:Tursiops_aduncus,_Port_River,_Adelaide,_Australia_-_2003.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indo-pacific-bottlenose-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/indo-pacific-bottlenose-dolphin/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/indo-pacific-bottlenose-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "indian-ocean-humpback-dolphin",
+    "category": "mammals",
+    "common_name": "Indian Ocean Humpback Dolphin",
+    "scientific_name": "Sousa plumbea",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 2440506,
+      "match_type": "EXACT",
+      "matched_name": "Sousa plumbea (G.Cuvier, 1829)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A shy, dark grey-brown dolphin recognised by the long, thickened hump on its back, topped by a small dorsal fin. On surfacing it tends to raise its long, thin beak clear of the water first, then arch its back strongly. Keeps to very shallow water, usually within a kilometre or so of the shore, in small groups around bays, estuaries and rocky reefs from False Bay eastwards. Rarely rides bow waves and is wary of boats. One of South Africa's most threatened marine mammals. Up to about 2.7m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Mandy",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolphin-Musandam_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-ocean-humpback-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/indian-ocean-humpback-dolphin/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/indian-ocean-humpback-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "heaviside-s-dolphin",
+    "category": "mammals",
+    "common_name": "Heaviside's Dolphin",
+    "scientific_name": "Cephalorhynchus heavisidii",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220041,
+      "match_type": "EXACT",
+      "matched_name": "Cephalorhynchus heavisidii (Gray, 1828)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A small, stocky dolphin found only along the cold west coast of Southern Africa, from around Cape Town north through Namibia to southern Angola. It has a blunt head with no obvious beak, a triangular dorsal fin, a grey front half, a dark back and tail, and a white belly with a finger-like white lobe reaching up each flank. Comes close inshore in the morning to rest and socialise, then heads out to feed at night. Quick and playful, often making high vertical leaps. Only about 1.7m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Joachim Huber from Switzerland",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolphins_at_L%C3%BCderitz,_Namibia_(3144863196).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/heaviside-s-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/heaviside-s-dolphin/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/heaviside-s-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "dusky-dolphin",
+    "category": "mammals",
+    "common_name": "Dusky Dolphin",
+    "scientific_name": "Lagenorhynchus obscurus",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220077,
+      "match_type": "EXACT",
+      "matched_name": "Lagenorhynchus obscurus (Gray, 1828)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A compact, acrobatic dolphin of the cool west coast, with a dark back, white belly, very short dark-tipped beak and two pale streaks sweeping forward along each flank from the tail. The tall, curved dorsal fin is two-toned, dark in front and pale grey behind. Known for repeated high leaps and somersaults, and quick to approach boats. Told from Heaviside's Dolphin, which shares its range, by the curved rather than triangular fin. Usually under 2m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "AllenMcC.",
+        "source": "https://commons.wikimedia.org/wiki/File:DuskyDolphin.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/dusky-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/dusky-dolphin/map.png",
+        "occurrence_count": 19
+      },
+      "thumb": {
+        "file": "images/dusky-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "risso-s-dolphin",
+    "category": "mammals",
+    "common_name": "Risso's Dolphin",
+    "scientific_name": "Grampus griseus",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220027,
+      "match_type": "EXACT",
+      "matched_name": "Grampus griseus (G.Cuvier, 1812)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A large, blunt-headed dolphin with no beak and a tall, dark, sickle-shaped dorsal fin. Dark grey when young, it turns steadily paler with age as white scars build up from squid and from the teeth of other Risso's Dolphins, so that old animals can look almost white. At close range a vertical crease down the front of the forehead is diagnostic. Lives over deep water near the edge of the continental shelf, usually in groups of up to a few dozen. Up to about 3.8m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Morgan Caygill",
+        "source": "https://commons.wikimedia.org/wiki/File:Grampus_griseus_318826478.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/risso-s-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/risso-s-dolphin/map.png",
+        "occurrence_count": 154
+      },
+      "thumb": {
+        "file": "images/risso-s-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "striped-dolphin",
+    "category": "mammals",
+    "common_name": "Striped Dolphin",
+    "scientific_name": "Stenella coeruleoalba",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220055,
+      "match_type": "EXACT",
+      "matched_name": "Stenella coeruleoalba (Meyen, 1833)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A sleek, fast oceanic dolphin with a thin dark line running from the eye along the side to beneath the tail, and a pale grey blaze sweeping up from the flank towards the dorsal fin. The back is dark bluish grey and the belly white or pinkish. Travels in tight, energetic schools well offshore, making long low leaps, and often dashes away from boats. Lacks the crisscross hourglass pattern of the Common Dolphin. Seldom seen from land except when stranded. Around 2.2-2.5m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Wanax01",
+        "source": "https://commons.wikimedia.org/wiki/File:Stenella_coeruleoalba_Ligurian_Sea_02_-_brighter.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/striped-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/striped-dolphin/map.png",
+        "occurrence_count": 148
+      },
+      "thumb": {
+        "file": "images/striped-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "pantropical-spotted-dolphin",
+    "category": "mammals",
+    "common_name": "Pantropical Spotted Dolphin",
+    "scientific_name": "Stenella attenuata",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220050,
+      "match_type": "EXACT",
+      "matched_name": "Stenella attenuata (Gray, 1846)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A slender dolphin of warm offshore water, with a long, narrow beak that is often white-tipped and a dark cape across the back that dips low in front of the dorsal fin. Adults gather pale spots over the cape, though the amount varies and calves have none at all. Found mainly off the east coast in the warm Agulhas Current, in fast-moving schools that may join Spinner Dolphins. An eager bow-rider and high leaper. Around 2-2.4m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "DavidLorieux",
+        "source": "https://commons.wikimedia.org/wiki/File:20251223_-_Dauphin_tachet%C3%A9_pantropical_-_David_Lorieux_-_Ceta%27Maore.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pantropical-spotted-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/pantropical-spotted-dolphin/map.png",
+        "occurrence_count": 20
+      },
+      "thumb": {
+        "file": "images/pantropical-spotted-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "spinner-dolphin",
+    "category": "mammals",
+    "common_name": "Spinner Dolphin",
+    "scientific_name": "Stenella longirostris",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 5220060,
+      "match_type": "EXACT",
+      "matched_name": "Stenella longirostris (Gray, 1828)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "Named for its habit of bursting from the water and twirling several times around its long axis before splashing down, a display no other dolphin in the region matches. Slim, with a very long, thin beak, an upright dorsal fin and three neat bands of colour: dark grey back, lighter grey side and white belly. A warm-water species off northern KwaZulu-Natal and Mozambique, feeding offshore at night and often resting closer in by day. About 1.8-2.1m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Gray%27s_spinner_dolphin_(Stenella_longirostris_longirostris)_Panglao_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/spinner-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/spinner-dolphin/map.png",
+        "occurrence_count": 159
+      },
+      "thumb": {
+        "file": "images/spinner-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "fraser-s-dolphin",
+    "category": "mammals",
+    "common_name": "Fraser's Dolphin",
+    "scientific_name": "Lagenodelphis hosei",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 2440493,
+      "match_type": "EXACT",
+      "matched_name": "Lagenodelphis hosei Fraser, 1956",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "A thickset dolphin with noticeably small flippers, dorsal fin and tail flukes, and a short but distinct beak. Many adults, especially males, carry a broad dark band from the face to the belly, almost like a bandit's mask, along a blue-grey side. Lives in deep, warm water off the east coast in large, tightly packed schools that churn the surface as they speed along. Rarely seen by casual observers. Up to about 2.7m long.",
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Unknown",
+        "source": "https://commons.wikimedia.org/wiki/File:Frazer%C2%B4s_dolphin_group.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/fraser-s-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/fraser-s-dolphin/map.png",
+        "occurrence_count": 4
+      },
+      "thumb": {
+        "file": "images/fraser-s-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
+  },
+  {
+    "id": "rough-toothed-dolphin",
+    "category": "mammals",
+    "common_name": "Rough-Toothed Dolphin",
+    "scientific_name": "Steno bredanensis",
+    "subcategory": "Whales, dolphins & seals",
+    "gbif": {
+      "taxon_key": 2440433,
+      "match_type": "EXACT",
+      "matched_name": "Steno bredanensis (G.Cuvier, 1828)",
+      "rank": "SPECIES",
+      "family": "Delphinidae"
+    },
+    "description": "An unusual-looking dolphin whose long beak slopes smoothly into the forehead with no crease between them, giving the head a cone-like, almost reptilian profile. Dark grey above, with white or pinkish lips and throat and often pale blotches and scars on the sides. The flippers are large and set far back. Prefers deep, warm offshore water, where small groups swim slowly side by side, sometimes skimming with the chin at the surface. Around 2.4-2.8m long.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Laurent Bouveret",
+        "source": "https://commons.wikimedia.org/wiki/File:Steno_bredanensis_LB_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rough-toothed-dolphin/primary.jpg"
+      },
+      "map": {
+        "file": "images/rough-toothed-dolphin/map.png",
+        "occurrence_count": 109
+      },
+      "thumb": {
+        "file": "images/rough-toothed-dolphin/thumb.jpg"
+      }
+    },
+    "flags": []
   },
   {
     "id": "giraffe",
@@ -10856,6 +11402,56 @@
     },
     "flags": [],
     "subcategory": "Rhinos & horses"
+  },
+  {
+    "id": "hartmann-s-mountain-zebra",
+    "category": "mammals",
+    "common_name": "Hartmann's Mountain Zebra",
+    "scientific_name": "Equus zebra hartmannae",
+    "subcategory": "Rhinos & horses",
+    "gbif": {
+      "taxon_key": 7799073,
+      "match_type": "EXACT",
+      "matched_name": "Equus zebra hartmannae Matschie, 1898",
+      "rank": "SUBSPECIES",
+      "family": "Equidae"
+    },
+    "description": "A mountain zebra of the dry, rugged escarpment of Namibia, extending into south-western Angola, with a few in the far north-west of South Africa. Look for the small fold of skin (dewlap) on the throat, the gridiron of narrow stripes over the rump, and a clean white belly; Plains Zebra has belly stripes, often brownish shadow stripes, and no dewlap. The black and off-white stripes are about equal in width on the body and ring the legs right down to the hooves. A sure-footed climber that lives in small family groups and digs for water in dry riverbeds. Stands about 1.5m at the shoulder.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Yathin S Krishnappa",
+        "source": "https://commons.wikimedia.org/wiki/File:Equus_zebra_hartmannae_-_Etosha_2015.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hartmann-s-mountain-zebra/primary.jpg"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Peter Erb",
+        "source": "https://www.gbif.org/occurrence/6234313813",
+        "publisher": "iNaturalist",
+        "file": "images/hartmann-s-mountain-zebra/spoor.jpg"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "mariekwc",
+        "source": "https://www.gbif.org/occurrence/6952067752",
+        "publisher": "iNaturalist",
+        "file": "images/hartmann-s-mountain-zebra/droppings.jpg"
+      },
+      "map": {
+        "file": "images/hartmann-s-mountain-zebra/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/hartmann-s-mountain-zebra/thumb.jpg"
+      }
+    },
+    "flags": [
+      "CSV name is a GBIF synonym of 'Equus hartmannae' -- used the accepted taxon for occurrence lookups"
+    ]
   },
   {
     "id": "elephant",
@@ -11243,6 +11839,46 @@
     },
     "flags": [],
     "subcategory": "Antelope & other ungulates"
+  },
+  {
+    "id": "black-wildebeest",
+    "category": "mammals",
+    "common_name": "Black Wildebeest",
+    "scientific_name": "Connochaetes gnou",
+    "subcategory": "Antelope & other ungulates",
+    "gbif": {
+      "taxon_key": 2441106,
+      "match_type": "EXACT",
+      "matched_name": "Connochaetes gnou (Zimmermann, 1780)",
+      "rank": "SPECIES",
+      "family": "Bovidae"
+    },
+    "description": "A dark brown to blackish antelope of the open highveld and Karoo grasslands, instantly told from the Blue Wildebeest by its long, whitish, horse-like tail. The horns sweep forward and down before hooking upwards, and there is a stiff, upright mane, a brush of bristles on the muzzle and a beard. Both sexes are horned. Found naturally only in South Africa, Lesotho and Eswatini, it was hunted to a few hundred animals before being rescued on private farms. Territorial bulls give a loud, two-part 'ge-nu' call and prance about with tails flying. Stands about 1.1-1.2m at the shoulder.",
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Bernard DUPONT from FRANCE",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Wildebeest_(Connochaetes_gnou)_(31746882054).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-wildebeest/primary.jpg"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Dewald du Plessis",
+        "source": "https://www.gbif.org/occurrence/4009856398",
+        "publisher": "iNaturalist",
+        "file": "images/black-wildebeest/droppings.jpg"
+      },
+      "map": {
+        "file": "images/black-wildebeest/map.png",
+        "occurrence_count": 300
+      },
+      "thumb": {
+        "file": "images/black-wildebeest/thumb.jpg"
+      }
+    },
+    "flags": []
   },
   {
     "id": "red-hartebeest",
