@@ -311,25 +311,25 @@ birds,"Weavers, sparrows & munias",Red Avadavat,Amandava amandava,1782,Top 350 b
 birds,"Weavers, sparrows & munias",Tricolored Munia,Lonchura malacca,1476,Top 350 birds by iNaturalist observations (no. 149)
 birds,"Weavers, sparrows & munias",Green Avadavat,Amandava formosa,39,Added: endemic; IUCN vulnerable
 birds,"Weavers, sparrows & munias",Finn's Weaver,Ploceus megarhynchus,25,Added: terai near-endemic; IUCN endangered
-mammals,"Antelope, wild cattle & goats",Nilgai,Boselaphus tragocamelus,2721,Top 100 mammals by iNaturalist observations (no. 11)
-mammals,"Antelope, wild cattle & goats",Gaur,Bos gaurus,2150,Top 100 mammals by iNaturalist observations (no. 16)
-mammals,"Antelope, wild cattle & goats",Blackbuck,Antilope cervicapra,1521,Top 100 mammals by iNaturalist observations (no. 17)
-mammals,"Antelope, wild cattle & goats",Indian Gazelle,Gazella bennettii,951,Top 100 mammals by iNaturalist observations (no. 21)
-mammals,"Antelope, wild cattle & goats",Nilgiri Tahr,Nilgiritragus hylocrius,519,Top 100 mammals by iNaturalist observations (no. 35)
-mammals,"Antelope, wild cattle & goats",Wild Water Buffalo,Bubalus arnee,493,Top 100 mammals by iNaturalist observations (no. 36)
-mammals,"Antelope, wild cattle & goats",Bharal,Pseudois nayaur,338,Top 100 mammals by iNaturalist observations (no. 48)
-mammals,"Antelope, wild cattle & goats",Grey Himalayan Goral,Naemorhedus goral,173,Top 100 mammals by iNaturalist observations (no. 70)
-mammals,"Antelope, wild cattle & goats",Himalayan Tahr,Hemitragus jemlahicus,116,Top 100 mammals by iNaturalist observations (no. 77)
-mammals,"Antelope, wild cattle & goats",Four-horned Antelope,Tetracerus quadricornis,88,Top 100 mammals by iNaturalist observations (no. 84)
-mammals,"Antelope, wild cattle & goats",Urial,Ovis vignei,83,Top 100 mammals by iNaturalist observations (no. 86)
-mammals,"Antelope, wild cattle & goats",Siberian Ibex,Capra sibirica,74,Top 100 mammals by iNaturalist observations (no. 88)
-mammals,"Antelope, wild cattle & goats",Tibetan Gazelle,Procapra picticaudata,41,"Added: larger mammal, Ladakh and Sikkim; IUCN near threatened"
-mammals,"Antelope, wild cattle & goats",Mainland Serow,Capricornis sumatraensis,31,"Added: larger mammal, Himalayan forests; IUCN vulnerable"
-mammals,"Antelope, wild cattle & goats",Argali,Ovis ammon,30,"Added: larger mammal, high-altitude wild sheep; IUCN near threatened"
-mammals,"Antelope, wild cattle & goats",Takin,Budorcas taxicolor,14,Added: iconic eastern Himalayan ungulate; IUCN vulnerable
-mammals,"Antelope, wild cattle & goats",Tibetan Antelope (Chiru),Pantholops hodgsonii,1,Added: iconic Ladakh antelope; IUCN near threatened
-mammals,"Antelope, wild cattle & goats",Wild Yak,Bos mutus,1,Added: rare species; IUCN vulnerable
-mammals,"Antelope, wild cattle & goats",Markhor,Capra falconeri,0,"Added: rare, Kashmir only in India; IUCN near threatened"
+mammals,Antelope & deer,Nilgai,Boselaphus tragocamelus,2721,Top 100 mammals by iNaturalist observations (no. 11)
+mammals,Wild cattle & goats,Gaur,Bos gaurus,2150,Top 100 mammals by iNaturalist observations (no. 16)
+mammals,Antelope & deer,Blackbuck,Antilope cervicapra,1521,Top 100 mammals by iNaturalist observations (no. 17)
+mammals,Antelope & deer,Indian Gazelle,Gazella bennettii,951,Top 100 mammals by iNaturalist observations (no. 21)
+mammals,Wild cattle & goats,Nilgiri Tahr,Nilgiritragus hylocrius,519,Top 100 mammals by iNaturalist observations (no. 35)
+mammals,Wild cattle & goats,Wild Water Buffalo,Bubalus arnee,493,Top 100 mammals by iNaturalist observations (no. 36)
+mammals,Wild cattle & goats,Bharal,Pseudois nayaur,338,Top 100 mammals by iNaturalist observations (no. 48)
+mammals,Wild cattle & goats,Grey Himalayan Goral,Naemorhedus goral,173,Top 100 mammals by iNaturalist observations (no. 70)
+mammals,Wild cattle & goats,Himalayan Tahr,Hemitragus jemlahicus,116,Top 100 mammals by iNaturalist observations (no. 77)
+mammals,Antelope & deer,Four-horned Antelope,Tetracerus quadricornis,88,Top 100 mammals by iNaturalist observations (no. 84)
+mammals,Wild cattle & goats,Urial,Ovis vignei,83,Top 100 mammals by iNaturalist observations (no. 86)
+mammals,Wild cattle & goats,Siberian Ibex,Capra sibirica,74,Top 100 mammals by iNaturalist observations (no. 88)
+mammals,Antelope & deer,Tibetan Gazelle,Procapra picticaudata,41,"Added: larger mammal, Ladakh and Sikkim; IUCN near threatened"
+mammals,Wild cattle & goats,Mainland Serow,Capricornis sumatraensis,31,"Added: larger mammal, Himalayan forests; IUCN vulnerable"
+mammals,Wild cattle & goats,Argali,Ovis ammon,30,"Added: larger mammal, high-altitude wild sheep; IUCN near threatened"
+mammals,Wild cattle & goats,Takin,Budorcas taxicolor,14,Added: iconic eastern Himalayan ungulate; IUCN vulnerable
+mammals,Antelope & deer,Tibetan Antelope (Chiru),Pantholops hodgsonii,1,Added: iconic Ladakh antelope; IUCN near threatened
+mammals,Wild cattle & goats,Wild Yak,Bos mutus,1,Added: rare species; IUCN vulnerable
+mammals,Wild cattle & goats,Markhor,Capra falconeri,0,"Added: rare, Kashmir only in India; IUCN near threatened"
 mammals,Bats & shrews,Indian Flying Fox,Pteropus medius,3212,Top 100 mammals by iNaturalist observations (no. 7)
 mammals,Bats & shrews,Asian House Shrew,Suncus murinus,343,Top 100 mammals by iNaturalist observations (no. 47)
 mammals,Bats & shrews,Greater Short-nosed Fruit Bat,Cynopterus sphinx,187,Top 100 mammals by iNaturalist observations (no. 67)
@@ -365,15 +365,15 @@ mammals,Cats,Marbled Cat,Pardofelis marmorata,8,Added: forest cat; IUCN near thr
 mammals,Cats,Asiatic Golden Cat,Catopuma temminckii,4,Added: forest cat; IUCN vulnerable
 mammals,Cats,Clouded Leopard,Neofelis nebulosa,4,Added: iconic; IUCN vulnerable
 mammals,Cats,Caracal,Caracal caracal,0,"Added: iconic, very few left in India; IUCN least concern"
-mammals,Deer,Chital,Axis axis,4696,Top 100 mammals by iNaturalist observations (no. 3)
-mammals,Deer,Sambar,Rusa unicolor,3032,Top 100 mammals by iNaturalist observations (no. 8)
-mammals,Deer,Northern Red Muntjac,Muntiacus vaginalis,864,Top 100 mammals by iNaturalist observations (no. 23)
-mammals,Deer,Barasingha,Rucervus duvaucelii,783,Top 100 mammals by iNaturalist observations (no. 27)
-mammals,Deer,Indochinese Hog Deer,Axis porcinus,603,Top 100 mammals by iNaturalist observations (no. 34)
-mammals,Deer,Indian Chevrotain,Moschiola indica,43,"Added: larger mammal, India's mouse-deer; IUCN least concern"
-mammals,Deer,Himalayan Musk Deer,Moschus leucogaster,8,Added: rare species; IUCN endangered
-mammals,Deer,Hangul (Kashmir Stag),Cervus hanglu,5,"Added: iconic, only in Kashmir in India; IUCN least concern"
-mammals,Deer,Sangai (Eld's Deer),Rucervus eldii,3,Added: Manipur's state animal; IUCN endangered
+mammals,Antelope & deer,Chital,Axis axis,4696,Top 100 mammals by iNaturalist observations (no. 3)
+mammals,Antelope & deer,Sambar,Rusa unicolor,3032,Top 100 mammals by iNaturalist observations (no. 8)
+mammals,Antelope & deer,Northern Red Muntjac,Muntiacus vaginalis,864,Top 100 mammals by iNaturalist observations (no. 23)
+mammals,Antelope & deer,Barasingha,Rucervus duvaucelii,783,Top 100 mammals by iNaturalist observations (no. 27)
+mammals,Antelope & deer,Indochinese Hog Deer,Axis porcinus,603,Top 100 mammals by iNaturalist observations (no. 34)
+mammals,Antelope & deer,Indian Chevrotain,Moschiola indica,43,"Added: larger mammal, India's mouse-deer; IUCN least concern"
+mammals,Antelope & deer,Himalayan Musk Deer,Moschus leucogaster,8,Added: rare species; IUCN endangered
+mammals,Antelope & deer,Hangul (Kashmir Stag),Cervus hanglu,5,"Added: iconic, only in Kashmir in India; IUCN least concern"
+mammals,Antelope & deer,Sangai (Eld's Deer),Rucervus eldii,3,Added: Manipur's state animal; IUCN endangered
 mammals,Elephants,Asian Elephant,Elephas maximus,2913,Top 100 mammals by iNaturalist observations (no. 9)
 mammals,Dolphins & dugong,Dugong,Dugong dugon,5,Added: iconic marine mammal; IUCN vulnerable
 mammals,Other carnivores,Indian Grey Mongoose,Urva edwardsii,2213,Top 100 mammals by iNaturalist observations (no. 15)
