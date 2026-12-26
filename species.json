@@ -32801,5 +32801,4642 @@
     },
     "description": "A slender plover with a small bill and large dark eyes, a winter visitor to coasts, short grass and ploughed fields. The back is spangled with gold, the breast buff-grey. In breeding plumage the face and underparts are black with a white border. The call is a clear, quick \"chu-wit\". About 25cm.",
     "description_source": "https://en.wikipedia.org/wiki/Pacific_golden_plover"
+  },
+  {
+    "id": "greater-short-nosed-fruit-bat",
+    "category": "mammals",
+    "common_name": "Greater Short-nosed Fruit Bat",
+    "scientific_name": "Cynopterus sphinx",
+    "gbif": {
+      "taxon_key": 2432836,
+      "match_type": "EXACT",
+      "matched_name": "Cynopterus sphinx (Vahl, 1797)",
+      "rank": "SPECIES",
+      "family": "Pteropodidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Short-nosed_Fruit_Bat_(Cynopterus_sphinx)_Photograph_By_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/greater-short-nosed-fruit-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/greater-short-nosed-fruit-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/greater-short-nosed-fruit-bat/map-india.webp",
+          "occurrence_count": 135,
+          "inat_observations": 187,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small fruit bat with a dog-like face, large eyes and pale edges to the ears and wing bones. The fur is brown to grey-brown, brighter orange around the neck in males. Small groups roost under palm leaves or creepers, which they bite into a tent. At night it flutters around fruit trees, also in cities. Wingspan about 48cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Greater_short-nosed_fruit_bat"
+  },
+  {
+    "id": "naked-rumped-tomb-bat",
+    "category": "mammals",
+    "common_name": "Naked-rumped Tomb Bat",
+    "scientific_name": "Taphozous nudiventris",
+    "gbif": {
+      "taxon_key": 5218737,
+      "match_type": "EXACT",
+      "matched_name": "Taphozous nudiventris Cretzschmar, 1826",
+      "rank": "SPECIES",
+      "family": "Emballonuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rajesh Puttaswamaiah",
+        "source": "https://commons.wikimedia.org/wiki/File:Naked-Rumped_Tomb_Bat_(Taphozous_nudiventris)_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/naked-rumped-tomb-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/naked-rumped-tomb-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/naked-rumped-tomb-bat/map-india.webp",
+          "occurrence_count": 74,
+          "inat_observations": 121,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A fairly large insect-eating bat with a flat head, a long, cone-shaped muzzle and no leaf-shaped growth on the nose. The rump and lower belly are bare, hence the name. Roosts in cracks of old forts, tombs and temples, often together with others, and flies high and fast at dusk over open country.",
+    "description_source": "https://en.wikipedia.org/wiki/Naked-rumped_tomb_bat"
+  },
+  {
+    "id": "schneider-s-leaf-nosed-bat",
+    "category": "mammals",
+    "common_name": "Schneider's Leaf-nosed Bat",
+    "scientific_name": "Hipposideros speoris",
+    "gbif": {
+      "taxon_key": 5218559,
+      "match_type": "EXACT",
+      "matched_name": "Hipposideros speoris (Schneider, 1800)",
+      "rank": "SPECIES",
+      "family": "Hipposideridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Seshadri.K.S",
+        "source": "https://commons.wikimedia.org/wiki/File:Schneider%27s_Leaf-nosed_Bat_Hipposideros_speoris_DSC_9833_copy_filtered_copy.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/schneider-s-leaf-nosed-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/schneider-s-leaf-nosed-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/schneider-s-leaf-nosed-bat/map-india.webp",
+          "occurrence_count": 46,
+          "inat_observations": 91,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small bat with a complicated leaf-shaped growth on the nose, with three small extra leaflets on each side. The colour ranges from grey to orange-brown, palest between the shoulders and on the belly. Hangs in large colonies in caves, tunnels and old buildings of peninsular India. Hunts low among bushes and trees.",
+    "description_source": "https://en.wikipedia.org/wiki/Schneider's_leaf-nosed_bat"
+  },
+  {
+    "id": "greater-false-vampire-bat",
+    "category": "mammals",
+    "common_name": "Greater False Vampire Bat",
+    "scientific_name": "Lyroderma lyra",
+    "gbif": {
+      "taxon_key": 10742349,
+      "match_type": "EXACT",
+      "matched_name": "Lyroderma lyra (\u00c9.Geoffroy Saint-Hilaire, 1810)",
+      "rank": "SPECIES",
+      "family": "Megadermatidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Aditya Joshi",
+        "source": "https://commons.wikimedia.org/wiki/File:Greater_False_Vampire_Bat_(Megaderma_lyra).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/greater-false-vampire-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/greater-false-vampire-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/greater-false-vampire-bat/map-india.webp",
+          "occurrence_count": 71,
+          "inat_observations": 85,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A bat with very large ears that are joined over the forehead, an upright, oval nose leaf about 1cm high and no tail. The fur is blue-grey, paler below. In spite of its name it does not drink blood: it catches frogs, mice, small birds and large insects. Roosts in caves, wells and old buildings. Body 6.5-9.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Greater_false_vampire_bat"
+  },
+  {
+    "id": "leschenault-s-rousette",
+    "category": "mammals",
+    "common_name": "Leschenault's Rousette",
+    "scientific_name": "Rousettus leschenaultii",
+    "gbif": {
+      "taxon_key": 7261759,
+      "match_type": "EXACT",
+      "matched_name": "Rousettus leschenaultii (Desmarest, 1820)",
+      "rank": "SPECIES",
+      "family": "Pteropodidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Leschenault%27s_rousette_Fulvous_Fruit_Bat_Sikkim_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/leschenault-s-rousette/primary.webp"
+      },
+      "thumb": {
+        "file": "images/leschenault-s-rousette/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/leschenault-s-rousette/map-india.webp",
+          "occurrence_count": 89,
+          "inat_observations": 79,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized fruit bat with a fox-like muzzle, large dark eyes and short, silky grey-brown fur. It lives in big, noisy colonies in caves, tunnels, wells and old temples, while the other common fruit bats of India roost in trees. Flies out after sunset to fruiting and flowering trees. Body 9.5-12cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Leschenault's_rousette"
+  },
+  {
+    "id": "lesser-mouse-tailed-bat",
+    "category": "mammals",
+    "common_name": "Lesser Mouse-tailed Bat",
+    "scientific_name": "Rhinopoma hardwickii",
+    "gbif": {
+      "taxon_key": 5707278,
+      "match_type": "EXACT",
+      "matched_name": "Rhinopoma hardwickii Gray, 1831",
+      "rank": "SPECIES",
+      "family": "Rhinopomatidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Soumyasarkar14",
+        "source": "https://commons.wikimedia.org/wiki/File:Lesser_Mouse-_tailed_Bat_(Rhinopoma_hardwickii).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/lesser-mouse-tailed-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/lesser-mouse-tailed-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/lesser-mouse-tailed-bat/map-india.webp",
+          "occurrence_count": 26,
+          "inat_observations": 69,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, grey-brown bat with a long, thin, free tail like that of a mouse, which no other Indian bats have. The snout is swollen with a tiny ridge on the nose, and the large ears are joined across the forehead. Lives in dry country and roosts in old monuments, caves and tunnels, where it often clings to the wall.",
+    "description_source": "https://en.wikipedia.org/wiki/Lesser_mouse-tailed_bat"
+  },
+  {
+    "id": "black-bearded-tomb-bat",
+    "category": "mammals",
+    "common_name": "Black-bearded Tomb Bat",
+    "scientific_name": "Taphozous melanopogon",
+    "gbif": {
+      "taxon_key": 5218745,
+      "match_type": "EXACT",
+      "matched_name": "Taphozous melanopogon Temminck, 1841",
+      "rank": "SPECIES",
+      "family": "Emballonuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Jenis Patel",
+        "source": "https://commons.wikimedia.org/wiki/File:Black-bearded_tomb_bat_(Taphozous_melanopogon),_male_with_prominent_black_beard_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-bearded-tomb-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-bearded-tomb-bat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/black-bearded-tomb-bat/map-india.webp",
+          "occurrence_count": 72,
+          "inat_observations": 64,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A greyish to blackish-brown bat with a plain, pointed face and large eyes. Many males have a tuft of black hair on the chin like a small beard. Colonies cling to the walls of caves, temples and rock overhangs, often in fairly light places, and shuffle sideways like crabs when disturbed. Forearm 5.5-6.8cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-bearded_tomb_bat"
+  },
+  {
+    "id": "lesser-false-vampire-bat",
+    "category": "mammals",
+    "common_name": "Lesser False Vampire Bat",
+    "scientific_name": "Megaderma spasma",
+    "gbif": {
+      "taxon_key": 2433352,
+      "match_type": "EXACT",
+      "matched_name": "Megaderma spasma (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Megadermatidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "sarwaanosuchus",
+        "source": "https://www.gbif.org/occurrence/6133607519",
+        "publisher": "iNaturalist",
+        "file": "images/lesser-false-vampire-bat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/lesser-false-vampire-bat/thumb.webp"
+      }
+    },
+    "flags": [
+      "no Wikimedia photo; used a GBIF photo"
+    ],
+    "regions": {
+      "india": {
+        "subcategory": "Bats & shrews",
+        "map": {
+          "file": "images/lesser-false-vampire-bat/map-india.webp",
+          "occurrence_count": 47,
+          "inat_observations": 59,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A bat with huge ears joined at the base, a heart-shaped nose leaf and no visible tail. The fur is grey-brown to bluish-grey. Smaller than the Greater False Vampire Bat, whose nose leaf is longer with straight sides. Roosts in small groups in caves, hollow trees and old houses of wet forest areas and hunts large insects. Body about 10cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Lesser_false_vampire_bat"
+  },
+  {
+    "id": "sloth-bear",
+    "category": "mammals",
+    "common_name": "Sloth Bear",
+    "scientific_name": "Melursus ursinus",
+    "gbif": {
+      "taxon_key": 2433395,
+      "match_type": "EXACT",
+      "matched_name": "Melursus ursinus (Shaw, 1791)",
+      "rank": "SPECIES",
+      "family": "Ursidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Asiir",
+        "source": "https://commons.wikimedia.org/wiki/File:Sloth_Bear_Washington_DC.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/sloth-bear/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Deepa Mohan",
+        "source": "https://www.gbif.org/occurrence/6567459880",
+        "publisher": "iNaturalist",
+        "file": "images/sloth-bear/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Anuroop",
+        "source": "https://www.gbif.org/occurrence/6481462651",
+        "publisher": "iNaturalist",
+        "file": "images/sloth-bear/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/sloth-bear/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bears",
+        "map": {
+          "file": "images/sloth-bear/map-india.webp",
+          "occurrence_count": 603,
+          "inat_observations": 744,
+          "inat_hidden": 744,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A shaggy black bear with a pale, almost bare muzzle, a cream V on the chest and very long, curved, pale claws. The lower lip is long and loose. It rips open termite mounds and sucks up the insects with a noise that can be heard far away. Mostly active at night. Dangerous when surprised, so keep your distance. 60-90cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Sloth_bear"
+  },
+  {
+    "id": "asian-black-bear",
+    "category": "mammals",
+    "common_name": "Asian Black Bear",
+    "scientific_name": "Ursus thibetanus",
+    "gbif": {
+      "taxon_key": 9335699,
+      "match_type": "EXACT",
+      "matched_name": "Ursus thibetanus G",
+      "rank": "SPECIES",
+      "family": "Ursidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Gu\u00e9rin Nicolas (messages)",
+        "source": "https://commons.wikimedia.org/wiki/File:Ursus_thibetanus_3_(Wroclaw_zoo).JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-black-bear/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Aditya Satish",
+        "source": "https://www.gbif.org/occurrence/6252187596",
+        "publisher": "iNaturalist",
+        "file": "images/asian-black-bear/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "orijit",
+        "source": "https://www.gbif.org/occurrence/3858675686",
+        "publisher": "iNaturalist",
+        "file": "images/asian-black-bear/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/asian-black-bear/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bears",
+        "map": {
+          "file": "images/asian-black-bear/map-india.webp",
+          "occurrence_count": 37,
+          "inat_observations": 42,
+          "inat_hidden": 42,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A black bear of Himalayan and north-eastern forest with smooth fur, a light brown muzzle, large, round ears that stick out sideways and a whitish V or crescent on the chest. The Sloth Bear is shaggier, with a longer, paler muzzle. Climbs well and visits orchards and maize fields in autumn. Can be dangerous. 70-100cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_black_bear"
+  },
+  {
+    "id": "brown-bear",
+    "category": "mammals",
+    "common_name": "Brown Bear",
+    "scientific_name": "Ursus arctos",
+    "gbif": {
+      "taxon_key": 2433433,
+      "match_type": "EXACT",
+      "matched_name": "Ursus arctos Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Ursidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin S Krishnappa",
+        "source": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-bear/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Martin Macek",
+        "source": "https://www.gbif.org/occurrence/5063569190",
+        "publisher": "iNaturalist",
+        "file": "images/brown-bear/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/brown-bear/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bears",
+        "map": {
+          "file": "images/brown-bear/map-india.webp",
+          "occurrence_count": 8,
+          "inat_observations": 14,
+          "inat_hidden": 14,
+          "approximate": true
+        }
+      }
+    },
+    "description": "In India found only high in the western Himalaya, for example in Ladakh and Himachal Pradesh. The Himalayan form is sandy to reddish brown, with a hump over the shoulders and small ears. It lives above the tree line, digging for roots and marmots, and sleeps through the winter. The black bear of the forests below has a white chest mark.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown_bear"
+  },
+  {
+    "id": "sun-bear",
+    "category": "mammals",
+    "common_name": "Sun Bear",
+    "scientific_name": "Helarctos malayanus",
+    "gbif": {
+      "taxon_key": 2433403,
+      "match_type": "EXACT",
+      "matched_name": "Helarctos malayanus (Raffles, 1822)",
+      "rank": "SPECIES",
+      "family": "Ursidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rushenb",
+        "source": "https://commons.wikimedia.org/wiki/File:Sun-bear.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/sun-bear/primary.webp"
+      },
+      "thumb": {
+        "file": "images/sun-bear/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Bears",
+        "map": {
+          "file": "images/sun-bear/map-india.webp",
+          "occurrence_count": 1,
+          "inat_observations": 1,
+          "inat_hidden": 1,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest bear, in India only in the forests of the north-east. Short, smooth black fur, a short pale muzzle, small round ears and an orange to cream crescent on the chest. Climbs with ease and tears open trees for honey and insects with its long claws. The Asian Black Bear is larger with bigger ears. About 70cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Sun_bear"
+  },
+  {
+    "id": "golden-jackal",
+    "category": "mammals",
+    "common_name": "Golden Jackal",
+    "scientific_name": "Canis aureus",
+    "gbif": {
+      "taxon_key": 5219219,
+      "match_type": "EXACT",
+      "matched_name": "Canis aureus Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Canidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Giles Laurent",
+        "source": "https://commons.wikimedia.org/wiki/File:033_Golden_jackal_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/golden-jackal/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "chintan sheth",
+        "source": "https://www.gbif.org/occurrence/4134068447",
+        "publisher": "iNaturalist",
+        "file": "images/golden-jackal/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/golden-jackal/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/golden-jackal/map-india.webp",
+          "occurrence_count": 1994,
+          "inat_observations": 2323,
+          "inat_hidden": 6
+        }
+      }
+    },
+    "description": "A slim, dog-like animal, sandy grey-brown with a darker back, reddish legs and a bushy tail with a black tip. Smaller and with a thinner muzzle than a wolf. Seen at the edge of fields, wetlands and villages, mostly at dusk. The chorus of rising howls after dark is one of the well-known sounds of the Indian countryside. 45-50cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Golden_jackal"
+  },
+  {
+    "id": "dhole",
+    "category": "mammals",
+    "common_name": "Dhole",
+    "scientific_name": "Cuon alpinus",
+    "gbif": {
+      "taxon_key": 2434317,
+      "match_type": "EXACT",
+      "matched_name": "Cuon alpinus (Pallas, 1811)",
+      "rank": "SPECIES",
+      "family": "Canidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Dhole_(Asiatic_wild_dog)_cropped.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/dhole/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Joel P Emmanuel",
+        "source": "https://www.gbif.org/occurrence/5087292673",
+        "publisher": "iNaturalist",
+        "file": "images/dhole/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/dhole/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/dhole/map-india.webp",
+          "occurrence_count": 585,
+          "inat_observations": 610,
+          "inat_hidden": 610,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The Indian wild dog. Bright rusty red with a black, bushy tail, a short muzzle and rounded, white-lined ears. Lives and hunts in packs, by day as well, and keeps in touch with a strange whistle. A jackal is greyer, with a thinner tail, and seldom in packs. Best seen in reserves such as Kanha, Pench and Nagarhole. 45-55cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Dhole"
+  },
+  {
+    "id": "indian-fox",
+    "category": "mammals",
+    "common_name": "Indian Fox",
+    "scientific_name": "Vulpes bengalensis",
+    "gbif": {
+      "taxon_key": 5219308,
+      "match_type": "EXACT",
+      "matched_name": "Vulpes bengalensis (Shaw, 1800)",
+      "rank": "SPECIES",
+      "family": "Canidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Mvshreeram",
+        "source": "https://commons.wikimedia.org/wiki/File:Bengal_Fox_-_Shreeram_M_V_-_Rajasthan,_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-fox/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-fox/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/indian-fox/map-india.webp",
+          "occurrence_count": 296,
+          "inat_observations": 365,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, slender fox of dry, open plains. Buff-grey with large, pointed ears that are dark on the back, brownish legs and a long, bushy tail with a black tip. The Red Fox, which shares only its north-western range, has a white tail tip. Lives in burrows with many entrances and comes out at dusk. Head and body about 46cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bengal_fox"
+  },
+  {
+    "id": "red-fox",
+    "category": "mammals",
+    "common_name": "Red Fox",
+    "scientific_name": "Vulpes vulpes",
+    "gbif": {
+      "taxon_key": 5219243,
+      "match_type": "EXACT",
+      "matched_name": "Vulpes vulpes (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Canidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "ClaudiaTen",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-fox/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "\u00a9 Nyi Nyi Aung",
+        "source": "https://www.gbif.org/occurrence/6519464807",
+        "publisher": "iNaturalist",
+        "file": "images/red-fox/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/red-fox/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/red-fox/map-india.webp",
+          "occurrence_count": 354,
+          "inat_observations": 755,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "In India found in the Himalaya and in the desert of Rajasthan and Gujarat. Always recognisable by the white tip of its thick tail and the black backs of the ears. Mountain animals are large, with long, reddish or yellowish fur; those of the desert are smaller and sandy. The Indian Fox has a black tail tip.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_fox"
+  },
+  {
+    "id": "grey-wolf",
+    "category": "mammals",
+    "common_name": "Grey Wolf",
+    "scientific_name": "Canis lupus",
+    "gbif": {
+      "taxon_key": 5219173,
+      "match_type": "EXACT",
+      "matched_name": "Canis lupus Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Canidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "User:Mas3cf",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-wolf/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Manuel Ruedi",
+        "source": "https://www.gbif.org/occurrence/2980856858",
+        "publisher": "iNaturalist",
+        "file": "images/grey-wolf/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/grey-wolf/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/grey-wolf/map-india.webp",
+          "occurrence_count": 3024,
+          "inat_observations": 4664,
+          "inat_hidden": 273
+        }
+      }
+    },
+    "description": "Larger and longer-legged than a jackal, with a heavier head and straight, rather than sloping, look. The wolves of the plains are lean, short-haired and sandy to grey-brown; those of Ladakh and Spiti are bigger with a thick, pale coat. Lives in small packs in open grassland, scrub and cold desert. Best chance early in the morning.",
+    "description_source": "https://en.wikipedia.org/wiki/Wolf"
+  },
+  {
+    "id": "striped-hyaena",
+    "category": "mammals",
+    "common_name": "Striped Hyaena",
+    "scientific_name": "Hyaena hyaena",
+    "gbif": {
+      "taxon_key": 5218777,
+      "match_type": "EXACT",
+      "matched_name": "Hyaena hyaena (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Hyaenidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Striped_hyena_in_Bhigwan_August_2025_by_Tisha_Mukherjee_07_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/striped-hyaena/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Anohit Singh",
+        "source": "https://www.gbif.org/occurrence/6907321914",
+        "publisher": "iNaturalist",
+        "file": "images/striped-hyaena/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC0 (Public Domain)",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "creator": "Vijay Barve",
+        "source": "https://www.gbif.org/occurrence/6334241362",
+        "publisher": "iNaturalist",
+        "file": "images/striped-hyaena/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/striped-hyaena/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Canids & hyenas",
+        "map": {
+          "file": "images/striped-hyaena/map-india.webp",
+          "occurrence_count": 171,
+          "inat_observations": 260,
+          "inat_hidden": 205,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A sloping animal with high shoulders and low hindquarters. Pale grey with black stripes on the body and legs, a black throat, pointed ears and a long mane along the back that it raises when frightened. Lives in dry, rocky country and scavenges at night, usually alone. Dens are often among boulders or in ravines. 60-80cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Striped_hyena"
+  },
+  {
+    "id": "jungle-cat",
+    "category": "mammals",
+    "common_name": "Jungle Cat",
+    "scientific_name": "Felis chaus",
+    "gbif": {
+      "taxon_key": 2435066,
+      "match_type": "EXACT",
+      "matched_name": "Felis chaus Schreber, 1777",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "L. Shyamal",
+        "source": "https://commons.wikimedia.org/wiki/File:FelisChausMunsiari1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/jungle-cat/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Hopeland",
+        "source": "https://www.gbif.org/occurrence/3985825807",
+        "publisher": "iNaturalist",
+        "file": "images/jungle-cat/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/jungle-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/jungle-cat/map-india.webp",
+          "occurrence_count": 508,
+          "inat_observations": 639,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "A long-legged, plain sandy to grey cat, bigger than a house cat, with a short, ringed tail with a black tip. The ears are tall and pointed with small dark tufts, and faint bars show on the legs. Often hunts by day in tall grass, reeds, sugar cane and near villages. Head and body 59-76cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Jungle_cat"
+  },
+  {
+    "id": "snow-leopard",
+    "category": "mammals",
+    "common_name": "Snow Leopard",
+    "scientific_name": "Panthera uncia",
+    "gbif": {
+      "taxon_key": 5787213,
+      "match_type": "EXACT",
+      "matched_name": "Panthera uncia (Schreber, 1775)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Irbis1983",
+        "source": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/snow-leopard/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Artik Kumbhani",
+        "source": "https://www.gbif.org/occurrence/5292236503",
+        "publisher": "iNaturalist",
+        "file": "images/snow-leopard/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/snow-leopard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/snow-leopard/map-india.webp",
+          "occurrence_count": 107,
+          "inat_observations": 133,
+          "inat_hidden": 133,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The big cat of the highest mountains. Pale grey, almost white below, with dark open rosettes, and a very long, thick tail that it uses for balance. Its coat matches the rocks so well that it is usually found only by patient searching with a telescope. Best known from Hemis in Ladakh and from Spiti, in winter. About 56cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Snow_leopard"
+  },
+  {
+    "id": "mainland-leopard-cat",
+    "category": "mammals",
+    "common_name": "Mainland Leopard Cat",
+    "scientific_name": "Prionailurus bengalensis",
+    "gbif": {
+      "taxon_key": 2434903,
+      "match_type": "EXACT",
+      "matched_name": "Prionailurus bengalensis (Kerr, 1792)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Abujoy",
+        "source": "https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_bengalensis_2-D%C3%A9coupe.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/mainland-leopard-cat/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Simon Gorta",
+        "source": "https://www.gbif.org/occurrence/4138412566",
+        "publisher": "iNaturalist",
+        "file": "images/mainland-leopard-cat/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Kapish Garg",
+        "source": "https://www.gbif.org/occurrence/6235576426",
+        "publisher": "iNaturalist",
+        "file": "images/mainland-leopard-cat/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/mainland-leopard-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/mainland-leopard-cat/map-india.webp",
+          "occurrence_count": 104,
+          "inat_observations": 70,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A small, slender wild cat about the size of a house cat, yellowish brown with many solid black spots and dark lines running from the head to the shoulders. The backs of the ears are black with a white spot. Mostly seen at night, on the ground or in low branches, in forest and plantations. The Rusty-spotted Cat is even smaller and greyer.",
+    "description_source": "https://en.wikipedia.org/wiki/Leopard_cat"
+  },
+  {
+    "id": "rusty-spotted-cat",
+    "category": "mammals",
+    "common_name": "Rusty-spotted Cat",
+    "scientific_name": "Prionailurus rubiginosus",
+    "gbif": {
+      "taxon_key": 2434895,
+      "match_type": "EXACT",
+      "matched_name": "Prionailurus rubiginosus (I.Geoffroy Saint-Hilaire, 1831)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Rusty_spotted_cat_1.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rusty-spotted-cat/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Viral joshi",
+        "source": "https://www.gbif.org/occurrence/3773431768",
+        "publisher": "iNaturalist",
+        "file": "images/rusty-spotted-cat/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/rusty-spotted-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/rusty-spotted-cat/map-india.webp",
+          "occurrence_count": 42,
+          "inat_observations": 53,
+          "inat_hidden": 53,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest wild cat in Asia, only about half the size of a house cat. Short, reddish-grey fur with rows of rust-coloured spots, dark lines over the forehead and a plain tail without rings. Active at night in dry forest, scrub and rocky places, and sometimes near villages. The large eyes shine brightly in torchlight. Head and body 35-48cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rusty-spotted_cat"
+  },
+  {
+    "id": "fishing-cat",
+    "category": "mammals",
+    "common_name": "Fishing Cat",
+    "scientific_name": "Prionailurus viverrinus",
+    "gbif": {
+      "taxon_key": 2434899,
+      "match_type": "EXACT",
+      "matched_name": "Prionailurus viverrinus (Bennett, 1833)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Kelinahandbasket",
+        "source": "https://commons.wikimedia.org/wiki/File:Prionailurus_viverrinus_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/fishing-cat/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Karan Matalia",
+        "source": "https://www.gbif.org/occurrence/3499413600",
+        "publisher": "iNaturalist",
+        "file": "images/fishing-cat/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/fishing-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/fishing-cat/map-india.webp",
+          "occurrence_count": 38,
+          "inat_observations": 48,
+          "inat_hidden": 48,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A stocky, short-legged cat of marshes and mangroves, about twice the size of a house cat. Greyish olive with rows of dark spots that form lines on the neck, a broad head, small rounded ears and a short, thick, ringed tail. It wades and swims after fish. The Sundarbans are a stronghold. Head and body 57-78cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Fishing_cat"
+  },
+  {
+    "id": "pallas-s-cat",
+    "category": "mammals",
+    "common_name": "Pallas's Cat",
+    "scientific_name": "Otocolobus manul",
+    "gbif": {
+      "taxon_key": 5219399,
+      "match_type": "EXACT",
+      "matched_name": "Otocolobus manul (Pallas, 1776)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Sander van der Wel",
+        "source": "https://commons.wikimedia.org/wiki/File:Manoel.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pallas-s-cat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/pallas-s-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/pallas-s-cat/map-india.webp",
+          "occurrence_count": 35,
+          "inat_observations": 33,
+          "inat_hidden": 33,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, round cat of cold, stony plateaus in eastern Ladakh and Sikkim. Very long, dense, silver-grey fur makes it look fat. The ears are small, round and set low at the sides of a broad, flat face, with two dark lines on the cheeks, and the thick tail has dark rings and a black tip. Hunts pikas at dawn and dusk. Head and body 46-65cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Pallas's_cat"
+  },
+  {
+    "id": "eurasian-lynx",
+    "category": "mammals",
+    "common_name": "Eurasian Lynx",
+    "scientific_name": "Lynx lynx",
+    "gbif": {
+      "taxon_key": 2435240,
+      "match_type": "EXACT",
+      "matched_name": "Lynx lynx (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Aconcagua (talk)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/eurasian-lynx/primary.webp"
+      },
+      "thumb": {
+        "file": "images/eurasian-lynx/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/eurasian-lynx/map-india.webp",
+          "occurrence_count": 9,
+          "inat_observations": 19578,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "A long-legged, medium-sized cat with a very short, black-tipped tail, black tufts on the ears and a ruff on the cheeks. In India only in Ladakh and neighbouring high valleys, where the coat is pale sandy grey with few spots. Hunts hares and birds among willow scrub and rocks. 55-75cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Eurasian_lynx"
+  },
+  {
+    "id": "marbled-cat",
+    "category": "mammals",
+    "common_name": "Marbled Cat",
+    "scientific_name": "Pardofelis marmorata",
+    "gbif": {
+      "taxon_key": 2435089,
+      "match_type": "EXACT",
+      "matched_name": "Pardofelis marmorata (Martin, 1837)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Johan Embr\u00e9us (Embreus (talk))",
+        "source": "https://commons.wikimedia.org/wiki/File:Marbled_cat_borneo.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/marbled-cat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/marbled-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/marbled-cat/map-india.webp",
+          "occurrence_count": 17,
+          "inat_observations": 8,
+          "inat_hidden": 8,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A rarely seen, tree-living cat of forests in the eastern Himalaya and north-east. The size of a house cat, but with a very long, thick tail, as long as the head and body. The sides are covered in large dark-edged blotches, with spots on the legs. The Clouded Leopard has a similar pattern but is far bigger. Head and body 45-62cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Marbled_cat"
+  },
+  {
+    "id": "asiatic-golden-cat",
+    "category": "mammals",
+    "common_name": "Asiatic Golden Cat",
+    "scientific_name": "Catopuma temminckii",
+    "gbif": {
+      "taxon_key": 2435094,
+      "match_type": "EXACT",
+      "matched_name": "Catopuma temminckii (Vigors & Horsfield, 1827)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Karen Stout",
+        "source": "https://commons.wikimedia.org/wiki/File:Asian_Golden_cat.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asiatic-golden-cat/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Satyajit Gupte",
+        "source": "https://www.gbif.org/occurrence/4535867111",
+        "publisher": "iNaturalist",
+        "file": "images/asiatic-golden-cat/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/asiatic-golden-cat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/asiatic-golden-cat/map-india.webp",
+          "occurrence_count": 14,
+          "inat_observations": 4,
+          "inat_hidden": 4,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A stocky forest cat of the north-east, two or three times as heavy as a house cat. Usually plain golden to reddish brown, but some animals are grey, black or patterned with rosettes. The white and dark-edged lines across the cheeks and forehead and the white underside of the tail tip are always there. Very shy. Head and body 66-105cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_golden_cat"
+  },
+  {
+    "id": "clouded-leopard",
+    "category": "mammals",
+    "common_name": "Clouded Leopard",
+    "scientific_name": "Neofelis nebulosa",
+    "gbif": {
+      "taxon_key": 2435079,
+      "match_type": "EXACT",
+      "matched_name": "Neofelis nebulosa (Griffith, 1821)",
+      "rank": "SPECIES",
+      "family": "Felidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rushenb",
+        "source": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/clouded-leopard/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Ronith Urs",
+        "source": "https://www.gbif.org/occurrence/5206603388",
+        "publisher": "iNaturalist",
+        "file": "images/clouded-leopard/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/clouded-leopard/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Cats",
+        "map": {
+          "file": "images/clouded-leopard/map-india.webp",
+          "occurrence_count": 12,
+          "inat_observations": 4,
+          "inat_hidden": 4,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A forest cat of the eastern Himalaya and north-east, named after the large, cloud-shaped blotches with dark edges on its sides. It has short legs, a long, thick tail with black rings and very long canine teeth. An excellent climber, able to come down a trunk head first. Mostly active at night and seldom seen. Head and body 69-108cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Clouded_leopard"
+  },
+  {
+    "id": "chital",
+    "category": "mammals",
+    "common_name": "Chital",
+    "scientific_name": "Axis axis",
+    "gbif": {
+      "taxon_key": 2440934,
+      "match_type": "EXACT",
+      "matched_name": "Axis axis (Erxleben, 1777)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Giles Laurent",
+        "source": "https://commons.wikimedia.org/wiki/File:066_Chital_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/chital/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Malaika Mathew Chawla",
+        "source": "https://www.gbif.org/occurrence/3712734497",
+        "publisher": "iNaturalist",
+        "file": "images/chital/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/chital/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/chital/map-india.webp",
+          "occurrence_count": 3876,
+          "inat_observations": 6115,
+          "inat_hidden": 609
+        }
+      }
+    },
+    "description": "The most common deer in Indian reserves. Bright reddish brown with white spots all year round, a white throat and a dark stripe along the back. Stags carry tall antlers with three points. Large herds graze at the edge of forest, often with langurs nearby. The alarm call, a sharp, high bark, tells that a big cat may be around. Stags 90-100cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Chital"
+  },
+  {
+    "id": "sambar",
+    "category": "mammals",
+    "common_name": "Sambar",
+    "scientific_name": "Rusa unicolor",
+    "gbif": {
+      "taxon_key": 7261386,
+      "match_type": "EXACT",
+      "matched_name": "Rusa unicolor (Kerr, 1792)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambar_(Cervus_unicolor_unicolor)_male.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/sambar/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Rama Narayanan",
+        "source": "https://www.gbif.org/occurrence/4006677423",
+        "publisher": "iNaturalist",
+        "file": "images/sambar/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/sambar/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/sambar/map-india.webp",
+          "occurrence_count": 3757,
+          "inat_observations": 3032,
+          "inat_hidden": 3032,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The largest deer of India. Shaggy, plain dark brown without spots, with large ears and a bushy, dark tail. Old stags have a mane and heavy antlers with three points on each side. Usually in small groups near water, most active at night. The alarm call is a loud, honking \"dhonk\". 102-160cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Sambar_deer"
+  },
+  {
+    "id": "northern-red-muntjac",
+    "category": "mammals",
+    "common_name": "Northern Red Muntjac",
+    "scientific_name": "Muntiacus vaginalis",
+    "gbif": {
+      "taxon_key": 5787082,
+      "match_type": "EXACT",
+      "matched_name": "Muntiacus vaginalis (Boddaert, 1785)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "tontantravel",
+        "source": "https://commons.wikimedia.org/wiki/File:Northern_Red_Muntjac,_Muntiacus_vaginalis_in_Khao_Yai_national_park_(24073673163).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/northern-red-muntjac/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Spencer Barrett",
+        "source": "https://www.gbif.org/occurrence/6334334030",
+        "publisher": "iNaturalist",
+        "file": "images/northern-red-muntjac/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Kapish Garg",
+        "source": "https://www.gbif.org/occurrence/6422595524",
+        "publisher": "iNaturalist",
+        "file": "images/northern-red-muntjac/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/northern-red-muntjac/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/northern-red-muntjac/map-india.webp",
+          "occurrence_count": 775,
+          "inat_observations": 864,
+          "inat_hidden": 3
+        }
+      }
+    },
+    "description": "A small, chestnut-red deer of thick forest, also called barking deer. The male has short antlers on long, hair-covered stalks, dark lines down the face and small tusks in the upper jaw. The white underside of the tail flashes as it runs. Usually alone. The loud, dog-like bark can go on for minutes when a predator is near. 50-75cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Northern_red_muntjac"
+  },
+  {
+    "id": "barasingha",
+    "category": "mammals",
+    "common_name": "Barasingha",
+    "scientific_name": "Rucervus duvaucelii",
+    "gbif": {
+      "taxon_key": 7261380,
+      "match_type": "EXACT",
+      "matched_name": "Rucervus duvaucelii (G.Cuvier, 1823)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Sudipta Nandy",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Swamp_deer_(Indian_Barahshinga).gif",
+        "publisher": "Wikimedia Commons",
+        "file": "images/barasingha/primary.webp"
+      },
+      "thumb": {
+        "file": "images/barasingha/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/barasingha/map-india.webp",
+          "occurrence_count": 653,
+          "inat_observations": 783,
+          "inat_hidden": 783,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A large, graceful deer of wet and dry grassland, seen in Kanha, Dudhwa and Kaziranga. Woolly yellowish brown, brighter rusty in summer, with a pale belly. The stags' antlers can have twelve or more points, which is what the Hindi name means. Lives in herds in the open, unlike the forest-loving Sambar. About 115cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Barasingha"
+  },
+  {
+    "id": "indochinese-hog-deer",
+    "category": "mammals",
+    "common_name": "Indochinese Hog Deer",
+    "scientific_name": "Axis porcinus",
+    "gbif": {
+      "taxon_key": 5220128,
+      "match_type": "EXACT",
+      "matched_name": "Axis porcinus (Zimmermann, 1780)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Hog_deer12.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indochinese-hog-deer/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indochinese-hog-deer/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/indochinese-hog-deer/map-india.webp",
+          "occurrence_count": 520,
+          "inat_observations": 603,
+          "inat_hidden": 603,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A low, solidly built deer of tall, wet grassland along the northern rivers. Dark brown, yellower in summer with faint spots, with short legs and a back that is higher at the rear. The stag has antlers with three points. When alarmed it runs with its head low, like a pig, instead of jumping. Common in Kaziranga. About 70cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_hog_deer"
+  },
+  {
+    "id": "indian-chevrotain",
+    "category": "mammals",
+    "common_name": "Indian Chevrotain",
+    "scientific_name": "Moschiola indica",
+    "gbif": {
+      "taxon_key": 5787125,
+      "match_type": "EXACT",
+      "matched_name": "Moschiola indica (Gray, 1852)",
+      "rank": "SPECIES",
+      "family": "Tragulidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "(c) awayk3n, some rights reserved (CC BY)",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_Chevrotain.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-chevrotain/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-chevrotain/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/indian-chevrotain/map-india.webp",
+          "occurrence_count": 318,
+          "inat_observations": 43,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny, hoofed forest animal, no bigger than a hare, also called mouse deer. Brown with rows of white spots and stripes along the sides and pale lines on the throat. It has no antlers and very thin legs. Active at night, when it picks up fallen fruit, and freezes when caught in a torch beam. Body about 57cm long.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_spotted_chevrotain"
+  },
+  {
+    "id": "himalayan-musk-deer",
+    "category": "mammals",
+    "common_name": "Himalayan Musk Deer",
+    "scientific_name": "Moschus leucogaster",
+    "gbif": {
+      "taxon_key": 4262218,
+      "match_type": "EXACT",
+      "matched_name": "Moschus leucogaster Hodgson, 1839",
+      "rank": "SPECIES",
+      "family": "Moschidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "User:\u05de\u05e0\u05d7\u05dd.\u05d0\u05dc",
+        "source": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%99%D7%99%D7%9C_%D7%9E%D7%95%D7%A9%D7%A7_%D7%94%D7%94%D7%99%D7%9E%D7%9C%D7%90%D7%99%D7%94_-_%D7%90%D7%99%D7%95%D7%A8_%D7%A9%D7%9C_%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9-%D7%9E%D7%A0%D7%97%D7%9D.%D7%90%D7%9C.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-musk-deer/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-musk-deer/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/himalayan-musk-deer/map-india.webp",
+          "occurrence_count": 4,
+          "inat_observations": 8,
+          "inat_hidden": 8,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, stocky, deer-like animal of high Himalayan forest and scrub. Grey-brown, coarse hair, big rabbit-like ears and hind legs longer than the front ones. It has no antlers; the male has two long, thin tusks that hang down from the upper jaw. Shy, alone, and active at dusk. Hunted for its musk. 50-60cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/White-bellied_musk_deer"
+  },
+  {
+    "id": "hangul-kashmir-stag",
+    "category": "mammals",
+    "common_name": "Hangul (Kashmir Stag)",
+    "scientific_name": "Cervus hanglu",
+    "gbif": {
+      "taxon_key": 10715744,
+      "match_type": "EXACT",
+      "matched_name": "Cervus hanglu Wagner, 1844",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "sylvia duckworth",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukhara_Deer_stag_at_Speyside_Wildlife_Park_-_geograph.org.uk_-_1002574_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hangul-kashmir-stag/primary.webp"
+      },
+      "thumb": {
+        "file": "images/hangul-kashmir-stag/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/hangul-kashmir-stag/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The Kashmir stag, found almost only in Dachigam near Srinagar, where a few hundred survive. A large, brown deer with a light patch on the rump, edged in black, and a short tail. Stags carry big antlers with usually five points on each side. In autumn their roaring echoes through the valley. About 120cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Central_Asian_red_deer"
+  },
+  {
+    "id": "sangai-eld-s-deer",
+    "category": "mammals",
+    "common_name": "Sangai (Eld's Deer)",
+    "scientific_name": "Rucervus eldii",
+    "gbif": {
+      "taxon_key": 7261381,
+      "match_type": "EXACT",
+      "matched_name": "Rucervus eldii (M'Clelland, 1842)",
+      "rank": "SPECIES",
+      "family": "Cervidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Hans Hillewaert",
+        "source": "https://commons.wikimedia.org/wiki/File:Panolia_eldii_thamin.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/sangai-eld-s-deer/primary.webp"
+      },
+      "thumb": {
+        "file": "images/sangai-eld-s-deer/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Deer",
+        "map": {
+          "file": "images/sangai-eld-s-deer/map-india.webp",
+          "occurrence_count": 2,
+          "inat_observations": 3,
+          "inat_hidden": 3,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The dancing deer of Manipur, living wild only on the floating mats of vegetation of Loktak Lake, in Keibul Lamjao National Park. Medium-sized and reddish brown. The stag's antlers form one long curve from the brow point to the tip, like a bow. Best seen early in the morning, when the herd comes out to graze. 110-125cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Eld's_deer"
+  },
+  {
+    "id": "indian-grey-mongoose",
+    "category": "mammals",
+    "common_name": "Indian Grey Mongoose",
+    "scientific_name": "Urva edwardsii",
+    "gbif": {
+      "taxon_key": 10937769,
+      "match_type": "EXACT",
+      "matched_name": "Urva edwardsii (\u00c9.Geoffroy Saint-Hilaire, 1818)",
+      "rank": "SPECIES",
+      "family": "Herpestidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "J.M.Garg",
+        "source": "https://commons.wikimedia.org/wiki/File:Herpestes_edwardsii_at_Hyderaba.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-grey-mongoose/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Samarth S",
+        "source": "https://www.gbif.org/occurrence/6869864806",
+        "publisher": "iNaturalist",
+        "file": "images/indian-grey-mongoose/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/indian-grey-mongoose/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/indian-grey-mongoose/map-india.webp",
+          "occurrence_count": 1339,
+          "inat_observations": 2214,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The common mongoose of fields, scrub and village edges. Long and low, with grizzled, iron-grey fur, short legs and a bushy tail with a pale or yellowish-red tip, never a black one. Trots across roads by day, stops and stands up to look around. Famous as a fighter of snakes. Head and body 36-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_grey_mongoose"
+  },
+  {
+    "id": "asian-palm-civet",
+    "category": "mammals",
+    "common_name": "Asian Palm Civet",
+    "scientific_name": "Paradoxurus hermaphroditus",
+    "gbif": {
+      "taxon_key": 2434708,
+      "match_type": "EXACT",
+      "matched_name": "Paradoxurus hermaphroditus (Pallas, 1777)",
+      "rank": "SPECIES",
+      "family": "Viverridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Bernard DUPONT from FRANCE",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Palm_Civet_(Paradoxurus_hermaphroditus)_(7781509830).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/asian-palm-civet/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Aditya Satish",
+        "source": "https://www.gbif.org/occurrence/4872341720",
+        "publisher": "iNaturalist",
+        "file": "images/asian-palm-civet/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Khaja Mohammed Baleequddin",
+        "source": "https://www.gbif.org/occurrence/6130017813",
+        "publisher": "iNaturalist",
+        "file": "images/asian-palm-civet/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/asian-palm-civet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/asian-palm-civet/map-india.webp",
+          "occurrence_count": 412,
+          "inat_observations": 632,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A cat-sized animal that walks over roofs and trees at night, also in towns, where it is called toddy cat. Greyish, with three rows of dark spots or lines on the back, a black mask with pale patches, black legs and a long tail without rings. By day it sleeps in a tree hole or attic. Loves fruit. Head and body about 53cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_palm_civet"
+  },
+  {
+    "id": "smooth-coated-otter",
+    "category": "mammals",
+    "common_name": "Smooth-coated Otter",
+    "scientific_name": "Lutra perspicillata",
+    "gbif": {
+      "taxon_key": 5787249,
+      "match_type": "EXACT",
+      "matched_name": "Lutra perspicillata I.Geoffroy Saint-Hilaire, 1826",
+      "rank": "SPECIES",
+      "family": "Mustelidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Smooth-coated_otter_(Lutrogale_perspicillata)_Kota_Kinabatangan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/smooth-coated-otter/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "Malaika Mathew Chawla",
+        "source": "https://www.gbif.org/occurrence/2813877478",
+        "publisher": "iNaturalist",
+        "file": "images/smooth-coated-otter/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/smooth-coated-otter/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/smooth-coated-otter/map-india.webp",
+          "occurrence_count": 298,
+          "inat_observations": 486,
+          "inat_hidden": 486,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The otter most often seen in India's rivers, lakes and mangroves, usually in lively family groups. Smooth, velvety dark brown fur, a pale throat, a round head and a tail that is flattened from above. Large, webbed feet with clear claws; the Asian Small-clawed Otter is much smaller. Noisy, with whistles and squeals. Body up to 75cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Smooth-coated_otter"
+  },
+  {
+    "id": "small-indian-mongoose",
+    "category": "mammals",
+    "common_name": "Small Indian Mongoose",
+    "scientific_name": "Urva auropunctata",
+    "gbif": {
+      "taxon_key": 10504616,
+      "match_type": "EXACT",
+      "matched_name": "Urva auropunctata (Hodgson, 1836)",
+      "rank": "SPECIES",
+      "family": "Herpestidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Minakksi",
+        "source": "https://commons.wikimedia.org/wiki/File:Astonished.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/small-indian-mongoose/primary.webp"
+      },
+      "thumb": {
+        "file": "images/small-indian-mongoose/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/small-indian-mongoose/map-india.webp",
+          "occurrence_count": 306,
+          "inat_observations": 400,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, slender mongoose of dry scrub, fields and gardens. Its fur is olive-brown, finely speckled with gold, and the tail is shorter than the body, without a dark tip. Smaller and browner than the Indian Grey Mongoose. Runs from bush to bush by day and slips into holes. Total length 51-67cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Small_Indian_mongoose"
+  },
+  {
+    "id": "ruddy-mongoose",
+    "category": "mammals",
+    "common_name": "Ruddy Mongoose",
+    "scientific_name": "Urva smithii",
+    "gbif": {
+      "taxon_key": 11102375,
+      "match_type": "EXACT",
+      "matched_name": "Urva smithii (Gray, 1837)",
+      "rank": "SPECIES",
+      "family": "Herpestidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Kalyanvarma",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruddy-mongoose.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ruddy-mongoose/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ruddy-mongoose/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/ruddy-mongoose/map-india.webp",
+          "occurrence_count": 259,
+          "inat_observations": 360,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A reddish, grizzled mongoose of forest and thick scrub. The best mark is the tail: long, with a black tip that it carries curved upwards. The Indian Grey Mongoose has a pale tail tip. Mostly seen crossing forest tracks, alone or in pairs. Head and body 40-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Ruddy_mongoose"
+  },
+  {
+    "id": "stripe-necked-mongoose",
+    "category": "mammals",
+    "common_name": "Stripe-necked Mongoose",
+    "scientific_name": "Urva vitticollis",
+    "gbif": {
+      "taxon_key": 11050164,
+      "match_type": "EXACT",
+      "matched_name": "Urva vitticollis (Bennett, 1835)",
+      "rank": "SPECIES",
+      "family": "Herpestidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin sk",
+        "source": "https://commons.wikimedia.org/wiki/File:2007-stripe-necked-mongoose.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/stripe-necked-mongoose/primary.webp"
+      },
+      "thumb": {
+        "file": "images/stripe-necked-mongoose/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/stripe-necked-mongoose/map-india.webp",
+          "occurrence_count": 197,
+          "inat_observations": 272,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The largest mongoose in Asia, living in the moist forests of the Western Ghats. Stout, rusty red to grizzled grey, with a black stripe on each side of the neck and a mostly black tail. Often seen near streams and swampy clearings, where it hunts frogs, crabs and small mammals. Head and body 46-50cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Stripe-necked_mongoose"
+  },
+  {
+    "id": "small-indian-civet",
+    "category": "mammals",
+    "common_name": "Small Indian Civet",
+    "scientific_name": "Viverricula indica",
+    "gbif": {
+      "taxon_key": 2434600,
+      "match_type": "EXACT",
+      "matched_name": "Viverricula indica (\u00c9.Geoffroy Saint-Hilaire, 1803)",
+      "rank": "SPECIES",
+      "family": "Viverridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rejaul karim.rk",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_Indian_Civet,_Silchar,_Assam,_India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/small-indian-civet/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "nikhil rangari",
+        "source": "https://www.gbif.org/occurrence/6871290251",
+        "publisher": "iNaturalist",
+        "file": "images/small-indian-civet/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Narendra Bhagwat",
+        "source": "https://www.gbif.org/occurrence/5935741248",
+        "publisher": "iNaturalist",
+        "file": "images/small-indian-civet/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/small-indian-civet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/small-indian-civet/map-india.webp",
+          "occurrence_count": 297,
+          "inat_observations": 270,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A slim, ground-living civet with a pointed face. Grey-brown with dark lines along the back, rows of small spots on the sides, black feet and a tail with seven to nine black rings. The Asian Palm Civet has no rings on its tail. Trots about at night in scrub, grassland and near villages. Head and body 45-68cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Small_Indian_civet"
+  },
+  {
+    "id": "yellow-throated-marten",
+    "category": "mammals",
+    "common_name": "Yellow-throated Marten",
+    "scientific_name": "Martes flavigula",
+    "gbif": {
+      "taxon_key": 5218844,
+      "match_type": "EXACT",
+      "matched_name": "Martes flavigula (Boddaert, 1785)",
+      "rank": "SPECIES",
+      "family": "Mustelidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Rushenb",
+        "source": "https://commons.wikimedia.org/wiki/File:Martes_flavigula,_yellow-throated_marten.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/yellow-throated-marten/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Subhayan Biswas",
+        "source": "https://www.gbif.org/occurrence/5215901933",
+        "publisher": "iNaturalist",
+        "file": "images/yellow-throated-marten/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/yellow-throated-marten/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/yellow-throated-marten/map-india.webp",
+          "occurrence_count": 216,
+          "inat_observations": 260,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A long, slim, lively animal of Himalayan and north-eastern forest. The head, legs and long tail are dark brown to black, the throat and chest bright yellow to orange, and the body golden brown. Often in pairs, active by day, running along branches and across mountain roads. Head and body 50-72cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Yellow-throated_marten"
+  },
+  {
+    "id": "brown-palm-civet",
+    "category": "mammals",
+    "common_name": "Brown Palm Civet",
+    "scientific_name": "Paradoxurus jerdoni",
+    "gbif": {
+      "taxon_key": 2434705,
+      "match_type": "EXACT",
+      "matched_name": "Paradoxurus jerdoni Blanford, 1885",
+      "rank": "SPECIES",
+      "family": "Viverridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Brownpalm_civet.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-palm-civet/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "T R Shankar Raman",
+        "source": "https://www.gbif.org/occurrence/4516368726",
+        "publisher": "iNaturalist",
+        "file": "images/brown-palm-civet/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/brown-palm-civet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/brown-palm-civet/map-india.webp",
+          "occurrence_count": 153,
+          "inat_observations": 65,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A shy, tree-living civet found only in the rainforest of the Western Ghats. Plain brown, darker on the head, legs and tail, without the spots and face mask of the Asian Palm Civet. The tail sometimes has a pale tip. Active at night, feeding on fruit in tall trees; look for its eyeshine high up. Head and body 43-62cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown_palm_civet"
+  },
+  {
+    "id": "masked-palm-civet",
+    "category": "mammals",
+    "common_name": "Masked Palm Civet",
+    "scientific_name": "Paguma larvata",
+    "gbif": {
+      "taxon_key": 2434654,
+      "match_type": "EXACT",
+      "matched_name": "Paguma larvata (C.E.H.Smith, 1827)",
+      "rank": "SPECIES",
+      "family": "Viverridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Denise Chan from Hong Kong, China",
+        "source": "https://commons.wikimedia.org/wiki/File:Palm_civet_on_tree_(detail).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/masked-palm-civet/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Aditya Gadkari",
+        "source": "https://www.gbif.org/occurrence/4015000052",
+        "publisher": "iNaturalist",
+        "file": "images/masked-palm-civet/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/masked-palm-civet/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/masked-palm-civet/map-india.webp",
+          "occurrence_count": 48,
+          "inat_observations": 53,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A stout civet of hill forest in the Himalaya, north-east and Andamans. The body is plain grey to brown without spots, and the head is black with a white stripe down the forehead and white patches around the eyes and ears. The tail is long and dark towards the end. Climbs well and feeds on fruit at night. Head and body 51-76cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Masked_palm_civet"
+  },
+  {
+    "id": "asian-small-clawed-otter",
+    "category": "mammals",
+    "common_name": "Asian Small-clawed Otter",
+    "scientific_name": "Aonyx cinereus",
+    "gbif": {
+      "taxon_key": 2433894,
+      "match_type": "EXACT",
+      "matched_name": "Aonyx cinereus (Illiger, 1815)",
+      "rank": "SPECIES",
+      "family": "Mustelidae"
+    },
+    "images": {},
+    "flags": [
+      "could not download/save primary image",
+      "no Wikimedia photo; used a GBIF photo",
+      "no licensed photo found (Wikipedia or GBIF)"
+    ],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/asian-small-clawed-otter/map-india.webp",
+          "occurrence_count": 4,
+          "inat_observations": 44,
+          "inat_hidden": 44,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest otter in the world. Dark brown with whitish cheeks and throat, a blunt face and short whiskers. The claws are tiny and do not reach beyond the finger-like toes, with which it feels for crabs and snails. Lives in groups along hill streams of the Western Ghats, Himalaya and north-east, and in the Sundarbans. Head and body 47-61cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Asian_small-clawed_otter"
+  },
+  {
+    "id": "red-panda",
+    "category": "mammals",
+    "common_name": "Red Panda",
+    "scientific_name": "Ailurus fulgens",
+    "gbif": {
+      "taxon_key": 5219446,
+      "match_type": "EXACT",
+      "matched_name": "Ailurus fulgens F.G.Cuvier, 1825",
+      "rank": "SPECIES",
+      "family": "Ailuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Mathias Appel",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-panda/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-panda/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/red-panda/map-india.webp",
+          "occurrence_count": 54,
+          "inat_observations": 43,
+          "inat_hidden": 43,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A cat-sized animal of cool bamboo forest in Sikkim, Darjeeling and Arunachal Pradesh. Rusty red above, black on the belly and legs, with a white face marked by reddish tear stripes and a long, thick tail with pale rings. Sleeps by day curled up on a mossy branch. Singalila National Park is a good place to look. Head and body 51-64cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_panda"
+  },
+  {
+    "id": "nilgiri-marten",
+    "category": "mammals",
+    "common_name": "Nilgiri Marten",
+    "scientific_name": "Martes gwatkinsii",
+    "gbif": {
+      "taxon_key": 5218863,
+      "match_type": "EXACT",
+      "matched_name": "Martes gwatkinsii Horsfield, 1851",
+      "rank": "SPECIES",
+      "family": "Mustelidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5 in",
+        "creator": "N.A.Nazeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Nilgiri_marten_by_N_A_Nazeer.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilgiri-marten/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilgiri-marten/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/nilgiri-marten/map-india.webp",
+          "occurrence_count": 52,
+          "inat_observations": 24,
+          "inat_hidden": 24,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The only marten of southern India, found in the high forests and grasslands of the southern Western Ghats. Deep brown, redder on the front half, with a bright yellow to orange throat and a long, dark tail. Runs through trees and over the ground by day, alone or in pairs. Rare, so any sighting is special. 55-65cm, plus a tail of 40-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nilgiri_marten"
+  },
+  {
+    "id": "binturong",
+    "category": "mammals",
+    "common_name": "Binturong",
+    "scientific_name": "Arctictis binturong",
+    "gbif": {
+      "taxon_key": 2434615,
+      "match_type": "EXACT",
+      "matched_name": "Arctictis binturong (Raffles, 1821)",
+      "rank": "SPECIES",
+      "family": "Viverridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Tassilo Rau",
+        "source": "https://commons.wikimedia.org/wiki/File:Binturong_in_Overloon.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/binturong/primary.webp"
+      },
+      "thumb": {
+        "file": "images/binturong/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Other carnivores",
+        "map": {
+          "file": "images/binturong/map-india.webp",
+          "occurrence_count": 5,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "Also called bearcat: a heavy, shaggy black animal with long tufts on its round ears, white whiskers and a very thick tail that it uses as a fifth hand. Moves slowly through the treetops of the north-eastern forests, mostly at night, eating figs. Its scent is said to smell like popcorn. Head and body 71-84cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Binturong"
+  },
+  {
+    "id": "chinese-pangolin",
+    "category": "mammals",
+    "common_name": "Chinese Pangolin",
+    "scientific_name": "Manis pentadactyla",
+    "gbif": {
+      "taxon_key": 5219638,
+      "match_type": "EXACT",
+      "matched_name": "Manis pentadactyla Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Manidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "U.S. Fish and Wildlife Service Headquarters",
+        "source": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_(29054818144).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/chinese-pangolin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/chinese-pangolin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Pangolins",
+        "map": {
+          "file": "images/chinese-pangolin/map-india.webp",
+          "occurrence_count": 4,
+          "inat_observations": 5,
+          "inat_hidden": 5,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A pangolin of the eastern Himalaya and north-east. Covered in overlapping, grey-brown scales, with more visible ears and a shorter tail than the Indian Pangolin, and with hair between the scales. Digs for ants and termites at night with very long front claws and rolls into a ball when threatened. Critically Endangered because of poaching. Head and body 40-58cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Chinese_pangolin"
+  },
+  {
+    "id": "wild-boar",
+    "category": "mammals",
+    "common_name": "Wild Boar",
+    "scientific_name": "Sus scrofa",
+    "gbif": {
+      "taxon_key": 7705930,
+      "match_type": "EXACT",
+      "matched_name": "Sus scrofa Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Suidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0 at",
+        "creator": "Valentin Panzirsch",
+        "source": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/wild-boar/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "elksdeer",
+        "source": "https://www.gbif.org/occurrence/6400707384",
+        "publisher": "iNaturalist",
+        "file": "images/wild-boar/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/wild-boar/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Pigs",
+        "map": {
+          "file": "images/wild-boar/map-india.webp",
+          "occurrence_count": 2324,
+          "inat_observations": 2496,
+          "inat_hidden": 8
+        }
+      }
+    },
+    "description": "A strong, dark pig with a long head, small eyes and a mane of stiff black bristles along the back. Old males have curved tusks. Piglets are brown with pale stripes. Groups of females and young root up the ground at the forest edge and in fields at dusk, leaving it looking ploughed. A wounded or cornered boar is dangerous. Up to 90cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Wild_boar"
+  },
+  {
+    "id": "pygmy-hog",
+    "category": "mammals",
+    "common_name": "Pygmy Hog",
+    "scientific_name": "Porcula salvania",
+    "gbif": {
+      "taxon_key": 4971476,
+      "match_type": "EXACT",
+      "matched_name": "Porcula salvania Hodgson, 1847",
+      "rank": "SPECIES",
+      "family": "Suidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "A. J. T. Johnsingh, WWF-India and NCF",
+        "source": "https://commons.wikimedia.org/wiki/File:Pygmy_hog_in_Assam_breeding_centre_AJT_Johnsingh.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pygmy-hog/primary.webp"
+      },
+      "thumb": {
+        "file": "images/pygmy-hog/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Pigs",
+        "map": {
+          "file": "images/pygmy-hog/map-india.webp",
+          "occurrence_count": 8,
+          "inat_observations": 8,
+          "inat_hidden": 8,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest and rarest wild pig in the world, only about 25cm high at the shoulder. Greyish brown with dark bristles, a sharply pointed head and hardly any tail. Lives hidden in tall, wet grassland in Assam, mainly in Manas, and builds a grass nest for sleeping. Young wild boars of the same size have pale stripes.",
+    "description_source": "https://en.wikipedia.org/wiki/Pygmy_hog"
+  },
+  {
+    "id": "bonnet-macaque",
+    "category": "mammals",
+    "common_name": "Bonnet Macaque",
+    "scientific_name": "Macaca radiata",
+    "gbif": {
+      "taxon_key": 2436612,
+      "match_type": "EXACT",
+      "matched_name": "Macaca radiata (\u00c9.Geoffroy Saint-Hilaire, 1812)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Shantanu Kuveskar",
+        "source": "https://commons.wikimedia.org/wiki/File:Bonnet_macaque_(Macaca_radiata)_Photograph_By_Shantanu_Kuveskar.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bonnet-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bonnet-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/bonnet-macaque/map-india.webp",
+          "occurrence_count": 4440,
+          "inat_observations": 4851,
+          "inat_hidden": 11
+        }
+      }
+    },
+    "description": "The common monkey of southern India, in forest, temples and towns. Grey-brown with a long tail and a cap of hair that spreads out from the centre of the head like a parting. The Rhesus Macaque, further north, has a short tail and no such cap. Troops can be cheeky, so do not show food. Body 35-60cm, with a tail about as long.",
+    "description_source": "https://en.wikipedia.org/wiki/Bonnet_macaque"
+  },
+  {
+    "id": "rhesus-macaque",
+    "category": "mammals",
+    "common_name": "Rhesus Macaque",
+    "scientific_name": "Macaca mulatta",
+    "gbif": {
+      "taxon_key": 2436604,
+      "match_type": "EXACT",
+      "matched_name": "Macaca mulatta (Zimmermann, 1780)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Donald Hobern from Copenhagen, Denmark",
+        "source": "https://commons.wikimedia.org/wiki/File:Macaca_mulatta_(22886604281).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/rhesus-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/rhesus-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/rhesus-macaque/map-india.webp",
+          "occurrence_count": 3738,
+          "inat_observations": 4695,
+          "inat_hidden": 22
+        }
+      }
+    },
+    "description": "The bold, short-tailed monkey of northern India's towns, temples and forests. Brown, with an orange tinge on the rump and hind legs, a pink face and a tail only about 20cm long. Lives in large, quarrelsome troops, also on the ground, and swims well. It may snatch food and bite, so keep a distance. Body about 45-55cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Rhesus_macaque"
+  },
+  {
+    "id": "bengal-sacred-langur",
+    "category": "mammals",
+    "common_name": "Bengal Sacred Langur",
+    "scientific_name": "Semnopithecus entellus",
+    "gbif": {
+      "taxon_key": 2436564,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus entellus (Dufresne, 1797)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Rajeev minj",
+        "source": "https://commons.wikimedia.org/wiki/File:Northern_plains_gray_langur.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bengal-sacred-langur/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Devendra Bhardwaj",
+        "source": "https://www.gbif.org/occurrence/6869147895",
+        "publisher": "iNaturalist",
+        "file": "images/bengal-sacred-langur/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/bengal-sacred-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/bengal-sacred-langur/map-india.webp",
+          "occurrence_count": 2667,
+          "inat_observations": 5809,
+          "inat_hidden": 156
+        }
+      }
+    },
+    "description": "The long-tailed grey monkey with the black face, hands and feet, common in the plains between the Himalaya and the Tapti and Krishna rivers. The coat is pale buff to grey. On the ground the long tail is usually looped forward over the back. Lives in troops, also in temples and towns. Barks sharply at tigers and leopards. Body 45-78cm, tail 80-112cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Northern_plains_gray_langur"
+  },
+  {
+    "id": "malabar-sacred-langur",
+    "category": "mammals",
+    "common_name": "Malabar Sacred Langur",
+    "scientific_name": "Semnopithecus hypoleucos",
+    "gbif": {
+      "taxon_key": 4267224,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus hypoleucos Blyth, 1841",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Footed_Langur_Log_Nagarhole_Dec21_D72_21387.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-sacred-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-sacred-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/malabar-sacred-langur/map-india.webp",
+          "occurrence_count": 830,
+          "inat_observations": 1140,
+          "inat_hidden": 11
+        }
+      }
+    },
+    "description": "A langur of the wet forests of the Western Ghats in Goa, Karnataka and northern Kerala. Slim, with a black face and a very long tail. It is darker than the langurs of the plains, brownish grey on the back with a paler belly and head, and the feet and lower legs are black. Leaps through the canopy in small troops.",
+    "description_source": "https://en.wikipedia.org/wiki/Black-footed_gray_langur"
+  },
+  {
+    "id": "nepal-sacred-langur",
+    "category": "mammals",
+    "common_name": "Nepal Sacred Langur",
+    "scientific_name": "Semnopithecus schistaceus",
+    "gbif": {
+      "taxon_key": 4267220,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus schistaceus Hodgson, 1840",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Bernard Gagnon",
+        "source": "https://commons.wikimedia.org/wiki/File:Nepal_gray_langur,_Bhutan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nepal-sacred-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nepal-sacred-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/nepal-sacred-langur/map-india.webp",
+          "occurrence_count": 515,
+          "inat_observations": 859,
+          "inat_hidden": 5
+        }
+      }
+    },
+    "description": "The large, thick-coated langur of Himalayan forest, usually between 1,500m and 4,000m, sometimes seen in snow. Silver-grey back, a big, almost white ruff of hair around a black face and pale hands. The size, long fur and white head tell it from the langurs of the plains. The heaviest of all langurs, up to 26kg.",
+    "description_source": "https://en.wikipedia.org/wiki/Nepal_gray_langur"
+  },
+  {
+    "id": "nilgiri-langur",
+    "category": "mammals",
+    "common_name": "Nilgiri Langur",
+    "scientific_name": "Semnopithecus johnii",
+    "gbif": {
+      "taxon_key": 5786340,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus johnii (J.Fischer, 1829)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5 in",
+        "creator": "N.A.Nazeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Nilgiri_langur_(1)_by_N._A._Naseer.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilgiri-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilgiri-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/nilgiri-langur/map-india.webp",
+          "occurrence_count": 3342,
+          "inat_observations": 704,
+          "inat_hidden": 698,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A glossy black monkey with a golden-brown mane on the head, found only in the high forests of the southern Western Ghats. Young babies are reddish brown. The Lion-tailed Macaque is also black, but has a grey mane all around its face and a shorter, tufted tail. The deep, rolling \"hoo\" call of the males carries across valleys. Body 58-80cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nilgiri_langur"
+  },
+  {
+    "id": "tufted-grey-langur",
+    "category": "mammals",
+    "common_name": "Tufted Grey Langur",
+    "scientific_name": "Semnopithecus priam",
+    "gbif": {
+      "taxon_key": 4267223,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus priam Blyth, 1844",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Tufted_grey_langur_(Semnopithecus_priam).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/tufted-grey-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/tufted-grey-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/tufted-grey-langur/map-india.webp",
+          "occurrence_count": 492,
+          "inat_observations": 637,
+          "inat_hidden": 631,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The grey langur of dry forest, rocky hills and temples in the south-east. Slim, pale grey to brownish, with a black face, a pointed tuft of hair on the crown and a very long tail. The hands and feet are pale, not black like those of the northern plains langur. Often comes down to the ground. Body 55-80cm, tail 75-90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Tufted_gray_langur"
+  },
+  {
+    "id": "lion-tailed-macaque",
+    "category": "mammals",
+    "common_name": "Lion-tailed Macaque",
+    "scientific_name": "Macaca silenus",
+    "gbif": {
+      "taxon_key": 2436617,
+      "match_type": "EXACT",
+      "matched_name": "Macaca silenus (Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Chris huh",
+        "source": "https://commons.wikimedia.org/wiki/File:Lion-tailed_Macaque_in_Bristol_Zoo.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/lion-tailed-macaque/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "T R Shankar Raman",
+        "source": "https://www.gbif.org/occurrence/4954333303",
+        "publisher": "iNaturalist",
+        "file": "images/lion-tailed-macaque/spoor.webp"
+      },
+      "thumb": {
+        "file": "images/lion-tailed-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/lion-tailed-macaque/map-india.webp",
+          "occurrence_count": 1284,
+          "inat_observations": 441,
+          "inat_hidden": 441,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A black monkey with a big silver-grey mane around a black face and a thin tail with a small tuft at the end, like a lion's. Lives only in the rainforest of the Western Ghats, mostly high in the trees, in groups of ten to twenty. The town of Valparai is the easiest place to see it. Endangered. Body 42-61cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Lion-tailed_macaque"
+  },
+  {
+    "id": "capped-lutung",
+    "category": "mammals",
+    "common_name": "Capped Lutung",
+    "scientific_name": "Trachypithecus pileatus",
+    "gbif": {
+      "taxon_key": 2436538,
+      "match_type": "EXACT",
+      "matched_name": "Trachypithecus pileatus (Blyth, 1843)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:%27tenebricus%27_Capped_Langur_from_Manas.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/capped-lutung/primary.webp"
+      },
+      "thumb": {
+        "file": "images/capped-lutung/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/capped-lutung/map-india.webp",
+          "occurrence_count": 317,
+          "inat_observations": 412,
+          "inat_hidden": 411,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A leaf-eating monkey of the north-eastern forests. The back is grey, the cheeks, throat and belly cream to rich orange, and a cap of dark, upright hair sits above a black face. The tail is long with a dark end. Lives in small groups in the treetops. Hollongapar and Kaziranga in Assam are good places to look. Body 50-70cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Capped_langur"
+  },
+  {
+    "id": "western-hoolock-gibbon",
+    "category": "mammals",
+    "common_name": "Western Hoolock Gibbon",
+    "scientific_name": "Hoolock hoolock",
+    "gbif": {
+      "taxon_key": 5786121,
+      "match_type": "EXACT",
+      "matched_name": "Hoolock hoolock (Harlan, 1834)",
+      "rank": "SPECIES",
+      "family": "Hylobatidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 1.0",
+        "creator": "Vijay Cavale",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoolock_hoolock_001.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/western-hoolock-gibbon/primary.webp"
+      },
+      "thumb": {
+        "file": "images/western-hoolock-gibbon/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/western-hoolock-gibbon/map-india.webp",
+          "occurrence_count": 316,
+          "inat_observations": 367,
+          "inat_hidden": 367,
+          "approximate": true
+        }
+      }
+    },
+    "description": "India's only ape, living in the treetops of the forests of the north-east. It has very long arms and no tail and swings from branch to branch. The male is black with two separate white eyebrows; the female is golden to grey-brown with a pale ring on the face. In the morning pairs sing loud, whooping duets. Hollongapar in Assam is the best-known site.",
+    "description_source": "https://en.wikipedia.org/wiki/Western_hoolock_gibbon"
+  },
+  {
+    "id": "grey-slender-loris",
+    "category": "mammals",
+    "common_name": "Grey Slender Loris",
+    "scientific_name": "Loris lydekkerianus",
+    "gbif": {
+      "taxon_key": 7262073,
+      "match_type": "EXACT",
+      "matched_name": "Loris lydekkerianus Cabrera, 1908",
+      "rank": "SPECIES",
+      "family": "Lorisidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Kalyan Varma (Kalyanvarma)",
+        "source": "https://commons.wikimedia.org/wiki/File:Slender_Loris.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/grey-slender-loris/primary.webp"
+      },
+      "thumb": {
+        "file": "images/grey-slender-loris/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/grey-slender-loris/map-india.webp",
+          "occurrence_count": 157,
+          "inat_observations": 197,
+          "inat_hidden": 72
+        }
+      }
+    },
+    "description": "A small, thin, slow-moving animal with pencil-thin legs, no tail and huge round eyes that shine orange-red in torchlight. Grey to reddish brown with a dark ring around each eye and a pale line down the nose. Creeps through thorny bushes and trees of southern India at night, catching insects. By day it sleeps rolled into a ball. Body 19-26cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Gray_slender_loris"
+  },
+  {
+    "id": "assam-macaque",
+    "category": "mammals",
+    "common_name": "Assam Macaque",
+    "scientific_name": "Macaca assamensis",
+    "gbif": {
+      "taxon_key": 2436610,
+      "match_type": "EXACT",
+      "matched_name": "Macaca assamensis (McClelland, 1840)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "scott_young",
+        "source": "https://commons.wikimedia.org/wiki/File:Macaca_assamensis_461965689.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/assam-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/assam-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/assam-macaque/map-india.webp",
+          "occurrence_count": 132,
+          "inat_observations": 181,
+          "inat_hidden": 181,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A stocky, yellowish-grey to dark brown macaque of forested hills in the eastern Himalaya and north-east. The face is dark brownish to purplish, the shoulders paler than the greyish hindquarters, and the tail short and well haired. The Rhesus Macaque has a pinker face and an orange tinge on the rump. Body 51-73cm, tail 15-30cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Assam_macaque"
+  },
+  {
+    "id": "gee-s-golden-lutung",
+    "category": "mammals",
+    "common_name": "Gee's Golden Lutung",
+    "scientific_name": "Trachypithecus geei",
+    "gbif": {
+      "taxon_key": 2436536,
+      "match_type": "EXACT",
+      "matched_name": "Trachypithecus geei Khajuria, 1956",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5",
+        "creator": "The original uploader was Amartyabag at English Wikipedia.",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_langur.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/gee-s-golden-lutung/primary.webp"
+      },
+      "thumb": {
+        "file": "images/gee-s-golden-lutung/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/gee-s-golden-lutung/map-india.webp",
+          "occurrence_count": 72,
+          "inat_observations": 93,
+          "inat_hidden": 68,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A cream to golden monkey with a black face and a very long tail that ends in a tassel. In India it lives only in a small part of western Assam, between the Manas and Sankosh rivers, near the Bhutan border. The coat is paler in summer and more golden in winter. Keeps to treetops in small groups. Endangered. Body 49-72cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Gee's_golden_langur"
+  },
+  {
+    "id": "terai-sacred-langur",
+    "category": "mammals",
+    "common_name": "Terai Sacred Langur",
+    "scientific_name": "Semnopithecus hector",
+    "gbif": {
+      "taxon_key": 4267221,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus hector (Pocock, 1928)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Nabarunsadhya",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarai_Grey_Langur.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/terai-sacred-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/terai-sacred-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/terai-sacred-langur/map-india.webp",
+          "occurrence_count": 99,
+          "inat_observations": 952,
+          "inat_hidden": 98
+        }
+      }
+    },
+    "description": "A grey langur of the forested Himalayan foothills, from Rajaji National Park eastwards. It has a black face, a pale head and a long tail, and looks between the thick-coated Himalayan langur and the slimmer langurs of the plains. The three are hard to separate by looks, so place and altitude are the best guide.",
+    "description_source": "https://en.wikipedia.org/wiki/Tarai_gray_langur"
+  },
+  {
+    "id": "phayre-s-leaf-monkey",
+    "category": "mammals",
+    "common_name": "Phayre's Leaf Monkey",
+    "scientific_name": "Trachypithecus phayrei",
+    "gbif": {
+      "taxon_key": 2436540,
+      "match_type": "EXACT",
+      "matched_name": "Trachypithecus phayrei (Blyth, 1847)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Kamrul",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%B2%E0%A6%BE%E0%A6%89%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%9B%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8_%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0_-_%E0%A6%9A%E0%A6%B6%E0%A6%AE%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BE_%E0%A6%B9%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A6%A8_02.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/phayre-s-leaf-monkey/primary.webp"
+      },
+      "thumb": {
+        "file": "images/phayre-s-leaf-monkey/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/phayre-s-leaf-monkey/map-india.webp",
+          "occurrence_count": 71,
+          "inat_observations": 69,
+          "inat_hidden": 69,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A dark monkey with big white rings around its eyes, as if it wore spectacles, and a white patch around the mouth. The rest is dark bluish-brown to grey, with a long tail that is darker at the end. In India it lives in Tripura, Mizoram and southern Assam, in groups high in the trees and in bamboo. Shy. Body 44-61cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Phayre's_leaf_monkey"
+  },
+  {
+    "id": "northern-pig-tailed-macaque",
+    "category": "mammals",
+    "common_name": "Northern Pig-tailed Macaque",
+    "scientific_name": "Macaca leonina",
+    "gbif": {
+      "taxon_key": 4267148,
+      "match_type": "EXACT",
+      "matched_name": "Macaca leonina (Blyth, 1863)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Macaca_leonina_mother_with_baby_-_Khao_Yai.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/northern-pig-tailed-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/northern-pig-tailed-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/northern-pig-tailed-macaque/map-india.webp",
+          "occurrence_count": 48,
+          "inat_observations": 499,
+          "inat_hidden": 499,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A stout, golden-brown macaque of north-eastern forest with a short, thin tail that it carries arched over its back. Pale grey hair frames the face, there is a dark patch on the crown and a red streak runs outwards from each eye. Females have large pink swellings on the rump. Hollongapar in Assam is a good place. Body 40-60cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Northern_pig-tailed_macaque"
+  },
+  {
+    "id": "arunachal-macaque",
+    "category": "mammals",
+    "common_name": "Arunachal Macaque",
+    "scientific_name": "Macaca munzala",
+    "gbif": {
+      "taxon_key": 5786213,
+      "match_type": "EXACT",
+      "matched_name": "Macaca munzala Sinha, Datta, Madhusudan & Mishra, 2005",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Nvelho",
+        "source": "https://commons.wikimedia.org/wiki/File:Arunachal_macaque_from_Bugun_and_Shertukpen_forests_around_Eaglenest_WLS.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/arunachal-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/arunachal-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/arunachal-macaque/map-india.webp",
+          "occurrence_count": 31,
+          "inat_observations": 47,
+          "inat_hidden": 47,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A macaque of high valleys in western Arunachal Pradesh, around Tawang, described by scientists only in 2005. Heavily built and dark brown with a very dark face, a dark patch on the crown and a fairly short tail. Lives at 2,000-3,500m, higher than most monkeys, and sometimes raids fields. Very like the Assam Macaque, which lives lower down.",
+    "description_source": "https://en.wikipedia.org/wiki/Arunachal_macaque"
+  },
+  {
+    "id": "bengal-slow-loris",
+    "category": "mammals",
+    "common_name": "Bengal Slow Loris",
+    "scientific_name": "Nycticebus bengalensis",
+    "gbif": {
+      "taxon_key": 4267329,
+      "match_type": "EXACT",
+      "matched_name": "Nycticebus bengalensis (Lac\u00e9p\u00e8de, 1800)",
+      "rank": "SPECIES",
+      "family": "Lorisidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Helena Snyder",
+        "source": "https://commons.wikimedia.org/wiki/File:Captive_N._bengalensis_from_Laos_with_6-week_baby.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/bengal-slow-loris/primary.webp"
+      },
+      "thumb": {
+        "file": "images/bengal-slow-loris/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/bengal-slow-loris/map-india.webp",
+          "occurrence_count": 44,
+          "inat_observations": 39,
+          "inat_hidden": 39,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A round-headed, woolly animal of the north-eastern forests that climbs very slowly at night. Pale grey-buff with a brown stripe down the back, dark rings around the large eyes and hardly any tail. The eyes shine orange-red in torchlight. Its bite is venomous, which is rare among mammals, so never touch one. Body 26-38cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Bengal_slow_loris",
+    "venomous": "mild"
+  },
+  {
+    "id": "chamba-sacred-langur",
+    "category": "mammals",
+    "common_name": "Chamba Sacred Langur",
+    "scientific_name": "Semnopithecus ajax",
+    "gbif": {
+      "taxon_key": 4267222,
+      "match_type": "EXACT",
+      "matched_name": "Semnopithecus ajax (Pocock, 1928)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Chermundy",
+        "source": "https://commons.wikimedia.org/wiki/File:Kashmir_Gray_Langur_area.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/chamba-sacred-langur/primary.webp"
+      },
+      "thumb": {
+        "file": "images/chamba-sacred-langur/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/chamba-sacred-langur/map-india.webp",
+          "occurrence_count": 27,
+          "inat_observations": 894,
+          "inat_hidden": 40
+        }
+      }
+    },
+    "description": "A langur of the north-western Himalaya, mostly known from the Chamba valley in Himachal Pradesh and nearby Kashmir. Large and long-haired, grey-brown on the back, with a wide pale ruff around a black face, dark forearms and a long tail. Very hard to tell from the Nepal langur except by place. Lives in cedar and oak forest. Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Kashmir_gray_langur"
+  },
+  {
+    "id": "long-tailed-macaque",
+    "category": "mammals",
+    "common_name": "Long-tailed Macaque",
+    "scientific_name": "Macaca fascicularis",
+    "gbif": {
+      "taxon_key": 2436603,
+      "match_type": "EXACT",
+      "matched_name": "Macaca fascicularis (Raffles, 1821)",
+      "rank": "SPECIES",
+      "family": "Cercopithecidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Deerpeter",
+        "source": "https://commons.wikimedia.org/wiki/File:Ubud_Monkey_Family.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/long-tailed-macaque/primary.webp"
+      },
+      "thumb": {
+        "file": "images/long-tailed-macaque/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Primates",
+        "map": {
+          "file": "images/long-tailed-macaque/map-india.webp",
+          "occurrence_count": 22,
+          "inat_observations": 29,
+          "inat_hidden": 29,
+          "approximate": true
+        }
+      }
+    },
+    "description": "In India this monkey lives wild only in the Nicobar Islands, in mangroves, forest and coconut groves. Grey-brown with a paler belly, a pinkish-brown face with pale eyelids, often whiskers on the cheeks, and a tail as long as its body or longer. Goes to the shore at low tide to pick up crabs. Body 38-65cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Macaca_fascicularis"
+  },
+  {
+    "id": "indian-rhinoceros",
+    "category": "mammals",
+    "common_name": "Indian Rhinoceros",
+    "scientific_name": "Rhinoceros unicornis",
+    "gbif": {
+      "taxon_key": 5220113,
+      "match_type": "EXACT",
+      "matched_name": "Rhinoceros unicornis Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Rhinocerotidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Mayank1704",
+        "source": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-rhinoceros/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-rhinoceros/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rhinos & wild asses",
+        "map": {
+          "file": "images/indian-rhinoceros/map-india.webp",
+          "occurrence_count": 735,
+          "inat_observations": 882,
+          "inat_hidden": 882,
+          "approximate": true
+        }
+      }
+    },
+    "description": "Unmistakable: a huge grey animal with one horn and thick folds of skin that look like armour plates, with round bumps on the shoulders and thighs. Kaziranga in Assam holds most of the world population. Grazes in tall, wet grassland and loves to lie in mud. It can charge fast, so watch only from a vehicle or an elephant. About 1.6-1.9m at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+  },
+  {
+    "id": "indian-wild-ass",
+    "category": "mammals",
+    "common_name": "Indian Wild Ass",
+    "scientific_name": "Equus hemionus",
+    "gbif": {
+      "taxon_key": 2440893,
+      "match_type": "EXACT",
+      "matched_name": "Equus hemionus Pallas, 1775",
+      "rank": "SPECIES",
+      "family": "Equidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Alexxx1979",
+        "source": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-wild-ass/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-wild-ass/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rhinos & wild asses",
+        "map": {
+          "file": "images/indian-wild-ass/map-india.webp",
+          "occurrence_count": 8,
+          "inat_observations": 486,
+          "inat_hidden": 277,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The wild ass of the salt flats of the Little Rann of Kutch in Gujarat, the only place in India where it lives. Sandy to reddish brown above and white below, with a short, upright, dark mane that runs into a brown stripe along the back. Herds gallop across the flats at great speed. About 1.2m at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Onager"
+  },
+  {
+    "id": "kiang",
+    "category": "mammals",
+    "common_name": "Kiang",
+    "scientific_name": "Equus kiang",
+    "gbif": {
+      "taxon_key": 2440887,
+      "match_type": "EXACT",
+      "matched_name": "Equus kiang Moorcroft, 1841",
+      "rank": "SPECIES",
+      "family": "Equidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Dr.GunjanPandey",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiang_-_Gunjan_Pandey.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/kiang/primary.webp"
+      },
+      "thumb": {
+        "file": "images/kiang/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rhinos & wild asses",
+        "map": {
+          "file": "images/kiang/map-india.webp",
+          "occurrence_count": 348,
+          "inat_observations": 210,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "The largest wild ass, seen on the high plains of Ladakh and northern Sikkim. Rich chestnut above, darker in winter, with sharply contrasting white underparts, legs and muzzle and a dark stripe along the back. Herds often run alongside vehicles, so drive slowly. No other wild horse or ass lives there. 132-142cm at the shoulder.",
+    "description_source": "https://en.wikipedia.org/wiki/Kiang"
+  },
+  {
+    "id": "five-striped-palm-squirrel",
+    "category": "mammals",
+    "common_name": "Five-striped Palm Squirrel",
+    "scientific_name": "Funambulus pennantii",
+    "gbif": {
+      "taxon_key": 2437243,
+      "match_type": "EXACT",
+      "matched_name": "Funambulus pennantii Wroughton, 1905",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Five-striped_palm_squirrel_(Funambulus_pennantii).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/five-striped-palm-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/five-striped-palm-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/five-striped-palm-squirrel/map-india.webp",
+          "occurrence_count": 4863,
+          "inat_observations": 6170,
+          "inat_hidden": 2
+        }
+      }
+    },
+    "description": "The striped squirrel of gardens, parks and railway stations in northern and central India. Grey-brown with five pale stripes along the back: three clear ones in the middle and a fainter one on each side. The Three-striped Palm Squirrel of the south lacks the outer two. Calls with a shrill, bird-like chirp, jerking its tail. Body 13-14cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Northern_palm_squirrel"
+  },
+  {
+    "id": "three-striped-palm-squirrel",
+    "category": "mammals",
+    "common_name": "Three-striped Palm Squirrel",
+    "scientific_name": "Funambulus palmarum",
+    "gbif": {
+      "taxon_key": 2437246,
+      "match_type": "EXACT",
+      "matched_name": "Funambulus palmarum (Linnaeus, 1766)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Yathin S Krishnappa",
+        "source": "https://commons.wikimedia.org/wiki/File:Funambulus_palmarum_(Bengaluru).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/three-striped-palm-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/three-striped-palm-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/three-striped-palm-squirrel/map-india.webp",
+          "occurrence_count": 2771,
+          "inat_observations": 3492,
+          "inat_hidden": 1
+        }
+      }
+    },
+    "description": "The common garden squirrel of southern India. Grizzled grey-brown with three pale stripes along the back, a creamy belly and a bushy tail of mixed black and white hairs. The similar Five-striped Palm Squirrel, mostly further north, has an extra pale line on each side. Very lively, with a loud, repeated \"chip-chip\". Body 11-18cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_palm_squirrel"
+  },
+  {
+    "id": "indian-giant-squirrel",
+    "category": "mammals",
+    "common_name": "Indian Giant Squirrel",
+    "scientific_name": "Ratufa indica",
+    "gbif": {
+      "taxon_key": 2437565,
+      "match_type": "EXACT",
+      "matched_name": "Ratufa indica (Erxleben, 1777)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_giant_squirrel_in_Kuldiha_Wildlife_Sanctuary_March_2025_by_Tisha_Mukherjee_01.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-giant-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-giant-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/indian-giant-squirrel/map-india.webp",
+          "occurrence_count": 4547,
+          "inat_observations": 2550,
+          "inat_hidden": 5
+        }
+      }
+    },
+    "description": "A spectacular, cat-sized squirrel of tall forest in the Western Ghats and central India. The coat is a mix of deep maroon, black, tan and cream, varying from place to place, with a pale belly and a huge, bushy tail that hangs down from the branch. Seldom comes to the ground. The call is a loud, rattling chatter. Body about 36cm, tail about 45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_giant_squirrel"
+  },
+  {
+    "id": "jungle-palm-squirrel",
+    "category": "mammals",
+    "common_name": "Jungle Palm Squirrel",
+    "scientific_name": "Funambulus tristriatus",
+    "gbif": {
+      "taxon_key": 2437245,
+      "match_type": "EXACT",
+      "matched_name": "Funambulus tristriatus (Waterhouse, 1837)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Davidvraju",
+        "source": "https://commons.wikimedia.org/wiki/File:Jungle_satriped_palm_squirrel.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/jungle-palm-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/jungle-palm-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/jungle-palm-squirrel/map-india.webp",
+          "occurrence_count": 1196,
+          "inat_observations": 1145,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A striped squirrel of the Western Ghats, in forest edge, plantations and gardens. It looks like the Three-striped Palm Squirrel but is darker, with three narrower pale stripes on a blackish-brown back and a reddish tinge on the head and sides. Prefers wetter places with more trees. Has a sharp, chirping call.",
+    "description_source": "https://en.wikipedia.org/wiki/Jungle_palm_squirrel"
+  },
+  {
+    "id": "indian-hare",
+    "category": "mammals",
+    "common_name": "Indian Hare",
+    "scientific_name": "Lepus nigricollis",
+    "gbif": {
+      "taxon_key": 2436825,
+      "match_type": "EXACT",
+      "matched_name": "Lepus nigricollis F.Cuvier, 1823",
+      "rank": "SPECIES",
+      "family": "Leporidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5 in",
+        "creator": "N.A.Nazeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_hare_by_N_A_Nazeer.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-hare/primary.webp"
+      },
+      "spoor": {
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "creator": "P Jeganathan",
+        "source": "https://www.gbif.org/occurrence/2549981569",
+        "publisher": "iNaturalist",
+        "file": "images/indian-hare/spoor.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Farhan Ahmed",
+        "source": "https://www.gbif.org/occurrence/6179494394",
+        "publisher": "iNaturalist",
+        "file": "images/indian-hare/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/indian-hare/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/indian-hare/map-india.webp",
+          "occurrence_count": 903,
+          "inat_observations": 849,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A long-eared hare of fields, scrub and grassland, often caught in car headlights at night. Mixed brown and black above with a rusty tinge on the legs and breast and a white belly. In the south the back of the neck is black, hence its other name, black-naped hare. Sits tight in a hollow in the grass by day and bolts at the last moment. Body 33-53cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_hare"
+  },
+  {
+    "id": "indian-crested-porcupine",
+    "category": "mammals",
+    "common_name": "Indian Crested Porcupine",
+    "scientific_name": "Hystrix indica",
+    "gbif": {
+      "taxon_key": 5219884,
+      "match_type": "EXACT",
+      "matched_name": "Hystrix indica Kerr, 1792",
+      "rank": "SPECIES",
+      "family": "Hystricidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Rufus46",
+        "source": "https://commons.wikimedia.org/wiki/File:Weissschwanzstachelschwein_Hystrix_indica_Tierpark_Hellabrunn-12_(cropped).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-crested-porcupine/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Sujay G",
+        "source": "https://www.gbif.org/occurrence/6133233893",
+        "publisher": "iNaturalist",
+        "file": "images/indian-crested-porcupine/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/indian-crested-porcupine/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/indian-crested-porcupine/map-india.webp",
+          "occurrence_count": 939,
+          "inat_observations": 815,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large rodent covered in long, black and white quills, with a crest of bristles on the head and neck. Active only at night, when it walks slowly and rattles its tail quills if disturbed. It does not shoot quills, but may run backwards into an enemy. Dropped quills on a path are often the only sign of it. Body 70-90cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_crested_porcupine"
+  },
+  {
+    "id": "irrawaddy-squirrel",
+    "category": "mammals",
+    "common_name": "Irrawaddy Squirrel",
+    "scientific_name": "Callosciurus pygerythrus",
+    "gbif": {
+      "taxon_key": 2437402,
+      "match_type": "EXACT",
+      "matched_name": "Callosciurus pygerythrus (I.Geoffroy Saint-Hilaire, 1833)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoary-bellied_Himalayan_squirrel_(Callosciurus_pygerythrus)_Nagarjun.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/irrawaddy-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/irrawaddy-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/irrawaddy-squirrel/map-india.webp",
+          "occurrence_count": 374,
+          "inat_observations": 485,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized, plain squirrel of gardens, plantations and forest in the north-east. Grizzled olive-brown without stripes, with a paler, greyish to orange-buff belly and often a black tip to the tail and a pale patch on the hip. Pallas' Squirrel usually has a redder belly. Body and tail each about 20cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Irrawaddy_squirrel"
+  },
+  {
+    "id": "black-giant-squirrel",
+    "category": "mammals",
+    "common_name": "Black Giant Squirrel",
+    "scientific_name": "Ratufa bicolor",
+    "gbif": {
+      "taxon_key": 2437566,
+      "match_type": "EXACT",
+      "matched_name": "Ratufa bicolor (Sparrman, 1778)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "source": "https://commons.wikimedia.org/wiki/File:Ratufa_bicolor_6237.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/black-giant-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/black-giant-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/black-giant-squirrel/map-india.webp",
+          "occurrence_count": 285,
+          "inat_observations": 370,
+          "inat_hidden": 370,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A very large squirrel of the north-eastern and eastern Himalayan forests. Blackish above, including the long tail, and buff to orange-yellow on the underparts and cheeks, with small ear tufts. Travels high in the canopy, making leaps of several metres, and calls with a loud, harsh rattle. Body 34-37cm, tail 41-42cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Black_giant_squirrel"
+  },
+  {
+    "id": "himalayan-marmot",
+    "category": "mammals",
+    "common_name": "Himalayan Marmot",
+    "scientific_name": "Marmota himalayana",
+    "gbif": {
+      "taxon_key": 2437371,
+      "match_type": "EXACT",
+      "matched_name": "Marmota himalayana (Hodgson, 1841)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Christopher Fynn",
+        "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Marmot_at_Tshophu_Lake_Bhutan_091007_b.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-marmot/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-marmot/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/himalayan-marmot/map-india.webp",
+          "occurrence_count": 290,
+          "inat_observations": 232,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A fat, cat-sized rodent of high meadows in Ladakh, Spiti and Sikkim. Rufous grey with yellowish legs and belly, a dark bridge of the nose and a short, dark-tipped tail. Colonies live in deep burrows; one animal sits upright on guard and gives a shrill whistle. Asleep underground all winter. Weighs 4-9kg.",
+    "description_source": "https://en.wikipedia.org/wiki/Himalayan_marmot"
+  },
+  {
+    "id": "house-mouse",
+    "category": "mammals",
+    "common_name": "House Mouse",
+    "scientific_name": "Mus musculus",
+    "gbif": {
+      "taxon_key": 7429082,
+      "match_type": "EXACT",
+      "matched_name": "Mus musculus Linnaeus, 1758",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Unknown authorUnknown author (original) / Ilmari Karonen (editing)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/house-mouse/primary.webp"
+      },
+      "thumb": {
+        "file": "images/house-mouse/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/house-mouse/map-india.webp",
+          "occurrence_count": 306,
+          "inat_observations": 226,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The small, grey-brown mouse of houses, stores and fields. The tail is about as long as the body, thin and nearly hairless, the ears are large and the belly is only slightly paler than the back. Much smaller than any rat. Active mostly at night; tiny droppings and gnawed food are the usual signs. Body 7.5-10cm.",
+    "description_source": "https://en.wikipedia.org/wiki/House_mouse"
+  },
+  {
+    "id": "himalayan-striped-squirrel",
+    "category": "mammals",
+    "common_name": "Himalayan Striped Squirrel",
+    "scientific_name": "Tamiops mcclellandii",
+    "gbif": {
+      "taxon_key": 7261516,
+      "match_type": "EXACT",
+      "matched_name": "Tamiops mcclellandii (Horsfield, 1840)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Striped_Squirrel_Khangchendzonga_Biosphere_Reserve_West_Sikkim_India_25.10.2015.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-striped-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-striped-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/himalayan-striped-squirrel/map-india.webp",
+          "occurrence_count": 200,
+          "inat_observations": 204,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A tiny, striped squirrel that runs up and down tree trunks in the forests of the eastern Himalaya and north-east. The back has black and pale stripes, and the pale outer stripe continues onto the cheek. The ears have small white tufts. No other Indian squirrel of that size lives there. Often in mixed groups with birds. Body about 11-12cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Himalayan_striped_squirrel"
+  },
+  {
+    "id": "pallas-squirrel",
+    "category": "mammals",
+    "common_name": "Pallas' Squirrel",
+    "scientific_name": "Callosciurus erythraeus",
+    "gbif": {
+      "taxon_key": 2437394,
+      "match_type": "EXACT",
+      "matched_name": "Callosciurus erythraeus (Pallas, 1779)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Charles J. Sharp",
+        "source": "https://commons.wikimedia.org/wiki/File:Pallas%27s_squirrel_(Callosciurus_erythraeus_thaiwanensis)_Qianshan.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/pallas-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/pallas-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/pallas-squirrel/map-india.webp",
+          "occurrence_count": 166,
+          "inat_observations": 203,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized squirrel of north-eastern forest and gardens. Olive-brown and finely grizzled above, with a deep red to orange-brown belly and usually some black on the tail. The Irrawaddy Squirrel is similar but has a much paler belly. Gives a series of harsh barks when alarmed. Body 16-28cm, tail 11-26cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Pallas's_squirrel"
+  },
+  {
+    "id": "brown-rat",
+    "category": "mammals",
+    "common_name": "Brown Rat",
+    "scientific_name": "Rattus norvegicus",
+    "gbif": {
+      "taxon_key": 2439261,
+      "match_type": "EXACT",
+      "matched_name": "Rattus norvegicus (Berkenhout, 1769)",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Dunpharlain",
+        "source": "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/brown-rat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/brown-rat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/brown-rat/map-india.webp",
+          "occurrence_count": 59,
+          "inat_observations": 196,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The big, heavy rat of city drains, harbours and markets. Brown or dark grey with a blunt nose, small ears and a thick tail that is shorter than the head and body. The Black Rat is slimmer, with larger ears and a tail longer than its body, and climbs better. Digs burrows and swims well. Body 15-28cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Brown_rat"
+  },
+  {
+    "id": "greater-bandicoot-rat",
+    "category": "mammals",
+    "common_name": "Greater Bandicoot-rat",
+    "scientific_name": "Bandicota indica",
+    "gbif": {
+      "taxon_key": 2437729,
+      "match_type": "EXACT",
+      "matched_name": "Bandicota indica (Bechstein, 1800)",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "sunnyjosef",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandicota_indica.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/greater-bandicoot-rat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/greater-bandicoot-rat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/greater-bandicoot-rat/map-india.webp",
+          "occurrence_count": 183,
+          "inat_observations": 194,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A very large rat, the size of a small cat, often seen at night along drains and in rubbish heaps. Dark grey-brown with long black hairs along the back and a thick, dark, scaly tail. When cornered it raises the hair on its back and grunts like a pig. Its burrows leave large heaps of soil.",
+    "description_source": "https://en.wikipedia.org/wiki/Greater_bandicoot_rat"
+  },
+  {
+    "id": "orange-bellied-himalayan-squirrel",
+    "category": "mammals",
+    "common_name": "Orange-bellied Himalayan Squirrel",
+    "scientific_name": "Dremomys lokriah",
+    "gbif": {
+      "taxon_key": 2437275,
+      "match_type": "EXACT",
+      "matched_name": "Dremomys lokriah (Hodgson, 1836)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Dibyendu Ash",
+        "source": "https://commons.wikimedia.org/wiki/File:Orange-bellied_Himalayan_Squirrel_Khangchendzonga_Biosphere_Reserve_West_Sikkim_India_25.10.2015.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/orange-bellied-himalayan-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/orange-bellied-himalayan-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/orange-bellied-himalayan-squirrel/map-india.webp",
+          "occurrence_count": 153,
+          "inat_observations": 194,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A forest squirrel of the eastern Himalaya, usually between 1,500m and 3,000m. Dark olive-brown above without stripes, with an orange belly, a small pale spot behind the ear and a bushy tail. The long, pointed nose is another clue. Feeds low down and on the ground, but escapes up a trunk. Body about 17-20cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Orange-bellied_Himalayan_squirrel"
+  },
+  {
+    "id": "himalayan-pika",
+    "category": "mammals",
+    "common_name": "Himalayan Pika",
+    "scientific_name": "Ochotona roylii",
+    "gbif": {
+      "taxon_key": 2436952,
+      "match_type": "EXACT",
+      "matched_name": "Ochotona roylii (Ogilby, 1839)",
+      "rank": "SPECIES",
+      "family": "Ochotonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Nikeet123",
+        "source": "https://commons.wikimedia.org/wiki/File:Royle%27s_Pika_in_it%27s_home.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/himalayan-pika/primary.webp"
+      },
+      "thumb": {
+        "file": "images/himalayan-pika/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/himalayan-pika/map-india.webp",
+          "occurrence_count": 100,
+          "inat_observations": 178,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A small, tailless relative of the hares that looks like a round-eared hamster. Rufous grey with a chestnut head and shoulders in summer. Lives among boulders and in stone walls above the tree line and often sits in the open near mountain huts, for example around Tungnath. Darts into a crack when alarmed. 17-22cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Royle's_pika"
+  },
+  {
+    "id": "sri-lankan-giant-squirrel",
+    "category": "mammals",
+    "common_name": "Sri Lankan Giant Squirrel",
+    "scientific_name": "Ratufa macroura",
+    "gbif": {
+      "taxon_key": 2437563,
+      "match_type": "EXACT",
+      "matched_name": "Ratufa macroura (Pennant, 1769)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.0",
+        "creator": "Steve Garvie from Dunfermline, Fife, Scotland",
+        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Giant_Squirrel_(Ratufa_macroura).jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/sri-lankan-giant-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/sri-lankan-giant-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/sri-lankan-giant-squirrel/map-india.webp",
+          "occurrence_count": 123,
+          "inat_observations": 150,
+          "inat_hidden": 150,
+          "approximate": true
+        }
+      }
+    },
+    "description": "The smallest of India's giant squirrels, found in only a few places in Tamil Nadu and Kerala, such as Srivilliputhur and Chinnar. Grey-brown above, sprinkled with white so that it looks frosted, with a creamy belly, a dark crown and a long, grizzled grey tail. Lives in tall trees along rivers. Body 25-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Grizzled_giant_squirrel"
+  },
+  {
+    "id": "common-giant-flying-squirrel",
+    "category": "mammals",
+    "common_name": "Common Giant Flying Squirrel",
+    "scientific_name": "Petaurista philippensis",
+    "gbif": {
+      "taxon_key": 5219697,
+      "match_type": "EXACT",
+      "matched_name": "Petaurista philippensis (Elliot, 1839)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Unknown",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_giant_flying_squirrel.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/common-giant-flying-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/common-giant-flying-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/common-giant-flying-squirrel/map-india.webp",
+          "occurrence_count": 130,
+          "inat_observations": 146,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A huge, dark squirrel that glides from tree to tree at night with the skin stretched between its legs. Black to grey-brown and grizzled above, pale below, with a long, dark, bushy tail. Look for shining eyes high in old trees after dusk, and listen for a loud, wailing cry. By day it sleeps in a tree hole. Body about 43cm, tail 50-52cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_giant_flying_squirrel"
+  },
+  {
+    "id": "indian-desert-jird",
+    "category": "mammals",
+    "common_name": "Indian Desert Jird",
+    "scientific_name": "Meriones hurrianae",
+    "gbif": {
+      "taxon_key": 5219718,
+      "match_type": "EXACT",
+      "matched_name": "Meriones hurrianae Jordon, 1867",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Tisha Mukherjee",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_desert_jird_in_Desert_National_Park_November_2026_by_Tisha_Mukherjee_02.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-desert-jird/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-desert-jird/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/indian-desert-jird/map-india.webp",
+          "occurrence_count": 85,
+          "inat_observations": 140,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A sand-coloured rodent of the Thar Desert and Kutch that is active by day. Grey-brown above with a yellowish-grey belly, short ears, long black claws and a hairy tail with a dark tip. Colonies dig many holes in sandy ground, and the animals sit upright at the entrance like small sentries. Body 12-14cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_desert_jird"
+  },
+  {
+    "id": "indian-gerbil",
+    "category": "mammals",
+    "common_name": "Indian Gerbil",
+    "scientific_name": "Tatera indica",
+    "gbif": {
+      "taxon_key": 2438134,
+      "match_type": "EXACT",
+      "matched_name": "Tatera indica (Hardwicke, 1807)",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Thomas Hardwicke",
+        "source": "https://commons.wikimedia.org/wiki/File:Tatera_indica_Hardwicke.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/indian-gerbil/primary.webp"
+      },
+      "thumb": {
+        "file": "images/indian-gerbil/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/indian-gerbil/map-india.webp",
+          "occurrence_count": 77,
+          "inat_observations": 110,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A long-legged rodent of dry fields and scrub that bounds away in long leaps in the headlights. Light brown above and pure white below, with large dark eyes and a long tail that is dark above and below with pale sides, ending in a black tuft. Lives in burrows and comes out only at night. Body 17-20cm, tail 20-21cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Indian_gerbil"
+  },
+  {
+    "id": "nilgiri-palm-squirrel",
+    "category": "mammals",
+    "common_name": "Nilgiri Palm Squirrel",
+    "scientific_name": "Funambulus sublineatus",
+    "gbif": {
+      "taxon_key": 2437247,
+      "match_type": "EXACT",
+      "matched_name": "Funambulus sublineatus (Waterhouse, 1838)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 2.5 in",
+        "creator": "Dusky_striped_squirrel_(2)_by_N_A_Nazeer.tif: N A Nazeer",
+        "source": "https://commons.wikimedia.org/wiki/File:Dusky_striped_squirrel_by_N_A_Nazeer.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/nilgiri-palm-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/nilgiri-palm-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/nilgiri-palm-squirrel/map-india.webp",
+          "occurrence_count": 231,
+          "inat_observations": 101,
+          "inat_hidden": 101,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A very small, dark squirrel of dense, wet forest in the southern Western Ghats, including the Nilgiris. It is olive-brown with three faint pale stripes that are short and easily missed. Much duller and smaller than the other striped squirrels. Keeps low in undergrowth and reeds and is shy. Body about 10-12cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Nilgiri_striped_squirrel"
+  },
+  {
+    "id": "woolly-hare",
+    "category": "mammals",
+    "common_name": "Woolly Hare",
+    "scientific_name": "Lepus oiostolus",
+    "gbif": {
+      "taxon_key": 2436727,
+      "match_type": "EXACT",
+      "matched_name": "Lepus oiostolus Hodgson, 1840",
+      "rank": "SPECIES",
+      "family": "Leporidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC0",
+        "creator": "Simon Tonge",
+        "source": "https://commons.wikimedia.org/wiki/File:Lepus_oiostolus_576528603.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/woolly-hare/primary.webp"
+      },
+      "thumb": {
+        "file": "images/woolly-hare/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/woolly-hare/map-india.webp",
+          "occurrence_count": 69,
+          "inat_observations": 93,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A large, thick-furred hare of the open, high plains of Ladakh and northern Sikkim. Yellowish grey-brown with long, dark-tipped ears, pale rings around the eyes and a large grey patch on the rump. The tail is white. Sits in the shelter of a rock or bush by day. The only hare at these altitudes. Body 40-58cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Woolly_hare"
+  },
+  {
+    "id": "madras-treeshrew",
+    "category": "mammals",
+    "common_name": "Madras Treeshrew",
+    "scientific_name": "Anathana ellioti",
+    "gbif": {
+      "taxon_key": 2436266,
+      "match_type": "EXACT",
+      "matched_name": "Anathana ellioti (Waterhouse, 1850)",
+      "rank": "SPECIES",
+      "family": "Tupaiidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "David V. Raju",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Madras_treeshrew_(Anathana_ellioti)_by_Davidraju_img7.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/madras-treeshrew/primary.webp"
+      },
+      "thumb": {
+        "file": "images/madras-treeshrew/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/madras-treeshrew/map-india.webp",
+          "occurrence_count": 54,
+          "inat_observations": 73,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "An animal that looks like a squirrel with a long, pointed nose and small round ears, but is not related to squirrels. Reddish brown and finely speckled, with a pale stripe on the shoulder and a bushy tail as long as the body. Searches the ground and rocks of dry, hilly forest for insects by day. Body 16-18.5cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Madras_treeshrew"
+  },
+  {
+    "id": "ladakh-pika",
+    "category": "mammals",
+    "common_name": "Ladakh Pika",
+    "scientific_name": "Ochotona ladacensis",
+    "gbif": {
+      "taxon_key": 2437012,
+      "match_type": "EXACT",
+      "matched_name": "Ochotona ladacensis (G\u00fcnther, 1875)",
+      "rank": "SPECIES",
+      "family": "Ochotonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 3.0",
+        "creator": "Original uploaded by Russellcollins (Transfered by veryhuman)",
+        "source": "https://commons.wikimedia.org/wiki/File:Ladakh_Pika_2007.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ladakh-pika/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ladakh-pika/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/ladakh-pika/map-india.webp",
+          "occurrence_count": 46,
+          "inat_observations": 62,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A pika of high, open valleys in Ladakh. Sandy grey-brown with a pale belly and rusty backs to the ears. Unlike the Large-eared Pika it does not live among boulders but in burrows in meadows and flat ground, and sits outside the entrance in the sun. Runs in a flash when an eagle or fox appears. 18-23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Ladak_pika"
+  },
+  {
+    "id": "large-eared-pika",
+    "category": "mammals",
+    "common_name": "Large-eared Pika",
+    "scientific_name": "Ochotona macrotis",
+    "gbif": {
+      "taxon_key": 2436971,
+      "match_type": "EXACT",
+      "matched_name": "Ochotona macrotis (G\u00fcnther, 1875)",
+      "rank": "SPECIES",
+      "family": "Ochotonidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 2.0",
+        "creator": "Karunakar Rayker",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Pika.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/large-eared-pika/primary.webp"
+      },
+      "thumb": {
+        "file": "images/large-eared-pika/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/large-eared-pika/map-india.webp",
+          "occurrence_count": 44,
+          "inat_observations": 54,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A pika of rocky slopes high in Ladakh and the western Himalaya, up to more than 5,000m. Pale brownish grey with a reddish tinge on the forehead and cheeks, very long whiskers and broad, rounded ears with a white patch of fur behind them. Royle's Pika, which lives a little lower, is darker and more chestnut. 15-23cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Large-eared_pika"
+  },
+  {
+    "id": "oriental-house-rat",
+    "category": "mammals",
+    "common_name": "Oriental House Rat",
+    "scientific_name": "Rattus tanezumi",
+    "gbif": {
+      "taxon_key": 2439262,
+      "match_type": "EXACT",
+      "matched_name": "Rattus tanezumi (Temminck, 1845)",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {
+      "primary": {
+        "license": "Public domain",
+        "creator": "Unknown",
+        "source": "https://commons.wikimedia.org/wiki/File:Rattus_tanezumi_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam.png",
+        "publisher": "Wikimedia Commons",
+        "file": "images/oriental-house-rat/primary.webp"
+      },
+      "thumb": {
+        "file": "images/oriental-house-rat/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/oriental-house-rat/map-india.webp",
+          "occurrence_count": 65,
+          "inat_observations": 54,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A medium-sized rat of houses, fields and forest edge, mainly in the north-east and the islands. Olive-brown above and paler below, with large ears and a dark, nearly bare tail at least as long as the head and body. It looks so much like the Black Rat that the two can rarely be told apart by eye. Body 11-22cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Tanezumi_rat"
+  },
+  {
+    "id": "long-tailed-marmot",
+    "category": "mammals",
+    "common_name": "Long-tailed Marmot",
+    "scientific_name": "Marmota caudata",
+    "gbif": {
+      "taxon_key": 2437366,
+      "match_type": "EXACT",
+      "matched_name": "Marmota caudata (Geoffroy, 1844)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Mvshreeram",
+        "source": "https://commons.wikimedia.org/wiki/File:Long-tailed_Marmot_-_Shreeram_M_V_-_Suru_Valley.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/long-tailed-marmot/primary.webp"
+      },
+      "thumb": {
+        "file": "images/long-tailed-marmot/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/long-tailed-marmot/map-india.webp",
+          "occurrence_count": 37,
+          "inat_observations": 42,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A big marmot of alpine meadows in Kashmir and western Ladakh, easily seen in the Suru valley. Golden to orange-brown with a black area on the back and a long, bushy tail, longer than that of the Himalayan Marmot. Sits upright beside its burrow and whistles loudly at danger. Sleeps through the winter. Body 37-80cm, tail 16-28cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Long-tailed_marmot"
+  },
+  {
+    "id": "red-giant-flying-squirrel",
+    "category": "mammals",
+    "common_name": "Red Giant Flying Squirrel",
+    "scientific_name": "Petaurista petaurista",
+    "gbif": {
+      "taxon_key": 5219691,
+      "match_type": "EXACT",
+      "matched_name": "Petaurista petaurista (Pallas, 1766)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Prashanthns",
+        "source": "https://commons.wikimedia.org/wiki/File:Petaurista_petaurista.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/red-giant-flying-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/red-giant-flying-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/red-giant-flying-squirrel/map-india.webp",
+          "occurrence_count": 40,
+          "inat_observations": 265,
+          "inat_hidden": 29
+        }
+      }
+    },
+    "description": "A very large gliding squirrel of Himalayan and north-eastern forest. Rich reddish brown above and orange-buff below, with a long, round tail that ends in black. Leaves its tree hole at dusk, climbs to the top of a tree and glides, often more than 75m, to the next. The Common Giant Flying Squirrel is darker and greyer. Body 29-55cm, tail 34-63cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_giant_flying_squirrel"
+  },
+  {
+    "id": "white-bellied-giant-flying-squirrel",
+    "category": "mammals",
+    "common_name": "White-bellied Giant Flying Squirrel",
+    "scientific_name": "Petaurista albiventer",
+    "gbif": {
+      "taxon_key": 12055235,
+      "match_type": "EXACT",
+      "matched_name": "Petaurista albiventer (Gray, 1834)",
+      "rank": "SPECIES",
+      "family": "Sciuridae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Prashanthns",
+        "source": "https://commons.wikimedia.org/wiki/File:Petaurista_petaurista.JPG",
+        "publisher": "Wikimedia Commons",
+        "file": "images/white-bellied-giant-flying-squirrel/primary.webp"
+      },
+      "thumb": {
+        "file": "images/white-bellied-giant-flying-squirrel/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/white-bellied-giant-flying-squirrel/map-india.webp",
+          "occurrence_count": 15,
+          "inat_observations": 29,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "The giant flying squirrel of the western Himalaya, from Kashmir to Uttarakhand. Reddish to chestnut brown above, sprinkled with white hairs, and white below, with a long, brown, dark-tipped tail. Active only at night, when its eyes shine in torchlight high in oaks and conifers. Glides long distances with its skin stretched between the legs. Body about 35-45cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Red_giant_flying_squirrel"
+  },
+  {
+    "id": "malabar-spiny-dormouse",
+    "category": "mammals",
+    "common_name": "Malabar Spiny Dormouse",
+    "scientific_name": "Platacanthomys lasiurus",
+    "gbif": {
+      "taxon_key": 2438590,
+      "match_type": "EXACT",
+      "matched_name": "Platacanthomys lasiurus Blyth, 1859",
+      "rank": "SPECIES",
+      "family": "Platacanthomyidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 3.0",
+        "creator": "Kalyanvarma",
+        "source": "https://commons.wikimedia.org/wiki/File:Malabar_spiny_dormouse.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/malabar-spiny-dormouse/primary.webp"
+      },
+      "thumb": {
+        "file": "images/malabar-spiny-dormouse/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/malabar-spiny-dormouse/map-india.webp",
+          "occurrence_count": 20,
+          "inat_observations": 11,
+          "inat_hidden": 11,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A small, tree-living rodent of dense forest in the Western Ghats. The brown fur of the back is mixed with flat spines, and the tail is bushy towards the tip, like a bottle brush, often ending in white. Large, thin ears and long whiskers. Active at night; it feeds on fruit and nuts and is known to visit wild pepper. Body about 13cm.",
+    "description_source": "https://en.wikipedia.org/wiki/Malabar_spiny_dormouse"
+  },
+  {
+    "id": "hispid-hare",
+    "category": "mammals",
+    "common_name": "Hispid Hare",
+    "scientific_name": "Caprolagus hispidus",
+    "gbif": {
+      "taxon_key": 2436938,
+      "match_type": "EXACT",
+      "matched_name": "Caprolagus hispidus (Pearson, 1839)",
+      "rank": "SPECIES",
+      "family": "Leporidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY 4.0",
+        "creator": "Bed Bahadur Khadka",
+        "source": "https://commons.wikimedia.org/wiki/File:Caprolagus_hispidus_Chitwan_Rediscovery_2017.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/hispid-hare/primary.webp"
+      },
+      "droppings": {
+        "license": "CC BY-NC 4.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": "Samarth Jain",
+        "source": "https://www.gbif.org/occurrence/6185547853",
+        "publisher": "iNaturalist",
+        "file": "images/hispid-hare/droppings.webp"
+      },
+      "thumb": {
+        "file": "images/hispid-hare/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/hispid-hare/map-india.webp",
+          "occurrence_count": 3,
+          "inat_observations": 3,
+          "inat_hidden": 3,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A rare hare of tall grassland in the foothills, in India mainly in Assam and Uttar Pradesh. Its coat is dark brown and bristly, the ears are short and broad, and the hind legs are hardly longer than the front ones. The common Indian Hare has much longer ears and a white tail underside. Hides in grass and is seldom seen. Weighs about 2.5kg.",
+    "description_source": "https://en.wikipedia.org/wiki/Hispid_hare"
+  },
+  {
+    "id": "kondana-soft-furred-rat",
+    "category": "mammals",
+    "common_name": "Kondana Soft-furred Rat",
+    "scientific_name": "Millardia kondana",
+    "gbif": {
+      "taxon_key": 5219779,
+      "match_type": "EXACT",
+      "matched_name": "Millardia kondana Mishra & Dhanda, 1975",
+      "rank": "SPECIES",
+      "family": "Muridae"
+    },
+    "images": {},
+    "flags": [
+      "no licensed photo found (Wikipedia or GBIF)",
+      "no records for the india map"
+    ],
+    "regions": {
+      "india": {
+        "subcategory": "Rodents & small mammals",
+        "map": {
+          "file": "images/kondana-soft-furred-rat/map-india.webp",
+          "occurrence_count": 0,
+          "inat_observations": 0,
+          "inat_hidden": 0
+        }
+      }
+    },
+    "description": "A soft-furred rat known only from the Sinhagad plateau near Pune in Maharashtra. It is brown above and pale below, with a tail about as long as its body. It lives in burrows under grass and scrub and comes out only at night, so seeing one takes luck. Endangered.",
+    "description_source": "https://en.wikipedia.org/wiki/Kondana_rat"
+  },
+  {
+    "id": "ganges-river-dolphin",
+    "category": "mammals",
+    "common_name": "Ganges River Dolphin",
+    "scientific_name": "Platanista gangetica",
+    "gbif": {
+      "taxon_key": 2440764,
+      "match_type": "EXACT",
+      "matched_name": "Platanista gangetica (Lebeck, 1801)",
+      "rank": "SPECIES",
+      "family": "Platanistidae"
+    },
+    "images": {
+      "primary": {
+        "license": "CC BY-SA 4.0",
+        "creator": "Kukil Gogoi",
+        "source": "https://commons.wikimedia.org/wiki/File:Ganges_River_Dolphin_cropped.jpg",
+        "publisher": "Wikimedia Commons",
+        "file": "images/ganges-river-dolphin/primary.webp"
+      },
+      "thumb": {
+        "file": "images/ganges-river-dolphin/thumb.webp"
+      }
+    },
+    "flags": [],
+    "regions": {
+      "india": {
+        "subcategory": "Dolphins & dugong",
+        "map": {
+          "file": "images/ganges-river-dolphin/map-india.webp",
+          "occurrence_count": 295,
+          "inat_observations": 154,
+          "inat_hidden": 154,
+          "approximate": true
+        }
+      }
+    },
+    "description": "A river dolphin of the Ganges and Brahmaputra. It has a very long, thin snout, a round forehead, tiny eyes and only a low ridge instead of a dorsal fin. Grey to brownish. Nearly blind, it finds its way by sound. It comes up for just a second, so watch one stretch of water; Vikramshila in Bihar is a good place. 2-2.6m.",
+    "description_source": "https://en.wikipedia.org/wiki/Ganges_river_dolphin"
   }
 ]
