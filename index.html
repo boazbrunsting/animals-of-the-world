@@ -136,6 +136,27 @@
   .pick-map{height:280px; border-radius:12px; overflow:hidden; background:var(--card2)}
   .manual-row{display:flex; gap:10px}
   .manual-row > div{flex:1}
+  .seg{display:flex; gap:4px; padding:4px; margin-bottom:16px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .seg button{flex:1; background:none; border:none; border-radius:10px; color:var(--muted); font-size:13px; font-weight:600; font-family:inherit; padding:11px 4px; cursor:pointer; white-space:nowrap}
+  .seg button[aria-pressed=true]{background:var(--accent); color:#0c1a08}
+  .fold summary{display:flex; align-items:center; gap:10px; cursor:pointer; list-style:none; padding:13px 14px; margin-bottom:10px; font-weight:600}
+  .fold summary::-webkit-details-marker{display:none}
+  .fold summary .count{margin-left:auto; font-size:12px; font-weight:400; color:var(--muted)}
+  .fold summary::after{content:'›'; color:var(--muted); font-size:18px; line-height:1; transition:transform .15s}
+  .fold[open]>summary::after{transform:rotate(90deg)}
+  .fold.cat-fold>summary{padding:10px 2px; margin-bottom:6px; font-size:17px; font-weight:700}
+  .fold.sub-fold>summary{background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .fold.sub-fold>.fold-body{padding-left:12px}
+  /* isolation keeps Leaflet's high z-indexes from covering the header and nav */
+  .dex-map{height:min(50vh,520px); min-height:300px; border-radius:14px; border:1px solid var(--line); overflow:hidden; isolation:isolate; margin-bottom:8px}
+  .dex-map.leaflet-container{background:#0d2027; font-family:inherit}
+  .dex-map .leaflet-bar a{background:var(--card2); color:var(--ink); border-color:var(--line)}
+  .dex-map .leaflet-bar a.leaflet-disabled{color:var(--muted); opacity:.6}
+  .map-label{white-space:nowrap; pointer-events:none; text-shadow:0 0 3px #0f1a12,0 0 3px #0f1a12}
+  .map-label span{position:absolute; transform:translate(-50%,-50%); font-size:11px; color:#c4d1be}
+  .map-label.country span{font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#93a88d}
+  .map-label.town span{transform:translate(5px,-50%)}
+  .map-label.town::before{content:''; position:absolute; width:4px; height:4px; margin:-2px; border-radius:50%; background:#93a88d}
   .photo-preview{width:100%; border-radius:12px; margin-bottom:10px; display:block}
 </style>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -607,24 +628,161 @@ function deleteEditingSighting(id){
   go('dex');
 }
 
+/* ---------- My Sightings: chronological / by category / map ---------- */
+const DEX_VIEWS=[['time','Chronological'],['category','By Category'],['map','Map View']];
+const DEX_VIEW_KEY='wildlog_dex_view';
+let dexView=localStorage.getItem(DEX_VIEW_KEY);
+if(!DEX_VIEWS.some(v=>v[0]===dexView)) dexView='time';
+function setDexView(v){ dexView=v; localStorage.setItem(DEX_VIEW_KEY,v); render(); }
+
 function renderDex(){
   setNav('dex');
+  if(dexMap){ dexMap.remove(); dexMap=null; }
   const all=loadSightings().sort((a,b)=>b.date-a.date);
-  const seen=[...new Set(all.map(s=>s.speciesId))];
+  const seen=new Set(all.map(s=>s.speciesId));
   let h=`<h2>My sightings</h2>`;
   if(!all.length){
     h+=`<div class="empty">No sightings yet.<br>Head to the Guide or tap <b>Log</b> to record your first one.</div>`;
     app.innerHTML=h; return;
   }
-  h+=`<div style="margin-bottom:14px"><span class="pill">${seen.length} species</span><span class="pill">${all.length} sightings</span></div>`;
-  h+='<h2>Species seen</h2>';
-  for(const id of seen){
-    const s=speciesById[id]; const list=sightingsFor(id); const last=new Date(list[0].date);
-    h+=speciesRow(s, 'Last seen '+last.toLocaleDateString(), list.length);
-  }
-  h+='<h2>Recent log</h2>';
-  for(const g of all.slice(0,20)) h+=sightingCard(g,true);
+  h+=`<div style="margin-bottom:14px"><span class="pill">${seen.size} species</span><span class="pill">${all.length} sighting${all.length===1?'':'s'}</span></div>`;
+  h+='<div class="seg">'+DEX_VIEWS.map(([id,label])=>
+    `<button type="button" aria-pressed="${id===dexView}" onclick="setDexView('${id}')">${label}</button>`).join('')+'</div>';
+  if(dexView==='category') h+=dexCategoryHtml(all);
+  else if(dexView==='map') h+=dexMapHtml(all);
+  else h+=all.map(g=>sightingCard(g,true)).join('');
   app.innerHTML=h;
+  if(dexView==='map') initDexMap(all);
+}
+
+// Which sections the user has opened or closed, kept while the app is open so
+// that coming back from a species page doesn't fold everything up again.
+const dexFolds={};
+function fold(key, cls, title, count, body, openByDefault){
+  const open = key in dexFolds ? dexFolds[key] : openByDefault;
+  return `<details class="fold ${cls}" ${open?'open':''} data-key="${escapeHtml(key)}" ontoggle="dexFolds[this.dataset.key]=this.open">
+    <summary>${escapeHtml(title)}<span class="count">${count}</span></summary>
+    <div class="fold-body">${body}</div>
+  </details>`;
+}
+function dexCategoryHtml(all){
+  const bySpecies=new Map(); // newest first, because "all" is
+  for(const g of all){
+    if(!bySpecies.has(g.speciesId)) bySpecies.set(g.speciesId,[]);
+    bySpecies.get(g.speciesId).push(g);
+  }
+  const seen=[...bySpecies.keys()].map(id=>speciesById[id]).filter(Boolean)
+    .sort((a,b)=>a.name.localeCompare(b.name));
+  let h='';
+  for(const c of CATEGORIES){
+    const inCat=seen.filter(s=>s.cat===c.id);
+    if(!inCat.length) continue;
+    const order=SUBCATEGORIES[c.id]||[];
+    const subs=[...new Set([...order, ...inCat.map(s=>s.subcat)])];
+    let body='';
+    for(const sub of subs){
+      const list=inCat.filter(s=>s.subcat===sub);
+      if(!list.length) continue;
+      const rows=list.map(s=>{
+        const mine=bySpecies.get(s.id);
+        return speciesRow(s, 'Last seen '+new Date(mine[0].date).toLocaleDateString(), mine.length);
+      }).join('');
+      body+=fold(c.id+'/'+sub, 'sub-fold', sub, `${list.length} species`, rows, false);
+    }
+    h+=fold(c.id, 'cat-fold', c.name, `${inCat.length} species`, body, true);
+  }
+  // sightings of a species this version of the guide doesn't have
+  const unknown=all.filter(g=>!speciesById[g.speciesId]);
+  if(unknown.length) h+=fold('unknown', 'cat-fold', 'Not in the guide', unknown.length, unknown.map(g=>sightingCard(g,true)).join(''), true);
+  return h;
+}
+
+// The basemap is our own small vector file (scripts/build_basemap.py), not
+// online map tiles, so this view works with no signal.
+let dexMap=null, dexMapCamera=null, dexMapPicked=[], basemapPromise=null;
+const DEX_MAP_START=[[-35.2,11.5],[-8.5,41]];
+function hasLocation(g){ return Number.isFinite(g.lat) && Number.isFinite(g.lng); }
+function loadBasemap(){
+  if(!basemapPromise){
+    basemapPromise=fetch('maps/southern-africa.json').then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
+    basemapPromise.catch(()=>{ basemapPromise=null; }); // try again next time
+  }
+  return basemapPromise;
+}
+function dexMapHtml(all){
+  const missing=all.filter(g=>!hasLocation(g)).length;
+  return `<div id="dex-map" class="dex-map"></div>
+    <small class="note" id="dex-map-note">${missing?`${missing} sighting${missing===1?' has':'s have'} no location, so ${missing===1?'it is':'they are'} not on the map.`:''}</small>
+    <div id="dex-map-picked"></div>`;
+}
+function initDexMap(all){
+  const located=all.filter(hasLocation);
+  const map=dexMap=L.map('dex-map',{zoomSnap:.25, minZoom:3, maxZoom:11, attributionControl:false});
+  if(dexMapCamera) map.setView(dexMapCamera.center, dexMapCamera.zoom, {animate:false});
+  else map.fitBounds(DEX_MAP_START,{animate:false});
+  map.on('moveend', ()=>{ dexMapCamera={center:map.getCenter(), zoom:map.getZoom()}; });
+
+  const dots=new Map();
+  for(const g of located){
+    dots.set(g.id, L.circleMarker([g.lat,g.lng],{radius:6, color:'#0f1a12', weight:1.5, fillColor:'#e0a83c', fillOpacity:.95, interactive:false}).addTo(map));
+  }
+  const showPicked=()=>{
+    const picked=located.filter(g=>dexMapPicked.includes(g.id));
+    for(const [id,dot] of dots){
+      const on=dexMapPicked.includes(id);
+      dot.setStyle({color:on?'#eaf0e6':'#0f1a12', weight:on?3:1.5});
+      if(on) dot.bringToFront();
+    }
+    document.getElementById('dex-map-picked').innerHTML = picked.length
+      ? `<h2>${picked.length} sighting${picked.length===1?'':'s'} here</h2>`+picked.map(g=>sightingCard(g,true)).join('')
+      : located.length ? '<p class="empty" style="padding:20px">Tap a dot to see the sighting.</p>' : '';
+  };
+  // Pick by distance from the tap: easier than hitting a small dot with a
+  // finger, and it returns every sighting where several dots overlap.
+  map.on('click', e=>{
+    dexMapPicked=located.filter(g=>map.latLngToContainerPoint([g.lat,g.lng]).distanceTo(e.containerPoint)<=16).map(g=>g.id);
+    showPicked();
+    // bring the first card above the bottom nav if the map pushed it out of view
+    const hidden=document.getElementById('dex-map-picked').getBoundingClientRect().top+250-window.innerHeight;
+    if(dexMapPicked.length && hidden>0) window.scrollBy({top:hidden, behavior:'smooth'});
+  });
+  showPicked();
+
+  loadBasemap().then(base=>{ if(dexMap===map) drawBasemap(map, base); }).catch(()=>{
+    const note=document.getElementById('dex-map-note');
+    if(dexMap===map && note) note.textContent='The background map could not be loaded. Open the app once with signal to store it. '+note.textContent;
+  });
+}
+function drawBasemap(map, base){
+  map.createPane('basemap').style.zIndex=250; // below the dots
+  const renderer=L.canvas({pane:'basemap', padding:.5});
+  const add=(type, coordinates, style)=>L.geoJSON({type, coordinates},{pane:'basemap', renderer, interactive:false, style}).addTo(map);
+  add('MultiPolygon', base.land, {stroke:false, fillColor:'#263a25', fillOpacity:1});
+  add('MultiLineString', base.rivers, {color:'#2f5561', weight:1});
+  add('MultiPolygon', base.lakes, {stroke:false, fillColor:'#1b3f4b', fillOpacity:1});
+  add('MultiLineString', base.provinces, {color:'#4c6547', weight:1, dashArray:'3 4'});
+  add('MultiLineString', base.borders, {color:'#7f9778', weight:1.3});
+
+  // Names: most important first, skipping any that would overlap another.
+  const labels=L.layerGroup().addTo(map);
+  const drawLabels=()=>{
+    labels.clearLayers();
+    const zoom=map.getZoom(), size=map.getSize(), taken=[];
+    const place=(name,lat,lng,cls)=>{
+      const p=map.latLngToContainerPoint([lat,lng]);
+      if(p.x<0||p.y<0||p.x>size.x||p.y>size.y) return;
+      const w=name.length*(cls==='country'?9:6.5)+8, x=cls==='country'?p.x-w/2:p.x-3;
+      const box=[x,p.y-8,x+w,p.y+8];
+      if(taken.some(b=>box[0]<b[2]&&box[2]>b[0]&&box[1]<b[3]&&box[3]>b[1])) return;
+      taken.push(box);
+      L.marker([lat,lng],{interactive:false, keyboard:false, pane:'basemap', icon:L.divIcon({className:'map-label '+cls, iconSize:[0,0], html:`<span>${escapeHtml(name)}</span>`})}).addTo(labels);
+    };
+    for(const [name,lat,lng] of base.countries) place(name,lat,lng,'country');
+    const level = zoom<4.5 ? 0 : zoom<5.5 ? 1 : zoom<7 ? 2 : 3;
+    for(const [name,lat,lng,rank] of base.towns) if(rank<=level) place(name,lat,lng,'town');
+  };
+  map.on('moveend', drawLabels);
+  drawLabels();
 }
 
 function renderSettings(){
