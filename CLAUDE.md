@@ -89,7 +89,7 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 - Offline-first: everything the field user needs must work with no signal (maps for
   *picking* a location are the one online-only feature).
 - Paths must be **relative** (hosted from a GitHub Pages sub-path), and nothing may
-  depend on the repo name: it will be renamed to "animals-of-the-world".
+  depend on the repo name (renamed from "animals-southern-africa" in December 2026).
 - No emojis in the UI. Dark-green theme; sand on dark green icons: a globe for the
   app and region screen, Africa inside Southern Africa, India inside India.
   The header title follows along: "Animals of the World", "Animals of Southern
@@ -98,6 +98,7 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 
 ## Hosting
 - Public GitHub repo → **GitHub Pages**, served from `main` / root.
+  Live at https://boazbrunsting.github.io/animals-of-the-world/
 - Workflow: change → commit → `git push` → live site updates automatically.
 
 ## Scope & roadmap
