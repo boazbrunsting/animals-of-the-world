@@ -293,7 +293,7 @@
     "description": "A chat of Himalayan hillsides, usually on top of a bush at the edge of forest or fields. The male is grey with dark streaks above, with a black mask below a white eyebrow, and a white throat. The female is brown with a rufous rump and tail sides and also has a pale eyebrow and throat. About 15cm.",
     "source": "https://en.wikipedia.org/wiki/Grey_bush_chat",
     "wiki_title": "Grey bush chat",
-    "unsure": "The source page has no description of the plumage; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance; the male matches the photo, the female and the size are unchecked"
   },
   "Rhipidura albogularis": {
     "description": "A restless little bird that keeps fanning its dark, white-tipped tail and swinging from side to side as it moves through low cover. Slate grey above with a black mask, white eyebrow and white throat; the grey band across the breast is sprinkled with white spots. Lives in forest, scrub and gardens of southern and central India. About 19cm.",
@@ -301,10 +301,9 @@
     "wiki_title": "White-spotted fantail"
   },
   "Myophonus caeruleus": {
-    "description": "A large, dark thrush of rocky Himalayan streams. It looks black in poor light, but in the sun it is deep violet-blue and sprinkled with small shining spots. In India the bill is yellow. It bounds over boulders, stops, and fans its tail. The high, whistled song and piercing call carry over the noise of the water. 29-35cm.",
+    "description": "A large, dark thrush of rocky Himalayan streams. It looks black in poor light, but in the sun it is deep violet-blue and sprinkled with small shining spots. The yellow bill is a good clue. It hops over boulders in quick bursts, and spreads and droops its tail when alarmed. The loud, whistling song is heard at dawn and dusk. 29-35cm.",
     "source": "https://en.wikipedia.org/wiki/Yellow-billed_whistling_thrush",
     "wiki_title": "Myophonus flavirostris",
-    "unsure": "Wikipedia now splits this species and calls the Indian birds Yellow-billed Whistling Thrush",
     "inat_name": "Myophonus flavirostris"
   },
   "Phoenicurus ochruros": {
@@ -629,10 +628,9 @@
     "wiki_title": "Oriental pied hornbill"
   },
   "Chrysocolaptes socialis": {
-    "description": "A large golden-backed woodpecker of the Western Ghats. The red rump, the double black moustache line and a white patch on the back of the neck separate it from the Black-rumped Flameback. The male's crest is red, the female's black with white spots. It has a long, pale bill and works on large trunks in good forest. About 30cm.",
-    "source": "https://en.wikipedia.org/wiki/Malabar_flameback",
-    "wiki_title": "Malabar flameback",
-    "unsure": "The source page has little description; field marks from the closely related Greater Flameback"
+    "description": "A large golden-backed woodpecker of the Western Ghats with a red rump. The black moustache stripe is split by white, and the back of the neck is white; the smaller Black-rumped Flameback has a black neck and rump. The male's crest is red, the female's black with white spots. The bill is longer than the head and the eyes are pale. About 33cm.",
+    "source": "https://en.wikipedia.org/wiki/Greater_flameback",
+    "wiki_title": "Malabar flameback"
   },
   "Aceros nipalensis": {
     "description": "A large hornbill of hill forest in the north-east, most easily seen in Arunachal Pradesh. The male has a rufous head, neck and underparts; the female is black. Both have a tail with a white outer half, blue skin around the eye, a red throat pouch and dark ridges on the upper bill, which has no real casque. 90-120cm.",
@@ -975,10 +973,9 @@
     "wiki_title": "Yellow-browed bulbul"
   },
   "Sturnia blythii": {
-    "description": "A slim starling of the south-west with a pure white head and breast, grey back, and rusty belly and tail. The white head separates it from the Chestnut-tailed Starling, which visits the same places in winter and has a grey, streaked head. Feeds in flocks in flowering trees and nests in old woodpecker or barbet holes. About 20cm.",
-    "source": "https://en.wikipedia.org/wiki/Malabar_starling",
-    "wiki_title": "Malabar starling",
-    "unsure": "The source page does not describe the plumage; written from general knowledge"
+    "description": "A slim starling of the south-west with a clean white head, grey back and rusty belly. The bill is yellow with a blue base. The white head separates it from the Chestnut-tailed Starling, which visits the same places in winter and has a grey, streaked head. Feeds in trees and nests in holes in trunks. About 20cm.",
+    "source": "https://en.wikipedia.org/wiki/Chestnut-tailed_starling",
+    "wiki_title": "Malabar starling"
   },
   "Irena puella": {
     "description": "A treetop bird of tall, moist forest. The male is shining ultramarine blue above and velvet black below, but often looks simply black until the sun catches it. The female is dull blue-green. Both have a red eye. Usually in small groups at fruiting fig trees, calling a loud, liquid \"weet-weet\". 24-27cm.",
@@ -1270,10 +1267,10 @@
     "wiki_title": "Andaman serpent eagle"
   },
   "Spilornis klossi": {
-    "description": "Probably the smallest eagle in the world, found only in the forest of Great Nicobar and tiny islands close by. Brown above and paler, plain buff-grey below, with yellow skin on the face and yellow legs, and dark bands in the tail. It keeps to the forest canopy and is seldom seen. 38-42cm.",
+    "description": "Probably the smallest eagle in the world, found only in the forest of Great Nicobar and tiny islands close by. Brown above and plain buff below, with bare yellow skin on the face, yellow feet and broad dark and pale bands in the tail. Much smaller than the Crested Serpent Eagle of the mainland. 38-42cm, with wings 85-95cm across.",
     "source": "https://en.wikipedia.org/wiki/Great_Nicobar_serpent_eagle",
     "wiki_title": "Great Nicobar serpent eagle",
-    "unsure": "The source page does not describe the plumage; written from general knowledge"
+    "unsure": "Wikipedia gives the size but no colours; those were checked only against the photo"
   },
   "Cinnyris asiaticus": {
     "description": "A tiny, restless bird with a thin, curved bill that visits flowers in every garden. The breeding male is shining purple-black and looks simply black in the shade. Females are olive above and yellow below; males outside the breeding season look similar but with a dark stripe down the middle of the breast. The call is a buzzing \"dzit\". Under 10cm.",
@@ -1381,10 +1378,9 @@
     "wiki_title": "Black-throated bushtit"
   },
   "Machlolophus aplonotus": {
-    "description": "A striking tit of peninsular forest with a tall black crest. The cheeks are yellow, crossed by a black line behind the eye, and a black band runs down the middle of the yellow underparts. Females are duller, with an olive band. Usually in pairs, often with other small birds, calling a loud, clear \"chee-wit\". About 13-14cm.",
+    "description": "A striking tit of open forest with a tall black crest. The cheeks and eyebrow are yellow, and a broad black line, wider in the male, runs down the middle of the yellow underparts. The back is olive-green, with two pale bars on the wing. Females and young birds are duller, and so are birds further south. Often calls a thin \"si-si\". About 13cm.",
     "source": "https://en.wikipedia.org/wiki/Indian_black-lored_tit",
-    "wiki_title": "Indian black-lored tit",
-    "unsure": "The source page does not describe the plumage; written from general knowledge"
+    "wiki_title": "Indian black-lored tit"
   },
   "Schoenicola striatus": {
     "description": "A large, brown, heavily streaked warbler of tall, wet grassland and rice fields, easily mistaken for a babbler. It has a strong black bill, a pale eyebrow, plain pale underparts and white tips to the tail feathers. Hard to see except in the breeding season, when the male flies high over the grass singing a loud, repeated phrase. About 20cm.",
@@ -1626,10 +1622,9 @@
     "wiki_title": "Red avadavat"
   },
   "Lonchura malacca": {
-    "description": "A handsome finch of marshes and wet grassland in the south and centre. The head is black, the back chestnut, and the white belly has a black patch down the middle. The thick bill is blue-grey. Young birds are plain brown and look like other young munias. Flocks climb about on tall grass and rice stems. 11-12cm.",
+    "description": "A handsome finch of marshes and wet grassland in the south and centre. The head and breast are black, the back is warm chestnut, and the white belly has a black patch down the middle. The thick bill is pale blue-grey. Young birds are pale brown above and plain buff below and look like other young munias. Flocks climb about on tall grass and rice stems. 11-12cm.",
     "source": "https://en.wikipedia.org/wiki/Tricoloured_munia",
-    "wiki_title": "Tricoloured munia",
-    "unsure": "The source page describes only young birds; adult plumage written from general knowledge"
+    "wiki_title": "Tricoloured munia"
   },
   "Amandava formosa": {
     "description": "A tiny green and yellow finch found only in India, with a red bill and black and white bars along the sides. Olive-green above and yellow below, the female a little duller. Lives in patches of grass and scrub near fields, with Mount Abu in Rajasthan as the best-known place. Flocks keep low. About 10cm.",
@@ -1640,7 +1635,7 @@
     "description": "A rare weaver of tall grassland in the Terai and Assam. The breeding male has a bright yellow head and underparts with a dark patch behind the eye; the back is dark and streaked. Larger and heavier-billed than the Baya Weaver, which has a dark mask. Builds untidy, round nests on top of trees or in reeds. About 17cm.",
     "source": "https://en.wikipedia.org/wiki/Finn's_weaver",
     "wiki_title": "Finn's weaver",
-    "unsure": "The source page does not describe the plumage; written from general knowledge"
+    "unsure": "Wikipedia only confirms the yellow colour and the nest; the rest was checked against the photo"
   },
   "Boselaphus tragocamelus": {
     "description": "Asia's largest antelope, with a sloping, horse-like back and thin legs. The adult bull is blue-grey with short, straight horns and a tuft of hair on the throat. Cows and young are sandy brown and have no horns. Both have white spots on the cheeks and white rings above the hooves. Common in farmland and dry scrub of the north and centre. Bulls 1.2-1.5m at the shoulder.",
@@ -1952,10 +1947,9 @@
     "photo": "Musk Deer.jpg"
   },
   "Cervus hanglu": {
-    "description": "The Kashmir stag, found almost only in Dachigam near Srinagar, where a few hundred survive. A large, brown deer with a light patch on the rump, edged in black, and a short tail. Stags carry big antlers with usually five points on each side. In autumn their roaring echoes through the valley. About 120cm at the shoulder.",
-    "source": "https://en.wikipedia.org/wiki/Central_Asian_red_deer",
-    "wiki_title": "Central Asian red deer",
-    "unsure": "The source page covers all Central Asian red deer; the details on the Kashmir form come from general knowledge"
+    "description": "The Kashmir stag, found almost only in Dachigam near Srinagar, where fewer than 300 survive. A large, brown deer with speckled hair and a light patch on the rump; the upper side of the tail is black. Stags carry big antlers that curve strongly inward, usually with five points on each side. Lives in dense forest along rivers, in valleys and on mountain slopes.",
+    "source": "https://en.wikipedia.org/wiki/Kashmir_stag",
+    "wiki_title": "Central Asian red deer"
   },
   "Rucervus eldii": {
     "description": "The dancing deer of Manipur, living wild only on the floating mats of vegetation of Loktak Lake, in Keibul Lamjao National Park. Medium-sized and reddish brown. The stag's antlers form one long curve from the brow point to the tip, like a bow. Best seen early in the morning, when the herd comes out to graze. 110-125cm at the shoulder.",
@@ -2081,16 +2075,16 @@
     ]
   },
   "Semnopithecus hypoleucos": {
-    "description": "A langur of the wet forests of the Western Ghats in Goa, Karnataka and northern Kerala. Slim, with a black face and a very long tail. It is darker than the langurs of the plains, brownish grey on the back with a paler belly and head, and the feet and lower legs are black. Leaps through the canopy in small troops.",
+    "description": "A langur of the Western Ghats and nearby hills in Goa, Karnataka and northern Kerala. Grey, with a black face, a pale head and belly and a tail longer than its body. The black hands and feet are the best clue, and give it its other name, black-footed gray langur. It mixes with the Malabar plains langurs where they meet, so some animals look in between.",
     "source": "https://en.wikipedia.org/wiki/Black-footed_gray_langur",
     "wiki_title": "Black-footed gray langur",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia confirms the black feet and the range; the other colours were checked only against the photo"
   },
   "Semnopithecus schistaceus": {
-    "description": "The large, thick-coated langur of Himalayan forest, usually between 1,500m and 4,000m, sometimes seen in snow. Silver-grey back, a big, almost white ruff of hair around a black face and pale hands. The size, long fur and white head tell it from the langurs of the plains. The heaviest of all langurs, up to 26kg.",
+    "description": "The large langur of Himalayan forest, usually between 1,500m and 4,000m. Silver-grey, with long, almost white hair around a black face and a tail longer than its body. It feeds on leaves both in trees and on the ground. Similar langurs live lower down and further west, so height and place help. The heaviest langur ever weighed, 26.5kg, was one of these.",
     "source": "https://en.wikipedia.org/wiki/Nepal_gray_langur",
     "wiki_title": "Nepal gray langur",
-    "unsure": "The source page has no plumage details; the coat colours are from general knowledge"
+    "unsure": "Wikipedia confirms the size, height and black face; the coat was checked only against the photo"
   },
   "Semnopithecus johnii": {
     "description": "A glossy black monkey with a golden-brown mane on the head, found only in the high forests of the southern Western Ghats. Young babies are reddish brown. The Lion-tailed Macaque is also black, but has a grey mane all around its face and a shorter, tufted tail. The deep, rolling \"hoo\" call of the males carries across valleys. Body 58-80cm.",
@@ -2111,13 +2105,12 @@
     "description": "A leaf-eating monkey of the north-eastern forests. The back is grey, the cheeks, throat and belly cream to rich orange, and a cap of dark, upright hair sits above a black face. The tail is long with a dark end. Lives in small groups in the treetops. Hollongapar and Kaziranga in Assam are good places to look. Body 50-70cm.",
     "source": "https://en.wikipedia.org/wiki/Capped_langur",
     "wiki_title": "Capped langur",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance, and the photo shows the back only, so the orange cheeks and belly are unchecked"
   },
   "Hoolock hoolock": {
-    "description": "India's only ape, living in the treetops of the forests of the north-east. It has very long arms and no tail and swings from branch to branch. The male is black with two separate white eyebrows; the female is golden to grey-brown with a pale ring on the face. In the morning pairs sing loud, whooping duets. Hollongapar in Assam is the best-known site.",
-    "source": "https://en.wikipedia.org/wiki/Western_hoolock_gibbon",
-    "wiki_title": "Western hoolock gibbon",
-    "unsure": "The source page has little description; colours written from general knowledge"
+    "description": "India's only ape, living in the treetops of the forests of the north-east. It has very long arms and no tail and swings from branch to branch. The male is black with striking white eyebrows; the female is grey-brown to buff, darker on the chest, with white rings around the eyes and mouth. Pairs sing loud duets from the canopy. Babies are pale.",
+    "source": "https://en.wikipedia.org/wiki/Hoolock_gibbon",
+    "wiki_title": "Western hoolock gibbon"
   },
   "Loris lydekkerianus": {
     "description": "A small, thin, slow-moving animal with pencil-thin legs, no tail and huge round eyes that shine orange-red in torchlight. Grey to reddish brown with a dark ring around each eye and a pale line down the nose. Creeps through thorny bushes and trees of southern India at night, catching insects. By day it sleeps rolled into a ball. Body 19-26cm.",
@@ -2135,10 +2128,9 @@
     "wiki_title": "Gee's golden langur"
   },
   "Semnopithecus hector": {
-    "description": "A grey langur of the forested Himalayan foothills, from Rajaji National Park eastwards. It has a black face, a pale head and a long tail, and looks between the thick-coated Himalayan langur and the slimmer langurs of the plains. The three are hard to separate by looks, so place and altitude are the best guide.",
+    "description": "A grey langur of the forested Himalayan foothills, from Rajaji National Park east to Bhutan, between 150m and 1,600m. It has a black face, a pale head and a tail longer than its body. It lives in the canopy of sal and oak forest and also visits orchards and fields. The northern langurs are hard to separate by looks, so place and height are the best guide.",
     "source": "https://en.wikipedia.org/wiki/Tarai_gray_langur",
-    "wiki_title": "Tarai gray langur",
-    "unsure": "The source page has no description; field marks are weak and written from general knowledge"
+    "wiki_title": "Tarai gray langur"
   },
   "Trachypithecus phayrei": {
     "description": "A dark monkey with big white rings around its eyes, as if it wore spectacles, and a white patch around the mouth. The rest is dark bluish-brown to grey, with a long tail that is darker at the end. In India it lives in Tripura, Mizoram and southern Assam, in groups high in the trees and in bamboo. Shy. Body 44-61cm.",
@@ -2156,17 +2148,15 @@
     "wiki_title": "Arunachal macaque"
   },
   "Nycticebus bengalensis": {
-    "description": "A round-headed, woolly animal of the north-eastern forests that climbs very slowly at night. Pale grey-buff with a brown stripe down the back, dark rings around the large eyes and hardly any tail. The eyes shine orange-red in torchlight. Its bite is venomous, which is rare among mammals, so never touch one. Body 26-38cm.",
+    "description": "A round-headed, woolly animal of the north-eastern forests that is active at night and sleeps curled up by day. Brown-grey above and white below, with a clear dark stripe up the back to the top of the head, almost white forearms and hardly any tail. The large eyes shine bright orange in torchlight. Its bite is venomous, which is rare among mammals, so never touch one. 26-38cm.",
     "source": "https://en.wikipedia.org/wiki/Bengal_slow_loris",
     "wiki_title": "Bengal slow loris",
-    "venomous": "mild",
-    "unsure": "The source excerpt has little description; colours partly from general knowledge"
+    "venomous": "mild"
   },
   "Semnopithecus ajax": {
-    "description": "A langur of the north-western Himalaya, mostly known from the Chamba valley in Himachal Pradesh and nearby Kashmir. Large and long-haired, grey-brown on the back, with a wide pale ruff around a black face, dark forearms and a long tail. Very hard to tell from the Nepal langur except by place. Lives in cedar and oak forest. Endangered.",
+    "description": "A langur of the north-western Himalaya, best known from the Chamba valley in Himachal Pradesh. Grey, with a black face, paler hair around it and a tail longer than its body. Lives in cool mountain forest from 1,500m up to above 4,000m, higher than any other monkey. Very hard to tell from the Nepal langur except by place. Endangered.",
     "source": "https://en.wikipedia.org/wiki/Kashmir_gray_langur",
     "wiki_title": "Kashmir gray langur",
-    "unsure": "The source page has no description; field marks written from general knowledge",
     "photo": "gbif"
   },
   "Macaca fascicularis": {
@@ -2206,10 +2196,10 @@
     "wiki_title": "Indian giant squirrel"
   },
   "Funambulus tristriatus": {
-    "description": "A striped squirrel of the Western Ghats, in forest edge, plantations and gardens. It looks like the Three-striped Palm Squirrel but is darker, with three narrower pale stripes on a blackish-brown back and a reddish tinge on the head and sides. Prefers wetter places with more trees. Has a sharp, chirping call.",
+    "description": "A striped squirrel of the Western Ghats, in forest with tall trees and in tea plantations. It looks like the Three-striped Palm Squirrel, with three pale stripes along a dark back, but is darker, with a reddish tinge on the head and rump. Often seen feeding in cacao and fruit trees.",
     "source": "https://en.wikipedia.org/wiki/Jungle_palm_squirrel",
     "wiki_title": "Jungle palm squirrel",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Lepus nigricollis": {
     "description": "A long-eared hare of fields, scrub and grassland, often caught in car headlights at night. Mixed brown and black above with a rusty tinge on the legs and breast and a white belly. In the south the back of the neck is black, hence its other name, black-naped hare. Sits tight in a hollow in the grass by day and bolts at the last moment. Body 33-53cm.",
@@ -2245,10 +2235,9 @@
     "wiki_title": "House mouse"
   },
   "Tamiops mcclellandii": {
-    "description": "A tiny, striped squirrel that runs up and down tree trunks in the forests of the eastern Himalaya and north-east. The back has black and pale stripes, and the pale outer stripe continues onto the cheek. The ears have small white tufts. No other Indian squirrel of that size lives there. Often in mixed groups with birds. Body about 11-12cm.",
-    "source": "https://en.wikipedia.org/wiki/Himalayan_striped_squirrel",
-    "wiki_title": "Himalayan striped squirrel",
-    "unsure": "The source page has no description; written from general knowledge"
+    "description": "A tiny, striped squirrel of the forests of the eastern Himalaya and north-east. A black stripe runs down the middle of the back, with two pale stripes on each side and dark ones between them. The small, round ears have white tips. Active by day in the trees, often in small groups, and shelters in tree holes. Body about 10-13cm.",
+    "source": "https://en.wikipedia.org/wiki/Asiatic_striped_squirrel",
+    "wiki_title": "Himalayan striped squirrel"
   },
   "Callosciurus erythraeus": {
     "description": "A medium-sized squirrel of north-eastern forest and gardens. Olive-brown and finely grizzled above, with a deep red to orange-brown belly and usually some black on the tail. The Irrawaddy Squirrel is similar but has a much paler belly. Gives a series of harsh barks when alarmed. Body 16-28cm, tail 11-26cm.",
@@ -2266,10 +2255,10 @@
     "wiki_title": "Greater bandicoot rat"
   },
   "Dremomys lokriah": {
-    "description": "A forest squirrel of the eastern Himalaya, usually between 1,500m and 3,000m. Dark olive-brown above without stripes, with an orange belly, a small pale spot behind the ear and a bushy tail. The long, pointed nose is another clue. Feeds low down and on the ground, but escapes up a trunk. Body about 17-20cm.",
+    "description": "A forest squirrel of the eastern Himalaya and the hills of the north-east. Dark olive-brown above without stripes, with an orange throat and belly and a bushy tail. The plain back separates it from the striped squirrels of the same forests, and the orange underside is the best clue when it sits up.",
     "source": "https://en.wikipedia.org/wiki/Orange-bellied_Himalayan_squirrel",
     "wiki_title": "Orange-bellied Himalayan squirrel",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Ochotona roylii": {
     "description": "A small, tailless relative of the hares that looks like a round-eared hamster. Rufous grey with a chestnut head and shoulders in summer. Lives among boulders and in stone walls above the tree line and often sits in the open near mountain huts, for example around Tungnath. Darts into a crack when alarmed. 17-22cm.",
@@ -2298,10 +2287,10 @@
     "photo": "Tatera-indica.jpg"
   },
   "Funambulus sublineatus": {
-    "description": "A very small, dark squirrel of dense, wet forest in the southern Western Ghats, including the Nilgiris. It is olive-brown with three faint pale stripes that are short and easily missed. Much duller and smaller than the other striped squirrels. Keeps low in undergrowth and reeds and is shy. Body about 10-12cm.",
+    "description": "A very small, dark squirrel of wet forest in the southern Western Ghats, including the Nilgiris and the hills around Kodaikanal. It is olive-brown, and its pale stripes are faint and easily missed. Much duller than the other striped squirrels and probably the smallest of them, at only about 40g.",
     "source": "https://en.wikipedia.org/wiki/Nilgiri_striped_squirrel",
     "wiki_title": "Nilgiri striped squirrel",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia confirms the size and place; the faint stripes cannot be seen in the photo"
   },
   "Lepus oiostolus": {
     "description": "A large, thick-furred hare of the open, high plains of Ladakh and northern Sikkim. Yellowish grey-brown with long, dark-tipped ears, pale rings around the eyes and a large grey patch on the rump. The tail is white. Sits in the shelter of a rock or bush by day. The only hare at these altitudes. Body 40-58cm.",
@@ -2340,10 +2329,9 @@
     "wiki_title": "Red giant flying squirrel"
   },
   "Petaurista albiventer": {
-    "description": "The giant flying squirrel of the western Himalaya, from Kashmir to Uttarakhand. Reddish to chestnut brown above, sprinkled with white hairs, and white below, with a long, brown, dark-tipped tail. Active only at night, when its eyes shine in torchlight high in oaks and conifers. Glides long distances with its skin stretched between the legs. Body about 35-45cm.",
+    "description": "The giant flying squirrel of the western Himalaya. Reddish chestnut above, frosted with whitish hairs, and whitish to pale buff below, with white cheeks and throat, blackish feet and a long brown tail, often with a black tip. Mostly active at night, high in tall trees up to the tree line. Glides long distances with the skin stretched between its legs.",
     "source": "https://en.wikipedia.org/wiki/Red_giant_flying_squirrel",
     "wiki_title": "Red giant flying squirrel",
-    "unsure": "Wikipedia treats this animal under Red giant flying squirrel; check that the photo shows the western Himalayan form",
     "photo": "Petaurista albiventer 191069029.jpg"
   },
   "Platacanthomys lasiurus": {
@@ -2357,10 +2345,9 @@
     "wiki_title": "Hispid hare"
   },
   "Millardia kondana": {
-    "description": "A soft-furred rat known only from the Sinhagad plateau near Pune in Maharashtra. It is brown above and pale below, with a tail about as long as its body. It lives in burrows under grass and scrub and comes out only at night, so seeing one takes luck. Endangered.",
+    "description": "A soft-furred rat known only from the Sinhagad plateau near Pune in Maharashtra. It lives in burrows in dry grassland, scrub and forest and comes out only at night, so seeing one takes luck. Hard to tell from other rats by eye; the place is the best clue. Endangered, as visitors and grazing disturb its small home.",
     "source": "https://en.wikipedia.org/wiki/Kondana_rat",
-    "wiki_title": "Kondana rat",
-    "unsure": "The source page has no description; appearance is a cautious general statement"
+    "wiki_title": "Kondana rat"
   },
   "Platanista gangetica": {
     "description": "A river dolphin of the Ganges and Brahmaputra. It has a very long, thin snout, a round forehead, tiny eyes and only a low ridge instead of a dorsal fin. Grey to brownish. Nearly blind, it finds its way by sound. It comes up for just a second, so watch one stretch of water; Vikramshila in Bihar is a good place. 2-2.6m.",
@@ -2378,10 +2365,10 @@
     "wiki_title": "Saltwater crocodile"
   },
   "Hemidactylus flaviviridis": {
-    "description": "The large, smooth gecko on house walls in northern and central India, usually beside a lamp at night. Pale grey to yellowish with faint darker bands, and a yellow belly. The skin is smooth, without the rows of bumps seen in Brook's House Gecko. It eats insects and is completely harmless. Up to about 18cm.",
+    "description": "A pale gecko of house walls in northern and central India, usually seen beside a lamp at night. Greyish, sometimes with faint darker bands, with a yellow belly that gives it its other name, yellow-belly gecko. The pupils are upright slits and the toes have wide pads for climbing. It eats insects and is harmless.",
     "source": "https://en.wikipedia.org/wiki/Hemidactylus_flaviviridis",
     "wiki_title": "Hemidactylus flaviviridis",
-    "unsure": "The source page has little description; written partly from general knowledge"
+    "unsure": "Wikipedia confirms the yellow belly, pupils and toes; the other colours were checked only against the photo"
   },
   "Hemidactylus frenatus": {
     "description": "A slim, pale gecko of houses in southern and eastern India, best known for its loud \"chuck-chuck-chuck\" call at night. Greyish to light brown, darker by day, with small spines along the sides of the tail. Waits near lamps for insects. Harmless, although many people wrongly believe it to be poisonous. 7.5-15cm.",
@@ -2399,10 +2386,10 @@
     "wiki_title": "Hemidactylus parvimaculatus"
   },
   "Cnemaspis mysoriensis": {
-    "description": "A tiny gecko that is active by day, on rocks, walls and tree trunks around Bengaluru and the nearby hills. The pupils are round instead of slit-shaped as in house geckos. Mottled in brown and grey, so it is hard to see until it moves. Has slender toes without wide pads. Only a few centimetres long.",
+    "description": "A small gecko that is active by day, on rocks in the wooded hills around Bengaluru and into nearby Tamil Nadu. The pupils are round instead of upright slits as in house geckos. Mottled in yellowish brown and dark spots, so it is hard to see until it moves.",
     "source": "https://en.wikipedia.org/wiki/Mysore_day_gecko",
     "wiki_title": "Mysore day gecko",
-    "unsure": "The source page gives habitat and range but no colours; written from general knowledge"
+    "unsure": "Wikipedia confirms the habits, place and round pupils; the colours were checked only against the photo"
   },
   "Hemidactylus brookii": {
     "description": "A small, rough-skinned gecko of walls, stones and rubbish heaps. Yellowish to greyish brown with irregular dark spots, white below, and with rows of small, pointed bumps along the back and tail. The Northern House Gecko is larger and smooth. Hunts insects at night. Harmless. Up to about 13cm.",
@@ -2415,10 +2402,9 @@
     "wiki_title": "Tokay gecko"
   },
   "Calodactylodes aureus": {
-    "description": "A gecko of caves and shady rock faces in the Eastern Ghats. Breeding males are bright golden yellow, while females and young are brown with a mottled pattern. The toe tips are very wide. Groups shelter in dark cracks, often near streams, and many white eggs may be stuck together on the rock. Active mostly at night.",
+    "description": "A gecko of dark, shady rocks and ravines in the Eastern Ghats. Living animals can be golden yellow; others are brownish white with brown dots or wavy marks. The toe tips are very wide, the head is large and the tail long and thin. Many females lay in one place near water, so hundreds of eggs may be found together. About 17cm with the tail.",
     "source": "https://en.wikipedia.org/wiki/Indian_golden_gecko",
-    "wiki_title": "Indian golden gecko",
-    "unsure": "The golden breeding colour of the male is from general knowledge"
+    "wiki_title": "Indian golden gecko"
   },
   "Phelsuma andamanensis": {
     "description": "A bright green gecko that is active by day, found only in the Andaman Islands. It has red spots and stripes on the back and a reddish-brown stripe from the nostril to the ear; the male's tail is often turquoise. The belly is yellow or off-white. Look on banana plants, palms and house walls. Harmless. About 10-13cm.",
@@ -2511,10 +2497,10 @@
     "wiki_title": "Yellow monitor"
   },
   "Phrynocephalus theobaldi": {
-    "description": "A small, round-headed lizard of sandy and stony plains in Ladakh, one of the highest-living lizards in the world. Sandy grey with dark spots and bars that match the gravel, and a tail that it curls and waves. Digs short burrows. Active only while the sun shines. Harmless. About 10-12cm.",
+    "description": "A small, round-headed lizard of desert and dry grassland in Ladakh, at 2,700-4,200m. Sandy grey with spots and bars that match the gravel, so it is easiest to see when it runs. Unlike most lizards it gives birth to live young instead of laying eggs. Harmless.",
     "source": "https://en.wikipedia.org/wiki/Phrynocephalus_theobaldi",
     "wiki_title": "Phrynocephalus theobaldi",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia confirms the place, height and live young; the appearance was checked only against the photo"
   },
   "Sarada superba": {
     "description": "A small lizard with a great display, found on windy lateritic plateaus in Satara district, Maharashtra, such as Chalkewadi. In the breeding season, about April to June, the male unfolds a huge throat fan of shining blue, black and orange. Females are plain brown with a dark pattern on the back. Stands on a stone to show off. Harmless.",
@@ -2577,10 +2563,10 @@
     "wiki_title": "Dendrelaphis tristis"
   },
   "Oligodon taeniolatus": {
-    "description": "A small, slim, smooth snake, light brown with thin dark crossbars or spots and usually faint stripes along the back. Dark V-shaped marks on the head and neck are typical of kukri snakes. Found under stones, in gardens and around houses. Not venomous, though it has sharp, curved teeth for opening eggs. About 30-50cm.",
+    "description": "A small, slim, smooth snake, light to dark brown with thin, pale-edged dark crossbars and often faint stripes along the back. Dark marks on the head and neck are typical of kukri snakes. It eats mostly eggs and also lizards and frogs. Not venomous.",
     "source": "https://en.wikipedia.org/wiki/Oligodon_taeniolatus",
     "wiki_title": "Oligodon taeniolatus",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Eryx conicus": {
     "description": "A short, very thick snake of dry, sandy ground, yellowish to brownish grey with dark brown blotches that often join into a zigzag. The scales, above all on the short, pointed tail, are rough. It is easily confused with the dangerous Russell's Viper, which has three rows of neat, chain-like spots, so keep a distance. Not venomous. 50-100cm.",
@@ -2650,10 +2636,10 @@
     "wiki_title": "Green sea turtle"
   },
   "Indotestudo travancorica": {
-    "description": "A brown forest tortoise of the hills of the southern Western Ghats. The shell is olive to brown with dark blotches, fairly flat on top, and in the breeding season the skin around the eyes and nose turns pink. Lives in evergreen and bamboo forest at 450-850m, often near streams. Moves in the morning and evening. Up to 33cm.",
+    "description": "A brown forest tortoise of the hills of the southern Western Ghats, at 450-850m. The shell is brown, often with dark blotches, and highest at the second plate along the back. It has no small plate at the front edge of the shell, right behind the head. Eats mostly grass and herbs. Males ram each other from November to March. Up to 33cm.",
     "source": "https://en.wikipedia.org/wiki/Travancore_tortoise",
     "wiki_title": "Travancore tortoise",
-    "unsure": "The source page gives few colours; shell and face colours partly from general knowledge"
+    "unsure": "Wikipedia confirms the shape, size and place; the colours were checked only against the photo"
   },
   "Geoclemys hamiltonii": {
     "description": "A striking black turtle covered in many small yellow or white spots, on the head and legs as well as the shell. The shell is high with three rows of knobbly ridges. Lives in quiet, overgrown ponds and rivers of the north and north-east, where it eats snails. Shell up to about 40cm. Endangered through trade.",
@@ -2681,10 +2667,9 @@
     "wiki_title": "Elongated tortoise"
   },
   "Batagur baska": {
-    "description": "One of the rarest turtles in the world, of the river mouths of the Sundarbans, where a breeding project keeps it going. Large and olive-brown, with a small head and a pointed, upturned snout. In the breeding season the male's head and neck turn black with a deep red neck and front legs. Shell up to 60cm. Critically Endangered.",
+    "description": "One of the rarest turtles in the world, of the river mouths of the Sundarbans. Large and olive-brown, yellowish below, with a small head and a pointed, upturned snout. In the breeding season the male's head and neck turn black, with red or orange on top of the neck and on the front legs. Shell up to 60cm. Critically Endangered.",
     "source": "https://en.wikipedia.org/wiki/Northern_river_terrapin",
     "wiki_title": "Northern river terrapin",
-    "unsure": "The male's breeding colours are partly from general knowledge",
     "photo": "Nördliche Batagur-Schildkröte.jpg"
   },
   "Vijayachelys silvatica": {
@@ -2782,28 +2767,26 @@
     "wiki_title": "Microhyla ornata"
   },
   "Uperodon variegatus": {
-    "description": "A small, plump frog with a short snout and triangular pads on its finger tips, which let it climb walls. Brown with irregular paler markings above and plain whitish below. Often lives in houses, termite mounds and under stones, and calls at night while floating in rain pools. About 3-3.5cm.",
+    "description": "A small, plump frog with a short snout and triangular pads on its finger tips but not on its toes. Brown with irregular pale markings above and whitish below. Often lives in houses, termite mounds and under stones. In the rains males call a \"ghauy ghauy\" at night while floating in water.",
     "source": "https://en.wikipedia.org/wiki/Uperodon_variegatus",
-    "wiki_title": "Uperodon variegatus",
-    "unsure": "The source page gives few colours; written partly from general knowledge"
+    "wiki_title": "Uperodon variegatus"
   },
   "Uperodon systoma": {
-    "description": "A frog like a small balloon, with a tiny head, short legs and smooth, marbled skin of brown and yellowish pink. It digs itself backwards into the soil and stays there for most of the year, eating termites and ants. Comes out only on nights of heavy rain, when it calls from pools. Up to about 6.5cm.",
+    "description": "A frog like a small balloon, with a small head, short legs and a pale back marbled with brown. It buries itself in the soil and stays there for most of the year, eating termites and ants. Seen only in the monsoon, when males call from stream banks and rice fields. Up to about 6.5cm.",
     "source": "https://en.wikipedia.org/wiki/Uperodon_systoma",
-    "wiki_title": "Uperodon systoma",
-    "unsure": "The source page gives no colours; written partly from general knowledge"
+    "wiki_title": "Uperodon systoma"
   },
   "Uperodon mormoratus": {
-    "description": "A small, plump frog known from only a few places in the Western Ghats, where it can be numerous. It has a short snout, smooth skin and a dark, marbled pattern on the back, as its name says. Hides under stones and logs by day and gathers at rain pools in the monsoon.",
+    "description": "A small, plump frog known from only a few places in the Western Ghats, where it can be numerous. It has a short snout and a greyish back marbled with yellow and dark spots. Look for it around water on wet nights in the monsoon.",
     "source": "https://en.wikipedia.org/wiki/Uperodon_mormoratus",
     "wiki_title": "Uperodon mormoratus",
-    "unsure": "The source page has no description; the appearance is a cautious general statement"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Uperodon triangularis": {
     "description": "A small, smooth, plump frog of the forests of the Western Ghats that breeds in rainwater inside tree hollows. Grey to dark brown with a broad golden to reddish-brown band along each side of the back, and widened finger tips for climbing. Easiest to find by its call on wet nights: a short, hollow, vibrating note every three seconds or so.",
     "source": "https://en.wikipedia.org/wiki/Uperodon_triangularis",
     "wiki_title": "Uperodon triangularis",
-    "unsure": "The source page has no description; the colours are taken from the photo"
+    "unsure": "Wikipedia confirms the place, tree holes and call; the colours were checked only against the photo"
   },
   "Microhyla nilphamariensis": {
     "description": "A tiny frog of grassland and field edges, first found in Bangladesh and since then in many places in India. Light brown with a dark brown, diamond-shaped mark on the back, a dull white belly and dark bars on the legs. Almost the same as the Ornate Narrow-mouthed Toad, and the two can hardly be separated by eye. Calls on rainy nights. About 2-2.5cm.",
@@ -2850,10 +2833,10 @@
     "wiki_title": "Euphlyctis cyanophlyctis"
   },
   "Minervarya agricola": {
-    "description": "A small, brown frog of rice fields, lawns and puddles, found across most of India. Pointed snout, small folds and warts on the back, dark bars on the legs and lips, and in many a pale line down the middle of the back. The call is a fast, cricket-like chirping. Several close relatives look almost the same. About 3-4cm.",
+    "description": "A small, brown frog found across most of India, from flooded fields and gardens to wet hill forest. Pointed snout, small folds and warts on the back, dark bars on the legs, and in many a pale line down the middle of the back. Several close relatives, the cricket frogs, look almost the same.",
     "source": "https://en.wikipedia.org/wiki/Minervarya_agricola",
     "wiki_title": "Minervarya agricola",
-    "unsure": "The source page has no description; written from general knowledge of this group"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Clinotarsus curtipes": {
     "description": "A handsome frog of forest streams in the Western Ghats. The back is ash-grey to yellowish or reddish brown, sharply separated from dark purplish-brown sides and legs. The large, black tadpoles move about in tight shoals, like small fish. Adults spend much of the year on the forest floor. About 5-7.5cm.",
@@ -2866,10 +2849,9 @@
     "wiki_title": "Fejervarya limnocharis"
   },
   "Hydrophylax bahuvistara": {
-    "description": "A colourful frog of ponds and wet grassland on the plateaus and hills of western and central India. The back is bright red to orange, often with black spots, the sides are black with pale spots, and the legs are barred. In the rains males call from the edge of the water. About 5-7cm.",
-    "source": "https://en.wikipedia.org/wiki/Hydrophylax_bahuvistara",
+    "description": "A colourful frog of the hills and plateaus of western and central India. The back is bright red to orange, the sides are blackish with white spots, the upper lip is white, and the dark legs are marbled with pale marks. Very similar to the Fungoid Frog, and the two overlap in part of the Western Ghats.",
+    "source": "https://en.wikipedia.org/wiki/Fungoid_frog",
     "wiki_title": "Hydrophylax bahuvistara",
-    "unsure": "The source page gives few colours; written partly from general knowledge",
     "gbif_names": [
       "Hylarana bahuvistara"
     ],
@@ -2891,22 +2873,22 @@
     "wiki_title": "Micrixalus saxicola"
   },
   "Indosylvirana intermedia": {
-    "description": "A slender, long-legged frog of streams, pools and plantations in the Western Ghats of Karnataka and northern Kerala. The back is golden brown, with a lighter fold along each side and darker flanks, and the lip is white. Sits on low plants beside the water at night. Up to 7.4cm.",
+    "description": "A slender, long-legged frog of the Western Ghats in Karnataka and northern Kerala. The back is golden brown, edged on each side by a narrow pale fold of skin that runs from the eye to the hip, with a dark brown band below it. The upper lip is pale. Usually found near streams and pools. Up to 7.4cm.",
     "source": "https://en.wikipedia.org/wiki/Indosylvirana_intermedia",
     "wiki_title": "Indosylvirana intermedia",
-    "unsure": "The source page gives only the size; colours are from general knowledge of golden-backed frogs"
+    "unsure": "Wikipedia gives only the size and place; the colours come from its closest relative and the photo"
   },
   "Minervarya rufescens": {
-    "description": "A small, plump, reddish-brown frog of forest edge and river banks in the Western Ghats. The skin is rough with small warts, and it has a hard, shovel-like ridge on each hind foot for digging. It spends most of the year in the soil and comes out with the first monsoon rains, when the males call from wet ground.",
+    "description": "A small, plump, reddish-brown frog of forest edge and river banks in the Western Ghats. The skin is rough with small warts. It is a burrowing frog, so it is easiest to find when it comes out in the rains. Common in the right places from Maharashtra to Kerala.",
     "source": "https://en.wikipedia.org/wiki/Minervarya_rufescens",
     "wiki_title": "Minervarya rufescens",
-    "unsure": "The source page has no description; written from the species' names and general knowledge"
+    "unsure": "Wikipedia confirms the place and the reddish colour; the warts were checked only against the photo"
   },
   "Minervarya cepfi": {
     "description": "A small burrowing frog described in 2017 from Amboli in the hills of Maharashtra. Like its close relatives it is plump, brown and warty, with a digging ridge on the hind feet. It stays underground or under logs for most of the year and calls in the first weeks of the monsoon. It can hardly be told from the Malabar Wart Frog by eye.",
     "source": "https://news.mongabay.com/2017/06/photos-four-new-species-of-burrowing-frogs-discovered-in-india/",
     "wiki_title": "Minervarya",
-    "unsure": "No page with a description could be opened; appearance taken from the group it belongs to",
+    "unsure": "There is no Wikipedia page for this species; appearance checked only against the photo",
     "photo": "gbif"
   },
   "Sphaerotheca dobsonii": {
@@ -2915,10 +2897,10 @@
     "wiki_title": "Sphaerotheca dobsonii"
   },
   "Micrixalus kottigeharensis": {
-    "description": "A small stream frog of the Western Ghats in Karnataka, best known from around Agumbe and Kottigehara. Brown and reddish, matching wet stones. The male dances: it stretches out one hind leg after the other and spreads the white-webbed toes to warn rivals. Look on rocks in shady, fast streams during the monsoon. Males 2.2-2.4cm, females up to 3.3cm.",
+    "description": "A small stream frog of the Western Ghats in Karnataka. Dark brown to blackish, matching wet stones. It is a dancing frog: in this group males stretch out and shake a hind foot to warn rivals and attract females, and show a white throat pouch when calling. Look on rocks in shady, fast streams. Males 2.2-2.4cm, females up to 3.3cm.",
     "source": "https://en.wikipedia.org/wiki/Micrixalus_kottigeharensis",
     "wiki_title": "Micrixalus kottigeharensis",
-    "unsure": "The source page gives no colours; colours and the foot display are from general knowledge"
+    "unsure": "Wikipedia confirms the size and place; the colours come from the photo and the dance is described for the group, not this species"
   },
   "Nyctibatrachus humayuni": {
     "description": "A plump, wrinkled frog of forest streams in the northern Western Ghats. Mottled dark grey or brown with a broad head, forward-facing eyes and an upright slit pupil, which is typical of night frogs. The male has orange glands on the thighs. Pairs lay their eggs on leaves and rocks hanging over the water. Active at night. About 4.8cm.",
@@ -2926,10 +2908,9 @@
     "wiki_title": "Bombay night frog"
   },
   "Nyctibatrachus poocha": {
-    "description": "A small, brown, wrinkled frog that hides under stones and in cracks beside forest streams in the hills around Munnar. Its call sounds like a kitten, and poocha means cat in Malayalam. Like other night frogs it has a wide head and slit pupils. Listen after dark near slow, shaded water.",
+    "description": "A small, brown frog of forest streams in the southern Western Ghats. Its call sounds like a cat, and poocha means cat in Malayalam. Like other night frogs it has folds in the skin of the back and widened tips to its fingers and toes. Listen for it after dark.",
     "source": "https://en.wikipedia.org/wiki/Meowing_night_frog",
-    "wiki_title": "Meowing night frog",
-    "unsure": "The source page has no description; appearance is that of night frogs in general"
+    "wiki_title": "Meowing night frog"
   },
   "Duttaphrynus melanostictus": {
     "description": "The big, warty toad of gardens, streets and house steps. Yellowish to reddish brown, with black-tipped spines on the warts, black ridges around the eyes and a long, raised gland behind each eye. Sits under lamps at night to catch insects. The skin gives off a milky poison, so wash your hands after touching one. Up to about 15cm, usually less.",
@@ -2956,10 +2937,10 @@
     "wiki_title": "Malabar tree toad"
   },
   "Duttaphrynus scaber": {
-    "description": "A small, plump, short-legged toad of grassland, scrub and fields in the southern plains. Greyish to reddish brown with rough warts, blunt ridges on the head and often dark patches on the back. Buries itself in dry weather and calls from temporary pools on rainy nights. Much smaller than the Asian Common Toad. About 3-4cm.",
+    "description": "A small, plump, short-legged toad of forest, scrub, grassland and fields in the south, mostly below 300m. Greyish to brown with rough warts and dark patches on the back. Hides under cover on the ground for most of the year and moves to grassy places near still water to breed. Much smaller than the Asian Common Toad.",
     "source": "https://en.wikipedia.org/wiki/Duttaphrynus_scaber",
     "wiki_title": "Duttaphrynus scaber",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia does not describe its appearance; checked only against the photo"
   },
   "Xanthophryne tigerina": {
     "description": "A small, yellowish toad with dark, tiger-like stripes on the back and sides and no webbing between fingers and toes. It lives only on rocky, lateritic plateaus around Amboli in Maharashtra. Easiest to see in the first weeks of the monsoon, when it breeds in shallow pools on the rock. Endangered. 2.8-3.5cm.",
@@ -2986,10 +2967,9 @@
     "photo": "Bufotes latastii, Pakistan.jpg"
   },
   "Blythophryne beryet": {
-    "description": "A very small brown toad of evergreen forest in the Andaman Islands, only described in 2016. Unlike most toads it has widened tips to its fingers and toes and climbs onto leaves and low plants at night. It breeds in water held by plants and tree holes. About 2.5cm.",
+    "description": "A very small, reddish-brown toad of the Andaman Islands, only described in 2016. Unlike most toads it has widened tips to its fingers and toes. Behind the eyes it has long, narrow glands. Its tadpoles grow up in small pools of water held by plants. About 2.4cm.",
     "source": "https://en.wikipedia.org/wiki/Blythophryne",
     "wiki_title": "Blythophryne",
-    "unsure": "The source page gives no colours; written partly from general knowledge",
     "photo": "Blythophryne beryet.jpg"
   },
   "Polypedates maculatus": {
@@ -2998,10 +2978,9 @@
     "wiki_title": "Polypedates maculatus"
   },
   "Pseudophilautus wynaadensis": {
-    "description": "A small, slender bush frog of forest and plantations in the southern Western Ghats. Grey, brown or reddish, variable even in one place, with a dark black patch on the upper part of the eardrum. Calls from low bushes on wet nights with a sharp, repeated \"tick\". 2.4-2.8cm.",
+    "description": "A small, slender bush frog of forest, plantations and roadsides in the southern Western Ghats. Grey, brown or reddish, variable even in one place, with small spines on the back. The dark black patch on the upper part of the eardrum is the best clue. Active at night on low plants and very common. 2.4-2.8cm.",
     "source": "https://en.wikipedia.org/wiki/Pseudophilautus_wynaadensis",
-    "wiki_title": "Pseudophilautus wynaadensis",
-    "unsure": "The call is described from general knowledge"
+    "wiki_title": "Pseudophilautus wynaadensis"
   },
   "Polypedates occidentalis": {
     "description": "A brown tree frog of bushes in moist forest on the west side of the Western Ghats. It has a dark hourglass pattern on the back that ends in a trident shape, a large eardrum and a clear fold of skin from the eye to the shoulder. The Chunam Tree Frog has yellow spots on the thighs. Males up to 5.5cm.",
@@ -3064,10 +3043,10 @@
     "wiki_title": "Ghatixalus asterops"
   },
   "Zhangixalus smaragdinus": {
-    "description": "A big, bright green tree frog of the eastern Himalaya and north-east with a white line along the lower lip and side and large, webbed hands and feet. Lives high in the canopy and comes down in the rains to build foam nests on branches above ponds. Among the largest tree frogs of the region. About 7-10cm.",
+    "description": "A big, bright green tree frog of the eastern Himalaya and north-east, with large, webbed hands and feet and a pale lower lip. Lives high in the canopy of wet forest, mostly at 500-2,000m, and comes down in the rains to build foam nests above ponds.",
     "source": "https://en.wikipedia.org/wiki/Zhangixalus_smaragdinus",
     "wiki_title": "Zhangixalus smaragdinus",
-    "unsure": "The source page has no description; written from general knowledge"
+    "unsure": "Wikipedia confirms the habits; the colours were checked only against the photo"
   },
   "Rhacophorus calcadensis": {
     "description": "A tree frog of rainforest in the southern Western Ghats, found from the ground to high in the canopy. Pale greenish brown with mottled sides, webbed fingers and toes, fringes of skin along the arms and legs, and a small pointed spur on each heel. Endangered.",
