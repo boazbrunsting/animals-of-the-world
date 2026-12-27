@@ -366,7 +366,7 @@ log:()=>`<div class="pad" style="padding-top:calc(env(safe-area-inset-top) + 18p
 /* ---------- My Sightings ---------- */
 sightings:()=>{
   const all=[...sightings].sort((a,b)=>b.when.localeCompare(a.when));
-  const tabs=[['time','Chronological'],['category','By Category'],['region','By Region'],['map','Map']];
+  const tabs=[['time','By Date'],['category','By Category'],['region','By Region'],['map','Map']];
   let h='';
   if(sightView==='time'){ let last=''; for(const g of all){ const m=date(g.when,{month:'long',year:'numeric'}); if(m!==last) h+=`<h2 class="month">${last=m}</h2>`; h+=card(g); } }
   if(sightView==='category') for(const [c,n] of [['mammals','Mammals'],['birds','Birds'],['reptiles','Reptiles'],['amphibians','Amphibians']])
