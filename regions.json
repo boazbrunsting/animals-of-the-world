@@ -4,6 +4,12 @@
     {
       "id": "southern-africa",
       "name": "Southern Africa",
+      "color": "#C8704A",
+      "color_on_light": "#9C4522",
+      "cover": {
+        "file": "images/elephant/primary.jpg",
+        "position": "50% 40%"
+      },
       "basemap": "maps/southern-africa.json",
       "bounds": [
         [
@@ -53,11 +59,59 @@
           "Other"
         ]
       },
+      "category_covers": {
+        "mammals": {
+          "file": "images/lion/primary.jpg",
+          "position": "50% 35%",
+          "subcategories": {
+            "Cats": "images/cheetah/primary.jpg",
+            "Canids & hyenas": "images/african-wild-dog/primary.jpg",
+            "Other carnivores": "images/honey-badger/primary.jpg",
+            "Pangolins": "images/pangolin/primary.jpg",
+            "Elephants & hyraxes": "images/elephant/primary.jpg",
+            "Rhinos & horses": "images/plains-zebra/primary.jpg",
+            "Antelope & other ungulates": "images/giraffe/primary.jpg",
+            "Pigs & hippos": "images/warthog/primary.jpg",
+            "Primates": "images/chacma-baboon/primary.jpg",
+            "Rodents & small mammals": "images/cape-ground-squirrel-southern-african-ground-squirrel/primary.jpg",
+            "Bats & shrews": "images/egyptian-fruit-bat/primary.jpg",
+            "Whales, dolphins & seals": "images/short-beaked-common-dolphin/primary.jpg",
+            "Other": "images/aardvark/primary.jpg"
+          }
+        },
+        "birds": {
+          "file": "images/lilac-breasted-roller/primary.jpg",
+          "position": "50% 40%",
+          "subcategories": {
+            "Raptors": "images/african-fish-eagle/primary.jpg",
+            "Owls & nightjars": "images/marsh-owl/primary.jpg",
+            "Gamebirds": "images/helmeted-guineafowl/primary.jpg",
+            "Waterfowl": "images/red-billed-teal/primary.jpg",
+            "Waders": "images/african-jacana/primary.jpg",
+            "Herons, storks & ibises": "images/african-spoonbill/primary.jpg",
+            "Bustards & secretary bird": "images/secretarybird/primary.jpg",
+            "Kingfishers, bee-eaters & rollers": "images/malachite-kingfisher/primary.jpg",
+            "Hornbills, hoopoes & woodpeckers": "images/african-hoopoe/primary.jpg",
+            "Pigeons, parrots & cuckoos": "images/african-green-pigeon/primary.jpg",
+            "Larks & pipits": "images/cape-longclaw/primary.jpg",
+            "Other large/medium passerines": "images/african-paradise-flycatcher/primary.jpg",
+            "Weavers, bishops & finches": "images/blue-waxbill/primary.jpg",
+            "Sunbirds & other small passerines": "images/amethyst-sunbird/primary.jpg",
+            "Other": "images/african-darter/primary.jpg"
+          }
+        }
+      },
       "download_bytes": 19945269
     },
     {
       "id": "india",
       "name": "India",
+      "color": "#E3A02F",
+      "color_on_light": "#855400",
+      "cover": {
+        "file": "images/tiger/primary.jpg",
+        "position": "30% 50%"
+      },
       "basemap": "maps/india.json",
       "bounds": [
         [
@@ -125,6 +179,75 @@
           "Other frogs",
           "Newts & caecilians"
         ]
+      },
+      "category_covers": {
+        "mammals": {
+          "file": "images/asian-elephant/primary.jpg",
+          "position": "50% 25%",
+          "subcategories": {
+            "Cats": "images/fishing-cat/primary.webp",
+            "Canids & hyenas": "images/dhole/primary.webp",
+            "Bears": "images/sloth-bear/primary.webp",
+            "Other carnivores": "images/indian-grey-mongoose/primary.webp",
+            "Pangolins": "images/indian-pangolin/primary.jpg",
+            "Elephants": "images/asian-elephant/primary.jpg",
+            "Rhinos & wild asses": "images/indian-rhinoceros/primary.webp",
+            "Antelope & deer": "images/barasingha/primary.webp",
+            "Wild cattle & goats": "images/gaur/primary.jpg",
+            "Pigs": "images/wild-boar/primary.webp",
+            "Primates": "images/bengal-sacred-langur/primary.webp",
+            "Rodents & small mammals": "images/three-striped-palm-squirrel/primary.webp",
+            "Bats & shrews": "images/greater-short-nosed-fruit-bat/primary.webp",
+            "Dolphins & dugong": "images/indian-ocean-humpback-dolphin/primary.jpg"
+          }
+        },
+        "birds": {
+          "file": "images/white-throated-kingfisher/primary.webp",
+          "position": "50% 45%",
+          "subcategories": {
+            "Raptors": "images/black-kite/primary.jpg",
+            "Owls & nightjars": "images/spotted-owlet/primary.webp",
+            "Gamebirds": "images/indian-peafowl/primary.jpg",
+            "Waterfowl": "images/indian-spot-billed-duck/primary.webp",
+            "Waders": "images/river-lapwing/primary.webp",
+            "Gulls & terns": "images/river-tern/primary.webp",
+            "Herons, storks & ibises": "images/black-crowned-night-heron/primary.jpg",
+            "Bustards": "images/great-indian-bustard/primary.jpg",
+            "Kingfishers, bee-eaters & rollers": "images/white-throated-kingfisher/primary.webp",
+            "Hornbills, hoopoes & woodpeckers": "images/coppersmith-barbet/primary.webp",
+            "Pigeons, parrots & cuckoos": "images/rose-ringed-parakeet/primary.webp",
+            "Larks, pipits & wagtails": "images/western-yellow-wagtail/primary.jpg",
+            "Flycatchers & chats": "images/oriental-magpie-robin/primary.webp",
+            "Babblers & laughingthrushes": "images/jungle-babbler/primary.webp",
+            "Other large/medium passerines": "images/common-myna/primary.jpg",
+            "Weavers, sparrows & munias": "images/baya-weaver/primary.webp",
+            "Sunbirds & other small passerines": "images/purple-sunbird/primary.webp",
+            "Other": "images/common-moorhen/primary.jpg"
+          }
+        },
+        "reptiles": {
+          "file": "images/king-cobra/primary.webp",
+          "position": "50% 18%",
+          "subcategories": {
+            "Vipers, cobras & kraits": "images/king-cobra/primary.webp",
+            "Other snakes": "images/indian-vine-snake/primary.jpg",
+            "Crocodiles & gharials": "images/gharial/primary.jpg",
+            "Turtles & tortoises": "images/indian-star-tortoise/primary.jpg",
+            "Geckos": "images/northern-house-gecko/primary.webp",
+            "Other lizards": "images/rock-dragon/primary.webp"
+          }
+        },
+        "amphibians": {
+          "file": "images/indus-valley-bullfrog/primary.jpg",
+          "position": "50% 30%",
+          "subcategories": {
+            "Toads": "images/asian-common-toad/primary.webp",
+            "Tree & bush frogs": "images/malabar-gliding-frog/primary.jpg",
+            "Narrow-mouthed frogs": "images/painted-globular-frog/primary.webp",
+            "Other frogs": "images/indus-valley-bullfrog/primary.jpg",
+            "Newts & caecilians": "images/peninsular-caecilian/primary.webp"
+          }
+        }
       },
       "download_bytes": 22052013
     }

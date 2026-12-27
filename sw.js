@@ -1,13 +1,14 @@
 /* Service worker for "Animals of the World".
  *
  * Three caches:
- *  - SHELL_CACHE: the app itself (HTML/manifest/icons) + species.json and
- *    regions.json. Replaced as a whole whenever CACHE_VERSION changes.
+ *  - SHELL_CACHE: the app itself (HTML/manifest/icons/fonts) + species.json,
+ *    regions.json, the world map and the regions' cover photos. Replaced as
+ *    a whole whenever CACHE_VERSION changes.
  *  - IMAGE_CACHE: the pictures and offline basemaps of regions. Nothing is
  *    fetched for a region until the user opens or downloads it. From then on
- *    its thumbnails, distribution maps and basemap are fetched, and any that
- *    failed are retried on later app starts. Larger photos are added as
- *    species pages are viewed, or all at once via the buttons in Settings.
+ *    its thumbnails, distribution maps, basemap and the photos on the category
+ *    tiles are fetched, and any that failed are retried on later app starts.
+ *    Other photos are added as they are viewed, or all at once via the buttons in Settings.
  *  - STATE_CACHE: the list of opened regions, written by the page.
  *
  * Bump CACHE_VERSION on any deploy that changes the app, species.json or
@@ -18,7 +19,7 @@
  * or basemap is therefore never re-fetched once saved, so when replacing an
  * existing one, give the new one a new filename.
  */
-const CACHE_VERSION = 'v13';
+const CACHE_VERSION = 'v14';
 const SHELL_CACHE = `wildlog-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = 'wildlog-images'; // same names as in index.html
 const STATE_CACHE = 'wildlog-state';
@@ -37,15 +38,20 @@ const SHELL_FILES = [
   'icons/globe-180.png',
   'icons/globe-192.png',
   'icons/globe-512.png',
-  'icons/header-world.png',
-  'icons/header-southern-africa.png',
-  'icons/header-india.png',
+  'fonts/newsreader-latin-opsz-normal.woff2',
+  'fonts/newsreader-latin-wght-italic.woff2',
+  'maps/world.json',
+  // The cover photo of each region, for the start screen (see regions.json).
+  'images/elephant/primary.jpg',
+  'images/tiger/primary.jpg',
   'vendor/leaflet/leaflet.js',
   'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/marker-icon.png',
   'vendor/leaflet/images/marker-icon-2x.png',
   'vendor/leaflet/images/marker-shadow.png',
 ];
+
+const SHELL_URLS = new Set(SHELL_FILES.map(f => new URL(f, self.registration.scope).href));
 
 const SAVED_FOLDERS = ['images/', 'maps/'].map(f => new URL(f, self.registration.scope).href);
 const isSavedKind = url => SAVED_FOLDERS.some(f => url.startsWith(f));
@@ -61,7 +67,7 @@ async function adoptOldImages() {
     if (!/^wildlog-(shell|photos)-/.test(name) || name === SHELL_CACHE) continue;
     const old = await caches.open(name);
     for (const req of await old.keys()) {
-      if (!isSavedKind(req.url) || have.has(req.url)) continue;
+      if (!isSavedKind(req.url) || SHELL_URLS.has(req.url) || have.has(req.url)) continue;
       const res = await old.match(req);
       if (res) {
         await images.put(req.url, res);
@@ -86,7 +92,7 @@ async function openedRegions() {
   return (await images.keys()).length ? ['southern-africa'] : [];
 }
 
-// Fetch whichever thumbnails and maps of opened regions aren't saved yet.
+// Fetch whichever thumbnails, maps and tile photos of opened regions aren't saved yet.
 // Failures are left for the next app start.
 async function fillSmallImages() {
   const opened = await openedRegions();
@@ -95,7 +101,11 @@ async function fillSmallImages() {
   if (!opened.length || !species || !config) return;
   const files = new Set();
   for (const r of (await config.json()).regions) {
-    if (opened.includes(r.id)) files.add(r.basemap);
+    if (!opened.includes(r.id)) continue;
+    files.add(r.basemap);
+    for (const cover of Object.values(r.category_covers)) {
+      for (const f of [cover.file, ...Object.values(cover.subcategories)]) files.add(f);
+    }
   }
   for (const s of await species.json()) {
     for (const id of opened) {

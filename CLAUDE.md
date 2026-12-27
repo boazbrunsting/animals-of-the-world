@@ -14,14 +14,15 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   current GPS / pick-on-map / manual lat-long, set date & time, add notes, and
   attach a photo from the camera roll (or camera).
 - **Edit/delete** existing sightings.
-- **My Sightings**: a Pokédex of species seen, with four views: Chronological (full
-  log), By Category (species seen, with counts), By Region and Map View (a dot per sighting on an
-  offline map).
+- **My Sightings**: a Pokédex of species seen, with four views: By Date (full
+  log), By Category (species seen, with counts; sections fold), By Region and Map (a dot per
+  sighting on an offline, zoomable map, with a drop-down to go to a region or the whole world).
 - **Search**: in the guide and on the log screen, within the open/chosen region.
 - **Backup**: in Settings, a "Full backup" (.zip with a data file and separate photo
   files) or "Quick backup" (the same without photos). All older backups still import.
-- **Offline**: service worker caches the app and data, plus the thumbnails and maps
-  of regions the user has opened. Settings has "Download all" and a download (with
+- **Light mode**: a switch in Settings, for bright sun. Dark is the default.
+- **Offline**: service worker caches the app and data, plus the thumbnails, maps and
+  tile photos of regions the user has opened. Settings has "Download all" and a download (with
   its size) and remove button per region. Unopened regions are never downloaded by
   themselves; removing a download never touches sightings.
 
@@ -32,9 +33,11 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   storage by providing the same functions, so never use IndexedDB or localStorage for
   user data anywhere else.
 - `backup.js` — `Backup`, makes and imports backups (format described at the top).
-- `regions.json` — the regions: name, subcategory order, map bounds, offline basemap,
-  download size (written by the build scripts). Adding a region also needs
-  `icons/header-<region>.png` (listed in `sw.js`).
+- `regions.json` — the regions: name, accent colour (and a darker one for text in light
+  mode), subcategory order, cover photos, map bounds, offline basemap, download size
+  (written by the build scripts). Every category and subcategory needs a cover photo
+  there, and the region's own cover must also be listed in `sw.js`.
+- `fonts/` — Newsreader (SIL Open Font License), the serif for names and titles.
 - `species.json` — all species, **one entry per species** however many regions it
   lives in. `regions` in the entry holds what differs per region: subcategory, map,
   and sometimes a local common name or an extra note. Species are matched at species
@@ -52,7 +55,8 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
   and `--sizes` redo just that part. Maps are marked `approximate` when iNaturalist
   hides the exact locations of most records.
 - `maps/<region>.json` — offline vector basemaps for Map View, built from
-  Natural Earth (public domain) by `scripts/build_basemap.py`.
+  Natural Earth (public domain) by `scripts/build_basemap.py`. `world.json` is the
+  coarse map behind them and comes with the app itself.
 - `sw.js` — bump `CACHE_VERSION` when the app, species.json or regions.json changes.
   Saved pictures and maps are never re-fetched: a replaced one needs a new filename.
 
@@ -89,15 +93,20 @@ Pokédex." Built to work fully offline in the bush and to be shared with friends
 - Offline-first: everything the field user needs must work with no signal (maps for
   *picking* a location are the one online-only feature).
 - Paths must be **relative** (hosted from a GitHub Pages sub-path), and nothing may
-  depend on the repo name: it will be renamed to "animals-of-the-world".
-- No emojis in the UI. Dark-green theme; sand on dark green icons: a globe for the
-  app and region screen, Africa inside Southern Africa, India inside India.
-  The header title follows along: "Animals of the World", "Animals of Southern
-  Africa", "Animals of India".
+  depend on the repo name (renamed from "animals-southern-africa" in December 2026).
+- No emojis in the UI. Warm charcoal theme (chosen by Boaz, December 2026): sand only for
+  buttons, links and what is selected; **green only to mark species the user has seen**;
+  each region its own accent (terracotta for Southern Africa, saffron for India). Light
+  mode uses darker versions of these, since they are too pale on white. Colours are the
+  CSS variables at the top of `index.html`. Large photo tiles for regions and categories,
+  full-width photo on species pages. The distribution maps are still dark-green pictures;
+  an SVG filter (`setMapColors`) recolours them on screen, so build new ones in the same green.
+- The app icon is a sand globe on dark green. (`icons/header-*.png` are no longer shown.)
 - Do not commit secrets (relevant once a backend is added — use host env vars).
 
 ## Hosting
 - Public GitHub repo → **GitHub Pages**, served from `main` / root.
+  Live at https://boazbrunsting.github.io/animals-of-the-world/
 - Workflow: change → commit → `git push` → live site updates automatically.
 
 ## Scope & roadmap

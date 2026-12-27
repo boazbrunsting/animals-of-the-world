@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#1f3d2b">
+<meta name="theme-color" content="#1A1816">
 <title>Animals of the World</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/globe-192.png">
@@ -13,12 +13,32 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="World Animals">
 <style>
+  @font-face{font-family:Newsreader; src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2"); font-weight:200 800; font-style:normal; font-display:block}
+  @font-face{font-family:Newsreader; src:url(fonts/newsreader-latin-wght-italic.woff2) format("woff2"); font-weight:200 800; font-style:italic; font-display:block}
+  /* --sand is for buttons, links and what is selected; --seen (green) only marks
+     species the user has seen. --region and --region-text are the colour of the
+     open region, set in render(); inside .of-region they are that region's. */
   :root{
-    --bg:#0f1a12; --card:#182619; --card2:#20321f; --line:#2c4029;
-    --ink:#eaf0e6; --muted:#9fb39a; --accent:#7bbf5a; --accent2:#e0a83c;
-    --danger:#d16a5a; --radius:16px;
+    --bg:#1A1816; --card:#26221E; --raised:#332E28; --line:#3B352E;
+    --ink:#F3ECE0; --muted:#B0A596; --sand:#D8B98A; --on-sand:#1A1816;
+    --seen:#7BBF5A; --on-seen:#14200D; --danger:#F08A7C;
+    --region:#D8B98A; --region-dark:#D8B98A; --region-light:#77531B; --region-text:var(--region-dark);
+    --serif:Newsreader,Georgia,serif;
+    color-scheme:dark;
   }
+  /* For bright sun: darker versions of the same colours, because sand, green and
+     the region colours are too pale to read on white. */
+  :root[data-theme=light]{
+    --bg:#FAF7F1; --card:#FFFFFF; --raised:#EFE8DB; --line:#D3C8B5;
+    --ink:#1A1816; --muted:#5C5347; --sand:#77531B; --on-sand:#FFFFFF;
+    --seen:#3A7520; --on-seen:#FFFFFF; --danger:#A92F20;
+    --region-text:var(--region-light);
+    color-scheme:light;
+  }
+  .of-region{--region-text:var(--region-dark)}
+  :root[data-theme=light] .of-region{--region-text:var(--region-light)}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  [hidden]{display:none!important}
   /* min-height, NOT height: body has explicit padding-bottom below to clear
      the fixed nav, and a hard `height` combined with content taller than the
      viewport makes that padding get buried under the overflowing content
@@ -26,172 +46,225 @@
      spills past a height-capped box's own padding" trap. min-height still
      fills short viewports but lets the box grow for taller ones. */
   html,body{margin:0;min-height:100%}
+  html{background:var(--bg); -webkit-text-size-adjust:100%}
   body{
     background:var(--bg); color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    /* nav's own content is ~58px (8px top pad + button + 8px base bottom
-       pad); add its safe-area inset plus a 24px buffer so the last row of
-       any list clears the fixed nav bar, home indicator included */
-    padding-bottom:calc(58px + 24px + env(safe-area-inset-bottom));
-    line-height:1.4;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:16px; line-height:1.5;
+    /* nav's own content is ~62px; add its safe-area inset plus a 24px buffer so
+       the last row of any list clears the fixed nav bar, home indicator included */
+    padding-bottom:calc(62px + 24px + env(safe-area-inset-bottom));
   }
-  header{
-    position:sticky; top:0; z-index:5; background:linear-gradient(180deg,#16281a,#0f1a12);
-    padding:calc(14px + env(safe-area-inset-top)) 16px 12px; border-bottom:1px solid var(--line);
-    display:flex; align-items:center; gap:10px;
-  }
-  header .logo{width:28px; height:28px; border-radius:7px; display:block; flex-shrink:0}
-  header h1{font-size:17px; margin:0; font-weight:700; letter-spacing:.3px; flex:1}
-  header button.icon{background:none;border:none;color:var(--muted);font-size:13px;padding:6px 4px;cursor:pointer;font-family:inherit}
-  main{padding:16px; max-width:640px; margin:0 auto}
-  h2{font-size:15px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin:20px 0 10px}
-  .grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
-  .card{
-    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-    padding:16px; cursor:pointer; transition:.15s; display:block; width:100%; text-align:left; color:inherit;
-  }
-  .card:active{transform:scale(.98); background:var(--card2)}
-  .cat{display:flex; flex-direction:column; gap:6px; align-items:flex-start}
-  .cat .name{font-weight:600}
-  .cat .count{font-size:12px; color:var(--muted)}
-  .region{align-items:center; text-align:center; padding:20px 12px}
-  .region img{width:88px; height:88px; border-radius:20px; margin-bottom:6px}
-  .row{
-    display:flex; align-items:center; gap:12px; padding:13px 14px; background:var(--card);
-    border:1px solid var(--line); border-radius:14px; margin-bottom:10px; cursor:pointer; width:100%; text-align:left; color:inherit;
-  }
-  .row:active{background:var(--card2)}
-  .row .thumb{
-    width:40px; height:40px; border-radius:9px; overflow:hidden; flex-shrink:0;
-    background:var(--card2); display:flex; align-items:center; justify-content:center;
-  }
-  .row .thumb img{width:100%; height:100%; object-fit:cover; transform:scale(2); transform-origin:center; display:block}
-  .row .thumb.placeholder{border:1px solid var(--line)}
-  .row .info{flex:1; min-width:0}
-  .row .info .n{font-weight:600}
-  .row .info .s{font-size:12.5px; color:var(--muted); font-style:italic}
-  .row .badge{background:var(--accent); color:#0c1a08; font-size:12px; font-weight:700; border-radius:20px; padding:3px 9px; white-space:nowrap}
-  .row .chev{color:var(--muted); font-size:18px}
-  .hero{display:flex; align-items:center; gap:14px; margin-bottom:6px}
-  .hero .n{font-size:22px; font-weight:700}
-  .hero .s{font-style:italic; color:var(--muted)}
-  .pill{display:inline-block; background:var(--card2); border:1px solid var(--line); color:var(--muted); font-size:12px; padding:3px 10px; border-radius:20px; margin-right:6px}
-  .pill.venom{background:var(--danger); border-color:var(--danger); color:#1d0905; font-weight:700}
-  .pill.venom.mild{background:none; color:var(--danger); font-weight:600}
-  .row .venom{color:var(--danger); font-size:12px; font-weight:700; margin-left:6px; white-space:nowrap}
-  p.blurb{color:#d5e0cf}
-  .btn{
-    display:block; width:100%; border:none; border-radius:14px; padding:15px; font-size:16px; font-weight:700;
-    background:var(--accent); color:#0c1a08; cursor:pointer; margin:10px 0;
-  }
-  .btn:active{filter:brightness(.92)}
-  .btn.secondary{background:var(--card2); color:var(--ink); border:1px solid var(--line)}
-  .btn.ghost{background:none; color:var(--accent); border:1px solid var(--line)}
-  .back{background:none;border:none;color:var(--accent);font-size:15px;padding:6px 0;margin-bottom:6px;cursor:pointer}
-  label{display:block; font-size:13px; color:var(--muted); margin:14px 0 6px}
-  input,textarea,select{
-    width:100%; background:var(--card); border:1px solid var(--line); border-radius:12px;
-    color:var(--ink); padding:12px; font-size:16px; font-family:inherit;
-  }
-  textarea{min-height:90px; resize:vertical}
-  .gps{display:flex; gap:10px; align-items:center}
-  .gps .val{flex:1; font-size:13px; color:var(--muted); background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px}
-  .gps .val.ok{color:var(--accent)}
-  .sighting{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:10px}
-  .sighting .meta{font-size:12.5px; color:var(--muted); display:flex; gap:10px; flex-wrap:wrap; margin-bottom:4px}
-  .sighting img{width:100%; border-radius:10px; margin-top:8px; display:block; background:var(--card2)}
-  .empty{color:var(--muted); text-align:center; padding:40px 20px}
-  /* belt-and-suspenders alongside body's own padding-bottom above: a real,
-     non-fixed block sitting after all page content, so there's guaranteed
-     clear space above the fixed nav regardless of any overflow/height quirk */
+  button,input,textarea,select{font:inherit; color:inherit}
+  button{background:none; border:0; padding:0; text-align:left; cursor:pointer}
+  img{display:block}
+  h1,h2,h3,p,figure{margin:0}
+  h1,h2,h3{font-family:var(--serif); font-weight:500; line-height:1.1; text-wrap:balance}
+  h1{font-size:36px; letter-spacing:-.01em}
+  h2{font-size:24px; margin:32px 0 12px}
+  svg.icon{width:24px; height:24px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+  :focus-visible{outline:2px solid var(--sand); outline-offset:2px}
+  main{max-width:640px; margin:0 auto}
+  .pad{padding:8px 16px 16px}
+  .pad.top{padding-top:calc(env(safe-area-inset-top) + 14px)}
+  /* iPhones draw the clock in white over the app, so it needs a dark strip there */
+  :root[data-theme=light] body::before{content:''; position:fixed; z-index:8; inset:0 0 auto; height:env(safe-area-inset-top); background:#1A1816}
+
+  /* top bars */
+  .bar{position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:8px; background:var(--bg); padding:calc(env(safe-area-inset-top) + 6px) 16px 6px; min-height:calc(env(safe-area-inset-top) + 56px)}
+  .bar.region{border-bottom:3px solid var(--region)}
+  .bar.home{padding-top:calc(env(safe-area-inset-top) + 14px)}
+  .bar.home h1{font-size:33px}
+  .settings{margin:0 -10px 0 auto; width:44px; height:44px; display:grid; place-items:center; color:var(--sand); flex:none}
+  .headline{display:flex; align-items:center; justify-content:space-between}
+  .link{color:var(--sand); font-weight:600; min-height:44px; display:inline-flex; align-items:center; gap:4px; text-decoration:none}
+  .link svg.icon{width:20px; height:20px; margin-left:-5px}
+  .link.danger{color:var(--danger)}
+  .title{margin:6px 0 18px}
+  /* one line, always as tall as the titles without a count; fitTitle() shrinks long names */
+  .title.counted{display:flex; align-items:baseline; gap:10px; height:39.6px; white-space:nowrap}
+  .title.counted h1{line-height:39.6px; text-wrap:nowrap; flex:none}
+  .title.counted span{color:var(--muted); font-size:15px}
+
+  /* photo tiles */
+  .tile{position:relative; display:block; width:100%; overflow:hidden; border-radius:18px; background:var(--card); isolation:isolate}
+  .tile img{width:100%; height:100%; object-fit:cover; object-position:50% 30%}
+  .tile:active img{filter:brightness(.85)}
+  .tile+.tile{margin-top:14px}
+  .tile.big{border:1px solid var(--line)}
+  .tile.big img{height:238px}
+  .tile.big .plate{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px 15px; background:var(--region-dark); color:#1A1816}
+  .tile.big h2{margin:0; font-size:29px}
+  .tile.big .plate span{font-size:14px; font-weight:600; white-space:nowrap}
+  .tile.cat{height:196px}
+  .tile .over{position:absolute; inset:auto 0 0; padding:64px 16px 14px; color:#fff; background:linear-gradient(transparent,#1a181699 45%,#1a1816e8)}
+  .tile .over h3{font-size:30px}
+  .tile .over p{font-size:14px; color:#F3ECE0; margin-top:2px}
+  .groups{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .groups .tile{height:184px; margin:0; border-radius:16px}
+  .groups .over{padding:56px 12px 11px}
+  .groups .over h3{font-size:20px; line-height:1.08}
+
+  /* species rows */
+  .row{display:flex; align-items:center; gap:14px; width:100%; padding:10px 0; border-bottom:1px solid var(--line)}
+  .row:active{background:var(--card)}
+  .row .pic{position:relative; flex:none; width:104px; height:84px; border-radius:12px; background:var(--card) center 30%/cover}
+  .row .pic img{width:100%; height:100%; object-fit:cover; object-position:50% 30%; border-radius:12px}
+  .row .txt{flex:1; min-width:0}
+  .row h3{font-size:21px}
+  .sci{font-family:var(--serif); font-style:italic; color:var(--muted)}
+  .row .sci{font-size:15.5px; line-height:1.3; margin-top:2px}
+  .seen{color:var(--seen); font-size:14px; font-weight:600; display:flex; align-items:center; gap:5px; margin-top:3px}
+  .seen svg.icon{width:16px; height:16px; stroke-width:2.6}
+  .tick{position:absolute; right:-6px; bottom:-6px; width:26px; height:26px; border-radius:50%; background:var(--seen); color:var(--on-seen); border:3px solid var(--bg); display:grid; place-items:center}
+  .tick svg.icon{width:13px; height:13px; stroke-width:3.4}
+  .venom{display:flex; width:fit-content; align-items:center; gap:5px; color:var(--danger); font-size:14px; font-weight:700; margin-top:3px}
+  .venom svg.icon{width:16px; height:16px; stroke-width:2}
+  .venom.mild{font-weight:500}
+
+  /* species page */
+  .hero{position:relative; background:var(--card)}
+  .hero img{width:100%; height:auto; aspect-ratio:auto 3/2; max-height:min(116vw,560px); object-fit:cover; object-position:50% 30%}
+  .round{position:absolute; left:12px; top:calc(env(safe-area-inset-top) + 8px); width:44px; height:44px; border-radius:50%; background:#1a1816c7; color:#F3ECE0; display:grid; place-items:center}
+  .round svg.icon{margin-left:-3px}
+  .credit{font-size:12px; line-height:1.4; color:var(--muted); padding:6px 16px 0; overflow-wrap:anywhere}
+  .credit a{color:inherit}
+  .species h1{font-size:40px; margin-top:12px; overflow-wrap:break-word}
+  .species>.sci{font-size:20px; margin-top:4px}
+  .facts{display:flex; flex-wrap:wrap; gap:4px 18px; margin-top:10px; font-size:15px}
+  .facts .seen,.facts .venom{font-size:15px; margin:0}
+  .facts .where{color:var(--region-text); font-weight:600}
+  .species .blurb{font-size:17px; line-height:1.55; margin:18px 0}
+  .species>.btn{margin:22px 0 0}
+  .bleed{margin:0 -16px}
+  .bleed img{width:100%; height:auto; aspect-ratio:auto 3/2}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .pair img{width:100%; height:150px; object-fit:cover; border-radius:12px; background:var(--card)}
+  .pair b{display:block; font-size:15px; margin-top:6px}
+  .pair .credit{padding:0}
+  .dist{border-radius:16px; overflow:hidden; border:1px solid var(--line); background:var(--card)}
+  .dist img{width:100%; height:auto; aspect-ratio:auto 1; filter:url(#recolour)}
+  .note{font-size:14px; line-height:1.45; color:var(--muted)}
+  .flag{font-size:14px; font-weight:600; margin-top:8px}
+  .empty{color:var(--muted); padding:12px 0 20px}
+
+  /* buttons and fields */
+  .btn{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; min-height:52px; padding:12px 16px; margin:10px 0; border-radius:14px; background:var(--sand); color:var(--on-sand); font-weight:700; text-align:center; text-decoration:none}
+  .btn:active{filter:brightness(.9)}
+  .btn:disabled{opacity:.6}
+  .btn.line{background:none; color:var(--sand); border:1.5px solid var(--sand); font-weight:600}
+  .btn.line.danger{color:var(--danger); border-color:var(--danger)}
+  label,.lab{display:block; font-size:15px; font-weight:600; margin:22px 0 8px}
+  .field{width:100%; max-width:100%; min-width:0; min-height:48px; padding:11px 14px; font-size:16px; background:var(--card); border:1px solid var(--line); border-radius:12px; -webkit-appearance:none; appearance:none; margin:0}
+  .field::placeholder{color:var(--muted); opacity:1}
+  .field::-webkit-date-and-time-value{text-align:left}
+  textarea.field{min-height:96px; resize:vertical; display:block}
+  .pick{position:relative}
+  .pick select{padding-right:44px; font-weight:600; text-overflow:ellipsis}
+  .pick svg.icon{position:absolute; right:13px; top:14px; width:20px; height:20px; color:var(--sand); pointer-events:none}
+  .search{position:relative; margin-bottom:16px}
+  .search svg.icon{position:absolute; left:14px; top:14px; width:20px; height:20px; color:var(--muted)}
+  .search input{padding-left:42px}
+  .picked{display:flex; align-items:center; gap:14px; width:100%; padding:10px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .picked img{width:76px; height:62px; object-fit:cover; object-position:50% 30%; border-radius:9px; flex:none}
+  .picked h3{font-size:20px}
+  .picked .txt{flex:1; min-width:0}
+  .picked .change{color:var(--sand); font-weight:600; padding-right:6px}
+  .three{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:10px}
+  .three .btn{margin:0; min-height:48px; padding:6px; font-size:14.5px}
+  .coords{font-variant-numeric:tabular-nums; margin-bottom:6px}
+  .coords.none{color:var(--muted)}
+  .loc-panel{margin-top:12px; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:14px}
+  .loc-panel .btn{margin:12px 0 0}
+  .loc-panel .field{background:var(--bg)}
+  .loc-panel label{margin-top:0}
+  .pick-map{height:280px; border-radius:12px; overflow:hidden; background:var(--raised); margin-bottom:10px; isolation:isolate}
+  .two{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  .photo-preview{width:100%; border-radius:14px; background:var(--card)}
+  #save-btn{margin-top:28px}
+  .seg{display:flex; padding:3px; margin-bottom:4px; border-radius:13px; background:var(--card); border:1px solid var(--line)}
+  .seg button{flex:1 1 0; min-width:0; min-height:44px; border-radius:10px; text-align:center; font-size:13px; letter-spacing:-.01em; font-weight:600; color:var(--muted); padding:0 1px; white-space:nowrap}
+  .seg button[aria-pressed=true]{background:var(--sand); color:var(--on-sand)}
+  @media(max-width:350px){ .seg{flex-wrap:wrap} .seg button{flex-basis:50%} }
+
+  /* my sightings */
+  .nums{display:flex; gap:32px; margin:22px 0}
+  .nums b{display:block; font:500 44px/1 var(--serif); font-variant-numeric:lining-nums}
+  .nums span{font-size:14px; color:var(--muted)}
+  .month{font-size:22px; margin:26px 0 10px}
+  .sighting{background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; margin-bottom:12px}
+  .sighting .go{display:block; width:100%}
+  .sighting img{width:100%; height:auto; background:var(--raised)}
+  .sighting .go img{height:190px; object-fit:cover; object-position:50% 30%}
+  .sighting .body{padding:13px 16px 4px}
+  .sighting h3{font-size:23px; overflow-wrap:anywhere}
+  .sighting .meta{font-size:14px; color:var(--muted); margin-top:3px}
+  .sighting .meta b{font-weight:600; color:var(--region-text)}
+  .sighting p{margin-top:8px; white-space:pre-line; overflow-wrap:anywhere}
+  .sighting .acts{display:flex; gap:22px; padding:0 16px 2px}
+  .sighting .flag{padding:12px 16px 0; margin:0}
+  .fold summary{display:flex; align-items:center; gap:10px; cursor:pointer; list-style:none; min-height:48px; border-bottom:1px solid var(--line)}
+  .fold summary::-webkit-details-marker{display:none}
+  .fold summary .count{margin-left:auto; font-size:14px; color:var(--muted); white-space:nowrap}
+  .fold summary svg.icon{width:20px; height:20px; color:var(--sand); transition:transform .15s}
+  .fold[open]>summary svg.icon{transform:rotate(180deg)}
+  .fold.cat-fold{margin-top:22px}
+  .fold.cat-fold>summary h2{margin:0}
+  .fold.sub-fold>summary{font-weight:600}
+  .fold .sighting{margin-top:12px}
+  /* isolation keeps Leaflet's high z-indexes from covering the bars */
+  .dex-map{height:min(50vh,520px); min-height:300px; border-radius:16px; border:1px solid var(--line); overflow:hidden; isolation:isolate; margin:12px 0 8px}
+  .dex-map.leaflet-container{background:var(--sea); font-family:inherit}
+  .dex-map,.dex-map *{--sea:#1D2426}
+  :root[data-theme=light] .dex-map,:root[data-theme=light] .dex-map *{--sea:#DCE6E6}
+  .dex-map .leaflet-bar a{background:var(--card); color:var(--sand); border-color:var(--line)}
+  .dex-map .leaflet-bar a.leaflet-disabled{background:var(--raised); color:var(--muted)}
+  .map-label{white-space:nowrap; pointer-events:none; text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
+  .map-label span{position:absolute; transform:translate(-50%,-50%); font-size:11px; color:var(--ink)}
+  .map-label.country span{font-weight:600; font-size:12px; color:var(--muted)}
+  .map-label.town span{transform:translate(5px,-50%)}
+  .map-label.town::before{content:''; position:absolute; width:4px; height:4px; margin:-2px; border-radius:50%; background:var(--muted)}
+
+  /* settings */
+  .set{display:flex; align-items:center; gap:16px; width:100%; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px}
+  .set b{display:block}
+  .set small{display:block; font-size:14px; color:var(--muted)}
+  .switch{margin-left:auto; flex:none; width:54px; height:32px; border-radius:16px; background:var(--raised); border:1.5px solid var(--muted); position:relative; transition:background .15s}
+  .switch::after{content:''; position:absolute; left:3px; top:3px; width:23px; height:23px; border-radius:50%; background:var(--muted); transition:transform .15s}
+  [aria-checked=true] .switch{background:var(--sand); border-color:var(--sand)}
+  [aria-checked=true] .switch::after{background:var(--on-sand); transform:translateX(22px)}
+  .box{padding:16px; margin:12px 0; background:var(--card); border:1px solid var(--line); border-radius:16px}
+  .box .btn{margin:12px 0 0}
+  .usage{display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid var(--line)}
+  .usage+.note{margin-top:8px}
+  .problem{max-width:608px; margin:16px auto; padding:14px; border:1px solid var(--danger); border-radius:14px; background:var(--card); font-size:15px}
+  .problem b{color:var(--danger)}
+  body>.problem{margin:0 auto; border-radius:0; padding-top:calc(env(safe-area-inset-top) + 14px)}
+
   .nav-spacer{height:24px}
-  nav{
-    position:fixed; bottom:0; left:0; right:0; background:#13221420; backdrop-filter:blur(12px);
-    background:#152416; border-top:1px solid var(--line); display:flex;
-    padding:8px 0 calc(8px + env(safe-area-inset-bottom));
-  }
-  nav button{flex:1; background:none; border:none; color:var(--muted); font-size:13px; font-weight:600; cursor:pointer; padding:12px 4px; font-family:inherit}
-  nav button.active{color:var(--accent)}
-  .toast{position:fixed; bottom:96px; left:50%; transform:translateX(-50%); background:var(--accent); color:#0c1a08; font-weight:700; padding:12px 20px; border-radius:30px; opacity:0; transition:.3s; z-index:20; pointer-events:none}
+  nav{position:fixed; z-index:6; bottom:0; left:0; right:0; display:flex; background:var(--card); border-top:1px solid var(--line); padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+  nav button{flex:1; min-height:50px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; color:var(--muted); font-size:12px; font-weight:600}
+  nav button[aria-current=page]{color:var(--sand)}
+  .toast{position:fixed; bottom:calc(84px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); width:max-content; max-width:calc(100% - 32px); background:var(--ink); color:var(--bg); font-size:15px; font-weight:600; padding:13px 18px; border-radius:14px; opacity:0; transition:opacity .3s; z-index:20; pointer-events:none}
   .toast.show{opacity:1}
   .fade{animation:fade .2s}
-  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
-  .search{margin-bottom:12px}
-  .search-results{margin-bottom:10px}
-  .search-result{
-    display:flex; justify-content:space-between; align-items:center; gap:10px; width:100%;
-    text-align:left; background:var(--card); border:1px solid var(--line); border-radius:10px;
-    padding:10px 12px; margin-bottom:6px; cursor:pointer; color:inherit; font-family:inherit; font-size:14px;
-  }
-  .search-result:active{background:var(--card2)}
-  .search-result .s{color:var(--muted); font-size:12px; font-style:italic; margin-left:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .search-result.hint{color:var(--muted); cursor:default}
-  small.note{color:var(--muted); font-size:12px}
-  .photo-row{display:flex; gap:10px; flex-wrap:wrap; margin:12px 0}
-  figure.photo{flex:1; min-width:140px; margin:0}
-  figure.photo img{width:100%; display:block; border-radius:12px; background:var(--card)}
-  .photo-label{font-size:12px; font-weight:700; color:var(--ink); margin-top:5px}
-  .credit{font-size:11px; color:var(--muted); margin-top:2px; line-height:1.3}
-  .credit a{color:var(--muted)}
-  .map-img{width:220px; max-width:70%; display:block; border-radius:12px; margin:6px 0; background:var(--card)}
-  .flag{font-size:12px; color:var(--accent2)}
-  .loc-btns{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
-  .loc-btns .btn{flex:1; min-width:120px; width:auto; margin:0; padding:11px}
-  .loc-panel{margin-top:12px; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:14px}
-  .pick-map{height:280px; border-radius:12px; overflow:hidden; background:var(--card2)}
-  .manual-row{display:flex; gap:10px}
-  .manual-row > div{flex:1}
-  .seg{display:flex; gap:2px; padding:4px; margin-bottom:16px; background:var(--card); border:1px solid var(--line); border-radius:14px}
-  .seg button{flex:1 1 auto; background:none; border:none; border-radius:10px; color:var(--muted); font-size:12.5px; font-weight:600; font-family:inherit; padding:11px 3px; cursor:pointer; white-space:nowrap}
-  @media (max-width:359px){ .seg{display:grid; grid-template-columns:1fr 1fr} }
-  .seg button[aria-pressed=true]{background:var(--accent); color:#0c1a08}
-  .fold summary{display:flex; align-items:center; gap:10px; cursor:pointer; list-style:none; padding:13px 14px; margin-bottom:10px; font-weight:600}
-  .fold summary::-webkit-details-marker{display:none}
-  .fold summary .count{margin-left:auto; font-size:12px; font-weight:400; color:var(--muted)}
-  .fold summary::after{content:'›'; color:var(--muted); font-size:18px; line-height:1; transition:transform .15s}
-  .fold[open]>summary::after{transform:rotate(90deg)}
-  .fold.cat-fold>summary{padding:10px 2px; margin-bottom:6px; font-size:17px; font-weight:700}
-  .fold.sub-fold>summary{background:var(--card); border:1px solid var(--line); border-radius:14px}
-  .fold.sub-fold>.fold-body{padding-left:12px}
-  /* isolation keeps Leaflet's high z-indexes from covering the header and nav */
-  .dex-map{height:min(50vh,520px); min-height:300px; border-radius:14px; border:1px solid var(--line); overflow:hidden; isolation:isolate; margin-bottom:8px}
-  .dex-map.leaflet-container{background:#0d2027; font-family:inherit}
-  .dex-map .leaflet-bar a{background:var(--card2); color:var(--ink); border-color:var(--line)}
-  .dex-map .leaflet-bar a.leaflet-disabled{color:var(--muted); opacity:.6}
-  .map-label{white-space:nowrap; pointer-events:none; text-shadow:0 0 3px #0f1a12,0 0 3px #0f1a12}
-  .map-label span{position:absolute; transform:translate(-50%,-50%); font-size:11px; color:#c4d1be}
-  .map-label.country span{font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#93a88d}
-  .map-label.town span{transform:translate(5px,-50%)}
-  .map-label.town::before{content:''; position:absolute; width:4px; height:4px; margin:-2px; border-radius:50%; background:#93a88d}
-  .map-jump{display:flex; gap:8px; margin-bottom:8px}
-  .map-jump .btn{margin:0; padding:10px; font-size:14px}
-  .offline-region{padding:14px; margin-bottom:10px; background:var(--card); border:1px solid var(--line); border-radius:14px}
-  .offline-region .n{font-weight:600}
-  .offline-region .btn{margin:10px 0 0; padding:12px}
-  .offline-region .back{margin:8px 0 0; padding:4px 0; color:var(--danger); font-size:14px}
-  .problem{max-width:608px; margin:16px auto; padding:14px; border:1px solid var(--danger); border-radius:14px; background:var(--card); font-size:14px}
-  .problem b{color:var(--danger)}
-  body>.problem{margin:16px 16px 0}
-  .usage{display:flex; justify-content:space-between; gap:12px; padding:10px 2px; border-bottom:1px solid var(--line); font-size:14px}
-  .usage + small{display:block; margin-top:8px}
-  .photo-preview{width:100%; border-radius:12px; margin-bottom:10px; display:block}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @media(prefers-reduced-motion:reduce){ *{transition:none!important; animation:none!important} }
 </style>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 </head>
 <body>
-<header>
-  <img class="logo" id="logo" src="icons/header-world.png" alt="">
-  <h1 id="app-title">Animals of the World</h1>
-  <button class="icon" onclick="showSettings()" title="Settings">Settings</button>
-</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="recolour" color-interpolation-filters="sRGB">
+  <feColorMatrix type="matrix" values=".21 .72 .07 0 0 .21 .72 .07 0 0 .21 .72 .07 0 0 0 0 0 1 0"/>
+  <feComponentTransfer><feFuncR type="table"/><feFuncG type="table"/><feFuncB type="table"/></feComponentTransfer>
+</filter></svg>
 <div id="storage-problem" class="problem" role="alert" hidden></div>
 <main id="app"></main>
 <div class="nav-spacer" aria-hidden="true"></div>
 
-<nav>
-  <button id="nav-guide" onclick="go('guide')">Guide</button>
-  <button id="nav-log" onclick="go('log')">Log</button>
-  <button id="nav-dex" onclick="go('dex')">My Sightings</button>
+<nav aria-label="Main">
+  <button id="nav-guide" onclick="go('guide')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.500 4.5V18c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg>Guide</button>
+  <button id="nav-log" onclick="go('log')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg>Log</button>
+  <button id="nav-dex" onclick="go('dex')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="16" r="3.8"/><circle cx="17.500" cy="16" r="3.8"/><path d="M10.300 15.500c1-.8 2.400-.8 3.400 0M2.900 14.300 5.500 6.500c.4-1.300 3.300-1.300 3.500.3l.8 7M21.100 14.300 18.500 6.500c-.4-1.300-3.300-1.300-3.500.3l-.8 7"/></svg>My Sightings</button>
 </nav>
 <div class="toast" id="toast"></div>
 
@@ -202,6 +275,39 @@
 // explicit, rather than relying on Leaflet's own script-tag auto-detection
 if(typeof L!=='undefined') L.Icon.Default.imagePath='vendor/leaflet/images/';
 
+/* ---------- Look: dark, or light for bright sun ---------- */
+const THEME_KEY='wildlog_theme';
+function isLight(){ return document.documentElement.dataset.theme==='light'; }
+function setLight(light){
+  document.documentElement.dataset.theme=light?'light':'dark';
+  document.querySelector('meta[name=theme-color]').content=light?'#FAF7F1':'#1A1816';
+}
+setLight(Store.pref(THEME_KEY)==='light');
+function toggleLight(){ setLight(!isLight()); Store.setPref(THEME_KEY, isLight()?'light':'dark'); const y=scrollY; render(); scrollTo(0,y); }
+function cssColor(name){ return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+const icon=d=>`<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICONS={
+  back:icon('<path d="m15 5-7 7 7 7"/>'), down:icon('<path d="m6 9 6 6 6-6"/>'), tick:icon('<path d="m5 12.500 4.500 4.500L19 7.500"/>'),
+  warning:icon('<path d="M12 4 2.800 20h18.400zM12 10v4.500M12 17.300v.1"/>'),
+  search:icon('<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>'),
+  settings:icon('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/>'),
+};
+const SETTINGS_BUTTON=`<button class="settings" onclick="openSettings()" aria-label="Settings">${ICONS.settings}</button>`;
+// The bar at the top of a page inside the guide: where "back" goes, and Settings.
+function topBar(label, onclick){
+  return `<div class="bar ${region?'region':''}"><button class="link" onclick="${onclick}">${ICONS.back}${escapeHtml(label)}</button>${view.name==='settings'?'':SETTINGS_BUTTON}</div>`;
+}
+// The distribution maps are pictures in dark green (sea, land, borders) and
+// ochre (records). This recolours them by brightness for the theme and region.
+function setMapColors(){
+  const rgb=hex=>[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);
+  const r=regionInfo(region);
+  const [sea,land,line,dot]=[cssColor(isLight()?'--raised':'--bg'), cssColor(isLight()?'--card':'--raised'), cssColor('--muted'), r?r.color:cssColor('--sand')].map(rgb);
+  const steps=[sea,sea,land,line,line,dot,dot,dot,dot,dot,dot]; // brightness 0, 0.1 … 1
+  document.querySelectorAll('#recolour feFuncR,#recolour feFuncG,#recolour feFuncB').forEach((f,i)=>f.setAttribute('tableValues', steps.map(s=>s[i].toFixed(3)).join(' ')));
+}
+
 /* ---------- Species catalog (facts + our own short blurbs) ---------- */
 const CATEGORIES = [
   {id:'mammals',    name:'Mammals'},
@@ -209,8 +315,8 @@ const CATEGORIES = [
   {id:'reptiles',   name:'Reptiles'},
   {id:'amphibians', name:'Amphibians'},
 ];
-// regions.json: name, subcategory order, offline basemap and download size of
-// each region. species.json: one entry per species, whose "regions" says where
+// regions.json: name, colours, cover photos, subcategory order, offline basemap
+// and download size of each region. species.json: one entry per species, whose "regions" says where
 // it lives and holds what differs there (map, subcategory, sometimes a name).
 let REGIONS = [];
 let allDownloadBytes = 0; // less than the regions' sum, since they share photos
@@ -274,7 +380,7 @@ const STORAGE_PROBLEMS={
 function showStorageProblem(){
   const el=document.getElementById('storage-problem'), problem=Store.problem();
   el.hidden=!problem;
-  el.innerHTML=problem ? `${STORAGE_PROBLEMS[problem]}${problem==='unreadable'?'':'<button class="btn secondary" onclick="retryStorage()">Try again</button>'}` : '';
+  el.innerHTML=problem ? `${STORAGE_PROBLEMS[problem]}${problem==='unreadable'?'':'<button class="btn line" onclick="retryStorage()">Try again</button>'}` : '';
 }
 async function retryStorage(){ await Store.open(); showStorageProblem(); if(view.name!=='log') render(); }
 
@@ -305,7 +411,7 @@ function watchPhotos(){ document.querySelectorAll('img[data-photo]').forEach(img
 function dropAllPhotos(){ photoObserver.disconnect(); [...shownPhotos].forEach(dropPhoto); }
 function sightingPhoto(id){
   if(!id) return '';
-  if(!Store.hasFile(id)) return '<div class="flag" style="margin-top:8px">The photo is not on this device. Import a full backup to get it back.</div>';
+  if(!Store.hasFile(id)) return '<div class="flag">The photo is not on this device. Import a full backup to get it back.</div>';
   const p=Store.photo(id)||{};
   return `<img data-photo="${escapeHtml(id)}" alt="" style="aspect-ratio:${p.width>0&&p.height>0 ? p.width+'/'+p.height : '4/3'}" onload="this.style.aspectRatio='auto'">`;
 }
@@ -368,15 +474,24 @@ let view={name:'regions'};
 let region=null; // id of the open region, null on the region screen
 const LAST_REGION_KEY='wildlog_last_region';
 const app=document.getElementById('app');
-function go(name,arg){ view={name,arg}; render(); window.scrollTo(0,0); }
-function setNav(n){ ['guide','log','dex'].forEach(k=>document.getElementById('nav-'+k).classList.toggle('active', k===n)); }
+function go(name,arg){ scrolls[viewKey()]=scrollY; view={name,arg}; render(); window.scrollTo(0,0); }
+// Like go(), but to where that page was scrolled to when it was last left.
+const scrolls={};
+function viewKey(){ return JSON.stringify([view.name, region, view.arg]); }
+function goBack(name,arg){ go(name,arg); window.scrollTo(0, scrolls[viewKey()]||0); }
+function setNav(n){ ['guide','log','dex'].forEach(k=>document.getElementById('nav-'+k).toggleAttribute('aria-current', false)); if(n) document.getElementById('nav-'+n).setAttribute('aria-current','page'); }
 function openRegion(id){ region=id; go('guide'); }
-function openSpecies(id, regionId){ go('species',{id, region:regionId}); }
+function openSpecies(id, regionId){ go('species',{id, region:regionId, fromDex:view.name==='dex'}); }
+// Settings leads back to the page it was opened from.
+function openSettings(){ go('settings', {name:view.name, arg:view.arg}); }
+function regionStyle(id){ const r=regionInfo(id); return r ? `--region:${r.color};--region-dark:${r.color};--region-light:${r.color_on_light}` : ''; }
+
 
 function render(){
   if(view.name==='regions') region=null;
   if(view.name==='guide' && !region) view={name:'regions'};
   dropAllPhotos();
+  if(dexMap){ dexMap.remove(); dexMap=null; } // while its element is still there
   app.className='fade'; app.innerHTML='';
   const n=view.name;
   if(n==='regions') renderRegions();
@@ -387,52 +502,54 @@ function render(){
   else if(n==='log') renderLog(view.arg);
   else if(n==='dex') renderDex();
   else if(n==='settings') renderSettings();
+  document.documentElement.style.cssText=view.name==='dex'||view.name==='settings' ? '' : regionStyle(region);
+  setMapColors();
+  fitTitle();
   watchPhotos();
-  const inside=region && ['guide','category','subcategory','species','log'].includes(view.name);
-  document.getElementById('logo').src=`icons/header-${inside?region:'world'}.png`;
-  document.getElementById('app-title').textContent='Animals of '+(inside?regionName(region):'the World');
 }
 
+function coverImg(cover){ return `<img src="${cover.file}" alt="" ${cover.position?`style="object-position:${cover.position}"`:''}>`; }
+function seenOf(list, counts){ return `${list.filter(s=>counts.has(s.id)).length} of ${list.length} seen`; }
 function renderRegions(){
   setNav('guide');
-  let h='<h2>Choose a region</h2><div class="grid">';
-  for(const r of REGIONS){
-    const list=speciesIn(r.id), counts=sightingCounts(r.id);
-    h+=`<button class="card cat region" onclick="openRegion('${r.id}')">
-      <img src="icons/header-${r.id}.png" alt="">
-      <span class="name">${r.name}</span>
-      <span class="count">${list.filter(s=>counts.has(s.id)).length}/${list.length} seen</span>
-    </button>`;
-  }
-  app.innerHTML=h+'</div>';
+  app.innerHTML=`<div class="bar home"><h1>Animals of the World</h1>${SETTINGS_BUTTON}</div>
+    <div class="pad" style="padding-top:0"><p class="note" style="font-size:16px;margin-bottom:16px">Choose a region</p>
+    ${REGIONS.map(r=>`<button class="tile big" style="${regionStyle(r.id)}" onclick="openRegion('${r.id}')">
+      ${coverImg(r.cover)}<div class="plate"><h2>${r.name}</h2><span>${seenOf(speciesIn(r.id), sightingCounts(r.id))}</span></div>
+    </button>`).join('')}</div>`;
 }
 
 function renderGuide(){
   setNav('guide');
   noteRegionOpened(region);
-  const counts=sightingCounts(region), list=speciesIn(region);
-  let catsHtml='<div class="grid">';
+  const r=regionInfo(region), counts=sightingCounts(region), list=speciesIn(region);
+  let h='';
   for(const c of CATEGORIES){
     const inCat=list.filter(s=>s.cat===c.id);
     if(!inCat.length) continue;
-    catsHtml+=`<button class="card cat" onclick="go('category','${c.id}')">
-      <span class="name">${c.name}</span>
-      <span class="count">${inCat.filter(s=>counts.has(s.id)).length}/${inCat.length} seen</span>
-    </button>`;
+    h+=`<button class="tile cat" onclick="go('category','${c.id}')">${coverImg(r.category_covers[c.id])}
+      <div class="over"><h3>${c.name}</h3><p>${seenOf(inCat, counts)}</p></div></button>`;
   }
-  catsHtml+='</div>';
-  app.innerHTML=withGuideSearch(`<button class="back" onclick="go('regions')">‹ Regions</button><h2>${regionName(region)}</h2>${catsHtml}`);
+  app.innerHTML=topBar('Regions', "goBack('regions')")+withGuideSearch(`<h1>${r.name}</h1>`, h);
 }
 
 // Search bar shared by the guide's menu pages (guide, category, subcategory).
 // Searches the open region; results replace the page's content while typing.
-function withGuideSearch(content){
-  return `
-    <input type="search" class="search" id="guide-search" placeholder="Search ${regionName(region)}…" oninput="onGuideSearch(this.value)" autocomplete="off">
+function withGuideSearch(title, content, count){
+  return `<div class="pad"><div class="title ${count?'counted':''}">${title}${count?`<span>${count}</span>`:''}</div>
+    <div class="search">${ICONS.search}<input type="search" class="field" id="guide-search" aria-label="Search ${regionName(region)}" placeholder="Search ${regionName(region)}" oninput="onGuideSearch(this.value)" autocomplete="off"></div>
     <div id="guide-search-results"></div>
-    <div id="guide-content">${content}</div>
-  `;
+    <div id="guide-content">${content}</div></div>`;
 }
+function fitTitle(){
+  const title=document.querySelector('.title.counted');
+  if(title) for(let size=36; size>=14; size--){
+    title.firstElementChild.style.fontSize=size+'px';
+    if(title.scrollWidth<=title.clientWidth) break;
+  }
+}
+document.fonts.ready.then(fitTitle);
+window.addEventListener('resize', fitTitle);
 
 function onGuideSearch(q){
   const resultsEl=document.getElementById('guide-search-results');
@@ -443,14 +560,13 @@ function onGuideSearch(q){
   const matches=speciesSearchMatches(needle, region);
   const counts=sightingCounts(region);
   const shown=matches.slice(0,40);
-  let h=`<h2>${matches.length} match${matches.length===1?'':'es'}</h2><div class="search-results">`;
+  let h=matches.length ? `<p class="note">${matches.length} match${matches.length===1?'':'es'}</p>` : '';
   if(!shown.length){
     h+=`<p class="empty">No species match "${escapeHtml(q)}".</p>`;
   } else {
-    for(const s of shown) h+=speciesRow(s, s.sci, counts.get(s.id), region);
-    if(matches.length>shown.length) h+=`<div class="search-result hint">…and ${matches.length-shown.length} more — keep typing to narrow it down</div>`;
+    for(const s of shown) h+=speciesRow(s, region, counts.get(s.id));
+    if(matches.length>shown.length) h+=`<p class="empty">…and ${matches.length-shown.length} more. Keep typing to narrow it down.</p>`;
   }
-  h+='</div>';
   resultsEl.innerHTML=h;
 }
 
@@ -462,108 +578,98 @@ function speciesSearchMatches(q, regionId){
 
 function renderCategory(catId){
   setNav('guide');
-  const c=CATEGORIES.find(x=>x.id===catId);
+  const c=CATEGORIES.find(x=>x.id===catId), r=regionInfo(region);
   const counts=sightingCounts(region), inCat=speciesIn(region).filter(s=>s.cat===catId);
-  let h=`<button class="back" onclick="go('guide')">‹ ${regionName(region)}</button><h2>${c.name}</h2><div class="grid">`;
-  for(const sc of regionInfo(region).subcategories[catId]){
+  let h='<div class="groups">';
+  for(const sc of r.subcategories[catId]){
     const inSub=inCat.filter(s=>subcatIn(s,region)===sc);
     if(!inSub.length) continue;
-    h+=`<button class="card cat" onclick="go('subcategory',{cat:'${catId}',subcat:'${sc}'})">
-      <span class="name">${sc}</span>
-      <span class="count">${inSub.filter(s=>counts.has(s.id)).length}/${inSub.length} seen</span>
-    </button>`;
+    h+=`<button class="tile" onclick="go('subcategory',{cat:'${catId}',subcat:'${sc}'})">${coverImg({file:r.category_covers[catId].subcategories[sc]})}
+      <div class="over"><h3>${sc}</h3><p>${seenOf(inSub, counts)}</p></div></button>`;
   }
-  h+='</div>';
-  app.innerHTML=withGuideSearch(h);
+  app.innerHTML=topBar(r.name, "goBack('guide')")+withGuideSearch(`<h1>${c.name}</h1>`, h+'</div>');
 }
 
 function renderSubcategory(arg){
   setNav('guide');
   const {cat:catId, subcat}=arg;
-  const c=CATEGORIES.find(x=>x.id===catId);
-  const counts=sightingCounts(region);
-  let h=`<button class="back" onclick="go('category','${catId}')">‹ ${c.name}</button><h2>${subcat}</h2>`;
-  for(const s of speciesIn(region).filter(x=>x.cat===catId && subcatIn(x,region)===subcat)){
-    h+=speciesRow(s, s.sci, counts.get(s.id), region);
-  }
-  app.innerHTML=withGuideSearch(h);
+  const c=CATEGORIES.find(x=>x.id===catId), counts=sightingCounts(region);
+  const list=speciesIn(region).filter(x=>x.cat===catId && subcatIn(x,region)===subcat);
+  app.innerHTML=topBar(c.name, `goBack('category','${catId}')`)
+    +withGuideSearch(`<h1>${subcat}</h1>`, list.map(s=>speciesRow(s, region, counts.get(s.id))).join(''), seenOf(list, counts));
 }
 
 const VENOM_LABELS={dangerous:'Venomous', mild:'Mildly venomous'};
-function speciesRow(s, subtitle, badge, regionId){
+function venomLabel(s){ return s.venomous ? `<span class="venom ${s.venomous}">${ICONS.warning}${VENOM_LABELS[s.venomous]}</span>` : ''; }
+function timesSeen(n){ return n===1 ? 'Seen once' : n===2 ? 'Seen twice' : `Seen ${n} times`; }
+function lastSeen(mine){ return `${timesSeen(mine.length)}, ${mine.length>1?'last ':''}on ${formatDate(mine[0].date)}`; }
+function formatDate(date){ return new Date(date).toLocaleDateString([], {day:'numeric', month:'short', year:'numeric'}); }
+function speciesRow(s, regionId, count, seenText){
   return `<button class="row" onclick="openSpecies('${s.id}','${regionId}')">
-    ${rowThumb(s)}
-    <span class="info"><div class="n">${nameIn(s,regionId)}${s.venomous?`<span class="venom">${VENOM_LABELS[s.venomous]}</span>`:''}</div><div class="s">${subtitle}</div></span>
-    ${badge?`<span class="badge">${badge}</span>`:''}
-    <span class="chev">›</span>
+    ${rowPhoto(s, count)}
+    <span class="txt"><h3>${nameIn(s,regionId)}</h3><div class="sci">${s.sci}</div>${venomLabel(s)}${count?`<div class="seen">${seenText||timesSeen(count)}</div>`:''}</span>
   </button>`;
 }
 
-function rowThumb(s){
-  const file = s.images && s.images.thumb && s.images.thumb.file;
-  if(file) return `<div class="thumb"><img src="${file}" alt="" loading="lazy"></div>`;
-  return `<div class="thumb placeholder"></div>`;
+// The photo, over the thumbnail for when the photo is not on the device and
+// there is no signal.
+function rowPhoto(s, seen){
+  const {thumb, primary}=s.images;
+  return `<span class="pic" ${thumb?`style="background-image:url('${thumb.file}')"`:''}>${primary?`<img src="${primary.file}" alt="" loading="lazy" onerror="this.remove()">`:''}${seen?`<span class="tick">${ICONS.tick}</span>`:''}</span>`;
 }
 
-function photoCredit(img){
-  if(!img || !img.license) return '';
-  const licenseHtml = img.source
+function photoCredit(img, label){
+  const licenseHtml = !img.license ? '' : img.source
     ? `<a href="${img.source}" target="_blank" rel="noopener">${escapeHtml(img.license)}</a>`
     : escapeHtml(img.license);
-  return `<div class="credit">${licenseHtml} · ${escapeHtml(img.creator||'Unknown')}</div>`;
+  const parts=[label && escapeHtml(label), img.license && escapeHtml(img.creator||'Unknown'), licenseHtml].filter(Boolean);
+  return parts.length ? `<div class="credit">${parts.join(' · ')}</div>` : '';
 }
 function photoFigure(img, label, alt){
   if(!img || !img.file) return '';
-  return `<figure class="photo">
-    <img src="${img.file}" alt="${escapeHtml(alt||label||'')}" loading="lazy">
-    ${label?`<div class="photo-label">${escapeHtml(label)}</div>`:''}
-    ${photoCredit(img)}
-  </figure>`;
+  return `<figure><img src="${img.file}" alt="${escapeHtml(alt)}" loading="lazy"><b>${escapeHtml(label)}</b>${photoCredit(img)}</figure>`;
 }
 function capitalize(w){ return w ? w.charAt(0).toUpperCase()+w.slice(1) : w; }
 
-function renderSpecies({id, region:wanted}){
+function renderSpecies({id, region:wanted, fromDex}){
   setNav('guide');
   const s=speciesById[id];
   if(!s) return go('guide');
   // the region asked for, else the open one, else any where the species lives
   region=[wanted, region, ...Object.keys(s.regions)].find(r=>s.regions[r]);
   const here=s.regions[region], subcat=here.subcategory, name=nameIn(s,region);
-  const c=CATEGORIES.find(x=>x.id===s.cat);
   const all=sightingsFor(id), mine=all.filter(g=>g.region===region);
-  const imgs=s.images||{};
-  let h=`<button class="back" onclick="go('subcategory',{cat:'${s.cat}',subcat:'${subcat}'})">‹ ${subcat}</button>
-    <div class="hero"><div><div class="n">${name}</div><div class="s">${s.sci}</div></div></div>
-    <div>${s.venomous?`<span class="pill venom ${s.venomous}">${VENOM_LABELS[s.venomous]}</span>`:''}<span class="pill">${c.name} · ${subcat}</span>${mine.length?`<span class="pill">Seen ${mine.length}×</span>`:''}</div>`;
-
-  if(imgs.primary || imgs.secondary){
-    h+=`<div class="photo-row">
-      ${photoFigure(imgs.primary, imgs.primary&&imgs.primary.sex?capitalize(imgs.primary.sex):null, name)}
-      ${photoFigure(imgs.secondary, imgs.secondary&&imgs.secondary.sex?capitalize(imgs.secondary.sex):null, name)}
-    </div>`;
-  }
+  const {primary, secondary, spoor, droppings, thumb}=s.images;
+  const back=fromDex ? "goBack('dex')" : `goBack('subcategory',{cat:'${s.cat}',subcat:'${subcat}'})`;
+  const sex=img=>img.sex ? capitalize(img.sex) : '';
+  let h=primary ? `<div class="hero"><img src="${primary.file}" alt="${escapeHtml(name)}" ${thumb?`onerror="this.onerror=null;this.src='${thumb.file}'"`:''}>
+      <button class="round" aria-label="Back" onclick="${back}">${ICONS.back}</button></div>${photoCredit(primary, sex(primary))}`
+    : topBar(fromDex?'My Sightings':subcat, back);
+  h+=`<div class="pad species"><h1>${name}</h1><div class="sci">${s.sci}</div>
+    <div class="facts"><span class="where">${regionName(region)}</span>${venomLabel(s)}${mine.length?`<span class="seen">${ICONS.tick}${lastSeen(mine)}</span>`:''}</div>`;
 
   if(s.blurb) h+=`<p class="blurb">${escapeHtml(s.blurb)}</p>`;
-
   if(here.note) h+=`<p class="blurb">${escapeHtml(here.note)}</p>`;
+  h+=`<button class="btn" onclick="go('log','${id}')">Log a sighting</button>`;
+
+  if(secondary) h+=`<h2>${sex(secondary)||'Another photo'}</h2><div class="bleed"><img src="${secondary.file}" alt="${escapeHtml(name)}" loading="lazy">${photoCredit(secondary)}</div>`;
 
   if(here.map && here.map.file){
-    h+=`<h2>Where it's found</h2>
-      <img class="map-img" src="${here.map.file}" alt="${escapeHtml(regionName(region)+' distribution map for '+name)}" loading="lazy">`;
-    if(here.map.occurrence_count===0) h+=`<small class="note">No recorded sightings since 1980 in the open data, so nothing is marked.</small>`;
+    h+=`<h2>Where it lives</h2>
+      <div class="dist"><img src="${here.map.file}" alt="${escapeHtml(regionName(region)+' distribution map for '+name)}" loading="lazy"></div>`;
+    if(here.map.occurrence_count===0) h+=`<p class="note" style="margin-top:8px">No recorded sightings since 1980 in the open data, so nothing is marked.</p>`;
     else if(here.map.approximate) h+=`<div class="flag">Approximate</div>
-      <small class="note">Exact locations of this species are hidden to protect it, so this map may be incomplete or slightly off.</small>`;
+      <p class="note">Exact locations of this species are hidden to protect it, so this map may be incomplete or slightly off.</p>`;
   }
 
-  if(imgs.spoor || imgs.droppings){
-    h+=`<h2>Signs</h2><div class="photo-row">
-      ${photoFigure(imgs.spoor, 'Spoor', name+' spoor')}
-      ${photoFigure(imgs.droppings, 'Droppings', name+' droppings')}
+  if(spoor || droppings){
+    h+=`<h2>Signs</h2><div class="pair">
+      ${photoFigure(spoor, 'Spoor', name+' spoor')}
+      ${photoFigure(droppings, 'Droppings', name+' droppings')}
     </div>`;
   }
 
-  h+=`<button class="btn" onclick="go('log','${id}')">Log a sighting of this</button>
-    <h2>My sightings</h2>`;
+  h+='<h2>My sightings</h2>';
   if(!mine.length){
     h+='<p class="empty">You haven’t logged this one yet.</p>';
   } else {
@@ -572,27 +678,27 @@ function renderSpecies({id, region:wanted}){
   // the same species seen in other regions
   for(const r of REGIONS){
     const n=r.id===region || !s.regions[r.id] ? 0 : all.filter(g=>g.region===r.id).length;
-    if(n) h+=`<button class="btn ghost" onclick="openSpecies('${id}','${r.id}')">${n} sighting${n===1?'':'s'} in ${r.name}</button>`;
+    if(n) h+=`<button class="btn line" onclick="openSpecies('${id}','${r.id}')">${n} sighting${n===1?'':'s'} in ${r.name}</button>`;
   }
-  app.innerHTML=h;
+  app.innerHTML=h+'</div>';
 }
 
-function sightingCard(g, showName){
+// In the lists (named) a card opens its species and crops the photo; on the
+// species page it shows the whole photo.
+function sightingCard(g, named){
   const s=speciesById[g.speciesId];
   const d=new Date(g.date);
-  const loc = hasLocation(g) ? `${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : 'No location';
-  const maplink = hasLocation(g) ? ` · <a style="color:var(--accent)" target="_blank" href="https://www.google.com/maps?q=${g.lat},${g.lng}">map</a>` : '';
-  return `<div class="sighting">
-    <div class="meta">
-      ${showName?`<b style="color:var(--ink)">${s?nameIn(s,g.region):'Not in the guide: '+escapeHtml(String(g.speciesId))}</b><span>${escapeHtml(regionName(g.region))}</span>`:''}
-      <span>${d.toLocaleDateString()} ${d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</span>
-      <span>${loc}${maplink}</span>
-    </div>
-    ${g.notes?`<div>${escapeHtml(String(g.notes))}</div>`:''}
-    ${sightingPhoto(g.photoId)}
-    <div style="margin-top:8px; display:flex; gap:16px">
-      <button class="back" onclick="go('log',{editId:${jsArg(g.id)}})">Edit</button>
-      <button class="back" style="color:var(--danger)" onclick="delSighting(${jsArg(g.id)})">Delete</button>
+  const maplink = hasLocation(g) ? `<a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${g.lat},${g.lng}">Google Maps</a>` : '';
+  const body=`${sightingPhoto(g.photoId)}<div class="body">
+      ${named?`<h3>${s?nameIn(s,g.region):'Not in the guide: '+escapeHtml(String(g.speciesId))}</h3>`:''}
+      <div class="meta">${named?`<b>${escapeHtml(regionName(g.region))}</b> · `:''}${formatDate(d)}, ${d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}</div>
+      <div class="meta">${hasLocation(g) ? `${g.lat.toFixed(4)}, ${g.lng.toFixed(4)}` : 'No location'}</div>
+      ${g.notes?`<p>${escapeHtml(String(g.notes))}</p>`:''}</div>`;
+  return `<div class="sighting of-region" style="${regionStyle(g.region)}">
+    ${named && s?`<button class="go" onclick="openSpecies('${s.id}',${jsArg(g.region)})">${body}</button>`:body}
+    <div class="acts">
+      <button class="link" onclick="go('log',{editId:${jsArg(g.id)}})">Edit</button>
+      <button class="link danger" onclick="delSighting(${jsArg(g.id)})">Delete</button>${maplink}
     </div>
   </div>`;
 }
@@ -621,78 +727,87 @@ function renderLog(arg){
   logRegion=kept ? kept.region : editing ? editing.region : region || [Store.pref(LAST_REGION_KEY)].find(regionInfo) || FIRST_REGION;
   const regionIds=[...new Set([...REGIONS.map(r=>r.id), logRegion])];
   const example=(regionInfo(logRegion)||REGIONS[0]).example;
-  app.innerHTML=`<h2>${editing?'Edit sighting':'Log a sighting'}</h2>
-    <label>Region</label>
-    <select id="f-region" onchange="setLogRegion(this.value)">${regionIds.map(r=>`<option value="${escapeHtml(r)}" ${r===logRegion?'selected':''}>${escapeHtml(regionName(r))}</option>`).join('')}</select>
-    <label>Search species</label>
-    <input type="search" class="search" id="log-search" placeholder="Type a common or scientific name…" oninput="onLogSearch(this.value)" autocomplete="off">
-    <div id="log-search-results"></div>
-    <label>Species</label>
-    <select id="f-species">${logSpeciesOptions(preId)}</select>
+  app.innerHTML=`<div class="pad top"><div class="headline"><h1>${editing?'Edit sighting':'Log a sighting'}</h1>${SETTINGS_BUTTON}</div>
+    <label for="f-region">Region</label>
+    <div class="pick"><select class="field" id="f-region" onchange="setLogRegion(this.value)">${regionIds.map(r=>`<option value="${escapeHtml(r)}" ${r===logRegion?'selected':''}>${escapeHtml(regionName(r))}</option>`).join('')}</select>${ICONS.down}</div>
 
-    <label>Location</label>
-    <div class="gps">
-      <div class="val" id="gps-val">Not captured yet</div>
+    <div class="lab">Species</div>
+    <div id="log-picked"></div>
+    <div id="log-choose">
+      <div class="search" style="margin-bottom:10px">${ICONS.search}<input type="search" class="field" id="log-search" aria-label="Search species" placeholder="Common or scientific name" oninput="onLogSearch(this.value)" autocomplete="off"></div>
+      <div id="log-search-results"></div>
+      <div class="pick"><select class="field" id="f-species" aria-label="Species" onchange="showLogSpecies()">${logSpeciesOptions(preId)}</select>${ICONS.down}</div>
     </div>
-    <div class="loc-btns">
-      <button class="btn secondary" type="button" onclick="grabGPS()">Get GPS</button>
-      <button class="btn secondary" type="button" onclick="toggleLocPanel('map-picker')">Pick on map</button>
-      <button class="btn secondary" type="button" onclick="toggleLocPanel('manual-loc')">Enter coordinates</button>
+
+    <div class="lab">Location</div>
+    <div class="three">
+      <button class="btn line" type="button" onclick="grabGPS()">Use GPS</button>
+      <button class="btn line" type="button" onclick="toggleLocPanel('map-picker')">On map</button>
+      <button class="btn line" type="button" onclick="toggleLocPanel('manual-loc')">Type it</button>
     </div>
-    <small class="note">GPS and manual entry work fully offline. Picking on a map needs a connection to load map tiles.</small>
+    <div class="coords" id="gps-val"></div>
+    <p class="note">GPS and typing it work without signal. The map needs a connection.</p>
 
     <div id="map-picker" class="loc-panel" style="display:none">
       <div id="pick-map" class="pick-map"></div>
-      <div class="val" id="pick-coords" style="margin-top:10px">Tap or drag the pin to set a location</div>
-      <button class="btn secondary" type="button" style="margin-top:10px" onclick="confirmMapPick()">Use this location</button>
+      <div id="pick-coords">Tap or drag the pin to set a location</div>
+      <button class="btn line" type="button" onclick="confirmMapPick()">Use this location</button>
     </div>
 
     <div id="manual-loc" class="loc-panel" style="display:none">
-      <div class="manual-row">
-        <div><label>Latitude</label><input type="number" step="any" id="man-lat" placeholder="${example[0]}" value="${draft.lat!=null?draft.lat:''}"></div>
-        <div><label>Longitude</label><input type="number" step="any" id="man-lng" placeholder="${example[1]}" value="${draft.lng!=null?draft.lng:''}"></div>
+      <div class="two">
+        <div><label for="man-lat">Latitude</label><input type="number" step="any" class="field" id="man-lat" placeholder="${example[0]}" value="${draft.lat!=null?draft.lat:''}"></div>
+        <div><label for="man-lng">Longitude</label><input type="number" step="any" class="field" id="man-lng" placeholder="${example[1]}" value="${draft.lng!=null?draft.lng:''}"></div>
       </div>
-      <button class="btn secondary" type="button" style="margin-top:6px" onclick="confirmManualLocation()">Use these coordinates</button>
+      <button class="btn line" type="button" onclick="confirmManualLocation()">Use these coordinates</button>
     </div>
 
-    <label>Date &amp; time</label>
-    <input type="datetime-local" id="f-date">
-    <label>Notes</label>
-    <textarea id="f-notes" placeholder="Behaviour, group size, weather, who you were with…">${kept?escapeHtml(kept.notes):editing?escapeHtml(String(editing.notes||'')):''}</textarea>
-    <label>Photo (optional)</label>
+    <label for="f-date">Date and time</label>
+    <input type="datetime-local" class="field" id="f-date">
+    <label for="f-notes">Notes</label>
+    <textarea class="field" id="f-notes" placeholder="Behaviour, group size, weather, who you were with">${kept?escapeHtml(kept.notes):editing?escapeHtml(String(editing.notes||'')):''}</textarea>
+    <div class="lab">Photo</div>
     <div id="photo-preview-wrap"></div>
-    <input type="file" accept="image/*" id="f-photo" onchange="grabPhoto(event)">
+    <input type="file" accept="image/*" id="f-photo" onchange="grabPhoto(event)" hidden>
+    <button class="btn line" type="button" id="add-photo" onclick="document.getElementById('f-photo').click()">Add a photo</button>
     <div id="save-error" class="problem" role="alert" hidden></div>
     <button class="btn" id="save-btn" onclick="saveSighting(${jsArg(editId)})">${editing?'Save changes':'Save sighting'}</button>
-    ${kept?'<button class="btn ghost" type="button" onclick="discardUnsaved()">Discard and start over</button>':''}
-    ${editing?`<button class="btn ghost" type="button" style="color:var(--danger);margin-top:8px" onclick="deleteEditingSighting(${jsArg(editId)})">Delete sighting</button>`:''}`;
+    ${kept?'<button class="btn line" type="button" onclick="discardUnsaved()">Discard and start over</button>':''}
+    ${editing?`<button class="btn line danger" type="button" onclick="deleteEditingSighting(${jsArg(editId)})">Delete sighting</button>`:''}</div>`;
 
   const dt = editing ? new Date(editing.date) : new Date();
   dt.setMinutes(dt.getMinutes()-dt.getTimezoneOffset());
   document.getElementById('f-date').value=kept ? kept.when : dt.toISOString().slice(0,16);
   if(kept) showSaveError(kept.error);
+  showLogSpecies();
   showDraftPhoto();
   updateLocationDisplay();
 }
 let logRegion=null, logEditing=null;
 function logSpeciesOptions(selected){
   const list=speciesIn(logRegion);
-  let h='';
-  if(selected && !list.some(s=>s.id===selected)){
-    // Not in this region's guide. A stored sighting keeps its species unless
-    // the user picks another one; otherwise they have to choose.
-    const keep=logEditing && logEditing.speciesId===selected && logEditing.region===logRegion;
+  let h='<option value="">Or choose from the list</option>';
+  // Not in this region's guide. A stored sighting keeps its species unless
+  // the user picks another one; otherwise they have to choose.
+  if(selected && !list.some(s=>s.id===selected) && logEditing && logEditing.speciesId===selected && logEditing.region===logRegion){
     const s=speciesById[selected];
-    h=keep ? `<option value="${escapeHtml(selected)}" selected>${escapeHtml(s?s.name:'Not in the guide: '+selected)}</option>`
-      : '<option value="" selected>Choose a species</option>';
+    h+=`<option value="${escapeHtml(selected)}" selected>${escapeHtml(s?s.name:'Not in the guide: '+selected)}</option>`;
   }
-  return h+list.map(s=>`<option value="${s.id}" ${selected===s.id?'selected':''}>${nameIn(s,logRegion)} — ${s.sci}</option>`).join('');
+  return h+list.map(s=>`<option value="${s.id}" ${selected===s.id?'selected':''}>${nameIn(s,logRegion)} (${s.sci})</option>`).join('');
+}
+// Shows the chosen species as a card, or the search box and list to choose one.
+function showLogSpecies(){
+  const id=document.getElementById('f-species').value, s=speciesById[id];
+  document.getElementById('log-choose').hidden=!!id;
+  document.getElementById('log-picked').innerHTML=id ? `<button type="button" class="picked" onclick="pickLogSpecies('')">
+    ${s && s.images.primary?`<img src="${s.images.primary.file}" alt="" onerror="this.onerror=null;this.src='${s.images.thumb?s.images.thumb.file:''}'">`:''}
+    <span class="txt"><h3>${s?nameIn(s,logRegion):escapeHtml('Not in the guide: '+id)}</h3>${s?`<span class="sci">${s.sci}</span>`:''}</span><span class="change">Change</span></button>` : '';
 }
 function setLogRegion(id){
   logRegion=id;
   const el=document.getElementById('f-species');
-  // "none" is no species' id, so an empty choice stays empty
-  el.innerHTML=logSpeciesOptions(el.value || 'none');
+  el.innerHTML=logSpeciesOptions(el.value);
+  showLogSpecies();
   const [lat,lng]=(regionInfo(id)||REGIONS[0]).example;
   document.getElementById('man-lat').placeholder=lat;
   document.getElementById('man-lng').placeholder=lng;
@@ -704,13 +819,13 @@ function updateLocationDisplay(){
   const el=document.getElementById('gps-val');
   if(!el) return;
   if(draft.lat!=null){
-    el.className='val ok';
+    el.className='coords';
     el.textContent = draft.acc!=null
       ? `${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)} (±${Math.round(draft.acc)}m)`
       : `${draft.lat.toFixed(5)}, ${draft.lng.toFixed(5)}`;
   } else {
-    el.className='val';
-    el.textContent='Not captured yet';
+    el.className='coords none';
+    el.textContent='No location yet';
   }
 }
 function toggleLocPanel(id){
@@ -749,7 +864,7 @@ function setPick(lat,lng){
     pickMarker.on('dragend', ()=>{ const p=pickMarker.getLatLng(); setPick(p.lat,p.lng); });
   }
   const el=document.getElementById('pick-coords');
-  if(el){ el.className='val ok'; el.textContent=`${lat.toFixed(5)}, ${lng.toFixed(5)}`; }
+  if(el) el.textContent=`${lat.toFixed(5)}, ${lng.toFixed(5)}`;
 }
 function confirmMapPick(){
   if(!pickedLatLng){ toast('Tap the map to drop a pin first'); return; }
@@ -775,20 +890,20 @@ function onLogSearch(q){
   const needle=q.trim();
   if(!needle){ el.innerHTML=''; return; }
   const matches=speciesSearchMatches(needle, logRegion).slice(0,8);
-  if(!matches.length){ el.innerHTML='<div class="search-result hint">No matches</div>'; return; }
-  el.innerHTML=matches.map(s=>
-    `<button type="button" class="search-result" onclick="pickLogSpecies('${s.id}')">
-      <span class="n">${nameIn(s,logRegion)}</span><span class="s">${s.sci}</span>
-    </button>`).join('');
+  if(!matches.length){ el.innerHTML='<p class="empty">No matches</p>'; return; }
+  el.innerHTML=matches.map(s=>`<button type="button" class="row" onclick="pickLogSpecies('${s.id}')">
+      ${rowPhoto(s)}<span class="txt"><h3>${nameIn(s,logRegion)}</h3><div class="sci">${s.sci}</div></span>
+    </button>`).join('')+'<div style="height:10px"></div>';
 }
 function pickLogSpecies(id){
   document.getElementById('f-species').value=id;
   document.getElementById('log-search').value='';
   document.getElementById('log-search-results').innerHTML='';
+  showLogSpecies();
 }
 function grabGPS(){
   const el=document.getElementById('gps-val');
-  el.className='val'; el.textContent='Locating…';
+  el.className='coords none'; el.textContent='Locating…';
   if(!navigator.geolocation){ el.textContent='Geolocation not available'; return; }
   navigator.geolocation.getCurrentPosition(p=>{
     draft.lat=p.coords.latitude; draft.lng=p.coords.longitude; draft.acc=p.coords.accuracy;
@@ -820,9 +935,10 @@ function removeDraftPhoto(){
 let previewUrl=null;
 async function showDraftPhoto(){
   const d=draft, wrap=document.getElementById('photo-preview-wrap');
-  const remove='<button class="back" type="button" style="color:var(--danger)" onclick="removeDraftPhoto()">Remove photo</button>';
+  const remove='<button class="link danger" type="button" onclick="removeDraftPhoto()">Remove photo</button>';
+  document.getElementById('add-photo').hidden=!!(d.preparing || d.newPhoto || d.photoId);
   if(previewUrl){ URL.revokeObjectURL(previewUrl); previewUrl=null; }
-  if(d.preparing){ wrap.innerHTML='<small class="note">Preparing photo…</small>'; return; }
+  if(d.preparing){ wrap.innerHTML='<p class="note">Preparing photo…</p>'; return; }
   if(!d.newPhoto && !d.photoId){ wrap.innerHTML=''; return; }
   if(!d.newPhoto && !Store.hasFile(d.photoId)){ wrap.innerHTML=sightingPhoto(d.photoId)+remove; return; }
   const file=d.newPhoto ? d.newPhoto.file : await Store.photoFile(d.photoId).catch(()=>null);
@@ -886,7 +1002,7 @@ async function deleteEditingSighting(id){
 }
 
 /* ---------- My Sightings: chronological / by category / by region / map ---------- */
-const DEX_VIEWS=[['time','Chronological'],['category','By Category'],['region','By Region'],['map','Map View']];
+const DEX_VIEWS=[['time','By Date'],['category','By Category'],['region','By Region'],['map','Map']];
 const DEX_VIEW_KEY='wildlog_dex_view';
 let dexView=Store.pref(DEX_VIEW_KEY);
 if(!DEX_VIEWS.some(v=>v[0]===dexView)) dexView='time';
@@ -894,23 +1010,32 @@ function setDexView(v){ dexView=v; Store.setPref(DEX_VIEW_KEY,v); render(); }
 
 function renderDex(){
   setNav('dex');
-  if(dexMap){ dexMap.remove(); dexMap=null; }
   const all=Store.sightings().sort((a,b)=>b.date-a.date);
   const seen=new Set(all.map(s=>s.speciesId));
-  let h=`<h2>My sightings</h2>`;
+  let h=`<div class="pad top"><div class="headline"><h1>My Sightings</h1>${SETTINGS_BUTTON}</div>`;
   if(!all.length){
-    h+=`<div class="empty">No sightings yet.<br>Head to the Guide or tap <b>Log</b> to record your first one.</div>`;
+    h+=`<p class="empty">No sightings yet. Head to the Guide or tap <b>Log</b> to record your first one.</p></div>`;
     app.innerHTML=h; return;
   }
-  h+=`<div style="margin-bottom:14px"><span class="pill">${seen.size} species</span><span class="pill">${all.length} sighting${all.length===1?'':'s'}</span></div>`;
+  h+=`<div class="nums"><div><b>${seen.size}</b><span>species</span></div><div><b>${all.length}</b><span>sighting${all.length===1?'':'s'}</span></div></div>`;
   h+='<div class="seg">'+DEX_VIEWS.map(([id,label])=>
     `<button type="button" aria-pressed="${id===dexView}" onclick="setDexView('${id}')">${label}</button>`).join('')+'</div>';
   if(dexView==='category') h+=dexCategoryHtml(all);
   else if(dexView==='region') h+=dexRegionHtml(all);
   else if(dexView==='map') h+=dexMapHtml(all);
-  else h+=all.map(g=>sightingCard(g,true)).join('');
-  app.innerHTML=h;
+  else h+=dexTimeHtml(all);
+  app.innerHTML=h+'</div>';
   if(dexView==='map') initDexMap(all);
+}
+
+function dexTimeHtml(all){
+  let h='', last='';
+  for(const g of all){
+    const month=new Date(g.date).toLocaleDateString([], {month:'long', year:'numeric'});
+    if(month!==last) h+=`<h2 class="month">${last=month}</h2>`;
+    h+=sightingCard(g,true);
+  }
+  return h;
 }
 
 // Which sections the user has opened or closed, kept while the app is open so
@@ -919,7 +1044,7 @@ const dexFolds={};
 function fold(key, cls, title, count, body, openByDefault){
   const open = key in dexFolds ? dexFolds[key] : openByDefault;
   return `<details class="fold ${cls}" ${open?'open':''} data-key="${escapeHtml(key)}" ontoggle="dexFolds[this.dataset.key]=this.open">
-    <summary>${escapeHtml(title)}<span class="count">${count}</span></summary>
+    <summary>${cls==='cat-fold'?`<h2>${escapeHtml(title)}</h2>`:escapeHtml(title)}<span class="count">${count}</span>${ICONS.down}</summary>
     <div class="fold-body">${body}</div>
   </details>`;
 }
@@ -932,7 +1057,7 @@ function groupBySpecies(all){
   return bySpecies;
 }
 function seenRow(s, mine){
-  return speciesRow(s, 'Last seen '+new Date(mine[0].date).toLocaleDateString(), mine.length, mine[0].region);
+  return speciesRow(s, mine[0].region, mine.length, lastSeen(mine));
 }
 // sightings of a species this version of the guide doesn't have
 function unknownFold(key, all){
@@ -978,54 +1103,71 @@ function dexRegionHtml(all){
   return h;
 }
 
-// The basemaps are our own small vector files (scripts/build_basemap.py), one
-// per region, not online map tiles, so this view works with no signal.
+// The basemaps are our own small vector files (scripts/build_basemap.py), a
+// detailed one per region over a coarse one of the world, not online map tiles,
+// so this view works with no signal.
 let dexMap=null, dexMapCamera=null, dexMapPicked=[];
+const WORLD='world', WORLD_BOUNDS=[[-56,-170],[78,180]];
 const basemapPromises={};
 function hasLocation(g){ return Number.isFinite(g.lat) && Number.isFinite(g.lng); }
-function loadBasemap(regionId){
-  if(!basemapPromises[regionId]){
-    basemapPromises[regionId]=fetchJson(regionInfo(regionId).basemap);
-    basemapPromises[regionId].catch(()=>{ delete basemapPromises[regionId]; }); // try again next time
+function loadBasemap(id){
+  if(!basemapPromises[id]){
+    basemapPromises[id]=fetchJson(id===WORLD ? 'maps/world.json' : regionInfo(id).basemap);
+    basemapPromises[id].catch(()=>{ delete basemapPromises[id]; }); // try again next time
   }
-  return basemapPromises[regionId];
+  return basemapPromises[id];
 }
 // Known regions with something to show on the map, in the usual order.
 function mapRegions(all){ return REGIONS.filter(r=>all.some(g=>g.region===r.id && hasLocation(g))); }
-function showOnMap(regionId){ dexMap.fitBounds(regionInfo(regionId).bounds,{animate:false}); }
+function showOnMap(id){
+  dexMap.drawRegion(id);
+  dexMap.fitBounds(id===WORLD ? WORLD_BOUNDS : regionInfo(id).bounds, {animate:false});
+  dexMapCamera.place=id;
+}
 function dexMapHtml(all){
   const missing=all.filter(g=>!hasLocation(g)).length;
-  const regions=mapRegions(all);
-  const jump=regions.length>1 ? `<div class="map-jump">${regions.map(r=>`<button class="btn secondary" onclick="showOnMap('${r.id}')">${r.name}</button>`).join('')}</div>` : '';
-  return `${jump}<div id="dex-map" class="dex-map"></div>
-    <small class="note" id="dex-map-note">${missing?`${missing} sighting${missing===1?' has':'s have'} no location, so ${missing===1?'it is':'they are'} not on the map.`:''}</small>
+  return `<div class="pick" style="margin-top:12px"><select class="field" id="dex-map-place" aria-label="Show on the map" onchange="showOnMap(this.value)">
+      <option value="" hidden>Go to a region</option><option value="${WORLD}">Whole world</option>${REGIONS.map(r=>`<option value="${r.id}">${r.name}</option>`).join('')}</select>${ICONS.down}</div>
+    <div id="dex-map" class="dex-map"></div>
+    <p class="note" id="dex-map-note">${missing?`${missing} sighting${missing===1?' has':'s have'} no location, so ${missing===1?'it is':'they are'} not on the map.`:''}</p>
     <div id="dex-map-picked"></div>`;
 }
 function initDexMap(all){
-  const located=all.filter(hasLocation);
-  const map=dexMap=L.map('dex-map',{zoomSnap:.25, minZoom:3, maxZoom:11, attributionControl:false});
-  // Start at the open region, else where the last sighting was. Going back to
-  // the map keeps the position, unless another region was opened in between.
-  const newest=located.find(g=>regionInfo(g.region));
-  const start=region || (newest ? newest.region : FIRST_REGION);
+  const located=all.filter(hasLocation), select=document.getElementById('dex-map-place');
+  const map=dexMap=L.map('dex-map',{zoomSnap:.25, minZoom:.5, maxZoom:11, attributionControl:false});
+  // Going back to the map keeps the position, unless another region was opened
+  // in between. Otherwise start at the open region, or with the whole world.
   if(dexMapCamera && dexMapCamera.region===region) map.setView(dexMapCamera.center, dexMapCamera.zoom, {animate:false});
-  else map.fitBounds(regionInfo(start).bounds,{animate:false});
-  map.on('moveend', ()=>{ dexMapCamera={center:map.getCenter(), zoom:map.getZoom(), region}; });
+  else{
+    dexMapCamera={region, place:region||WORLD};
+    map.fitBounds(region ? regionInfo(region).bounds : WORLD_BOUNDS, {animate:false});
+  }
+  select.value=dexMapCamera.place;
+  const remember=()=>{ dexMapCamera={...dexMapCamera, center:map.getCenter(), zoom:map.getZoom()}; };
+  remember();
+  map.on('moveend', remember);
+  // once the user has moved the map, it no longer shows just the chosen place
+  const moved=()=>{ dexMapCamera.place=''; select.value=''; };
+  map.on('dragstart', moved);
+  map.getContainer().addEventListener('wheel', moved, {passive:true});
+  map.getContainer().addEventListener('touchstart', e=>{ if(e.touches.length>1) moved(); }, {passive:true});
+  map.zoomControl.getContainer().addEventListener('click', moved, true);
 
-  const dots=new Map();
+  const dotColor=cssColor('--bg'), pickedColor=cssColor('--ink'), dots=new Map();
   for(const g of located){
-    dots.set(g.id, L.circleMarker([g.lat,g.lng],{radius:6, color:'#0f1a12', weight:1.5, fillColor:'#e0a83c', fillOpacity:.95, interactive:false}).addTo(map));
+    const r=regionInfo(g.region);
+    dots.set(g.id, L.circleMarker([g.lat,g.lng],{radius:7, color:dotColor, weight:1.5, fillColor:r?r.color:cssColor('--sand'), fillOpacity:1, interactive:false}).addTo(map));
   }
   const showPicked=()=>{
     const picked=located.filter(g=>dexMapPicked.includes(g.id));
     for(const [id,dot] of dots){
       const on=dexMapPicked.includes(id);
-      dot.setStyle({color:on?'#eaf0e6':'#0f1a12', weight:on?3:1.5});
+      dot.setStyle({color:on?pickedColor:dotColor, weight:on?3:1.5});
       if(on) dot.bringToFront();
     }
     document.getElementById('dex-map-picked').innerHTML = picked.length
       ? `<h2>${picked.length} sighting${picked.length===1?'':'s'} here</h2>`+picked.map(g=>sightingCard(g,true)).join('')
-      : located.length ? '<p class="empty" style="padding:20px">Tap a dot to see the sighting.</p>' : '';
+      : located.length ? '<p class="empty">Tap a dot to see the sighting.</p>' : '';
     watchPhotos();
   };
   // Pick by distance from the tap: easier than hitting a small dot with a
@@ -1039,74 +1181,102 @@ function initDexMap(all){
   });
   showPicked();
 
-  map.createPane('basemap').style.zIndex=250; // below the dots
-  for(const id of new Set([start, ...mapRegions(all).map(r=>r.id)])){
-    loadBasemap(id).then(base=>{ if(dexMap===map) drawBasemap(map, base); }).catch(()=>{
+  // Panes below the dots: the world, the regions over it, then all names.
+  ['world','regions','names'].forEach((name,i)=>{ map.createPane(name).style.zIndex=250+i; });
+  const renderers={world:L.canvas({pane:'world', padding:.5}), regions:L.canvas({pane:'regions', padding:.5})};
+  // on the whole world, their details would only be a blur
+  const showRegions=()=>{ map.getPane('regions').style.display=map.getZoom()<2.5 ? 'none' : ''; };
+  map.on('zoomend', showRegions);
+  showRegions();
+  const bases=[], drawn=new Set();
+  const drawNames=mapNames(map, bases);
+  map.drawRegion=id=>{
+    if(drawn.has(id)) return;
+    drawn.add(id);
+    loadBasemap(id).then(base=>{
+      if(dexMap!==map) return;
+      drawBasemap(map, base, renderers[id===WORLD?'world':'regions']);
+      id===WORLD ? bases.push(base) : bases.unshift(base); // the names of regions come first
+      drawNames();
+    }).catch(()=>{
+      drawn.delete(id);
       const note=document.getElementById('dex-map-note');
-      if(dexMap===map && note) note.textContent=`The background map of ${regionName(id)} could not be loaded. Open that region once with signal to store it. `+note.textContent;
+      if(dexMap===map && note && id!==WORLD) note.textContent=`The detailed map of ${regionName(id)} could not be loaded. Open that region once with signal to store it. `+note.textContent;
     });
-  }
+  };
+  for(const id of new Set([WORLD, ...(region?[region]:[]), ...mapRegions(all).map(r=>r.id)])) map.drawRegion(id);
 }
-function drawBasemap(map, base){
-  const renderer=L.canvas({pane:'basemap', padding:.5});
-  const add=(type, coordinates, style)=>L.geoJSON({type, coordinates},{pane:'basemap', renderer, interactive:false, style}).addTo(map);
-  add('MultiPolygon', base.land, {stroke:false, fillColor:'#263a25', fillOpacity:1});
-  add('MultiLineString', base.rivers, {color:'#2f5561', weight:1});
-  add('MultiPolygon', base.lakes, {stroke:false, fillColor:'#1b3f4b', fillOpacity:1});
-  add('MultiLineString', base.provinces, {color:'#4c6547', weight:1, dashArray:'3 4'});
-  add('MultiLineString', base.borders, {color:'#7f9778', weight:1.3});
-
-  // Names: most important first, skipping any that would overlap another.
+function drawBasemap(map, base, renderer){
+  const light=isLight(), sea=getComputedStyle(map.getContainer()).getPropertyValue('--sea').trim();
+  const options={pane:renderer.options.pane, renderer, interactive:false};
+  const add=(type, coordinates, style)=>L.geoJSON({type, coordinates},{...options, style}).addTo(map);
+  // the sea first, to cover the coarse coast of the world map
+  L.rectangle(base.bounds, {...options, stroke:false, fillColor:sea, fillOpacity:1}).addTo(map);
+  add('MultiPolygon', base.land, {stroke:false, fillColor:light?'#FFFFFF':'#3B352E', fillOpacity:1});
+  add('MultiLineString', base.rivers, {color:light?'#A9C4C6':'#4A5D61', weight:1});
+  add('MultiPolygon', base.lakes, {stroke:false, fillColor:sea, fillOpacity:1});
+  add('MultiLineString', base.provinces, {color:light?'#C4B9A5':'#5C5347', weight:1, dashArray:'3 4'});
+  add('MultiLineString', base.borders, {color:light?'#8E8371':'#857A6B', weight:1});
+}
+// Names: most important first, skipping any that would overlap another. Inside a
+// region with its own map, that one's names are used instead of the world map's.
+function mapNames(map, bases){
   const labels=L.layerGroup().addTo(map);
-  const drawLabels=()=>{
+  const inside=([[s,w],[n,e]],lat,lng)=>lat>=s && lat<=n && lng>=w && lng<=e;
+  const drawNames=()=>{
     labels.clearLayers();
     const zoom=map.getZoom(), size=map.getSize(), taken=[];
+    if(zoom<1.5) return; // no room on the whole world
     const place=(name,lat,lng,cls)=>{
       const p=map.latLngToContainerPoint([lat,lng]);
       if(p.x<0||p.y<0||p.x>size.x||p.y>size.y) return;
-      const w=name.length*(cls==='country'?9:6.5)+8, x=cls==='country'?p.x-w/2:p.x-3;
+      const w=name.length*(cls==='country'?7.5:6.5)+8, x=cls==='country'?p.x-w/2:p.x-3;
       const box=[x,p.y-8,x+w,p.y+8];
       if(taken.some(b=>box[0]<b[2]&&box[2]>b[0]&&box[1]<b[3]&&box[3]>b[1])) return;
       taken.push(box);
-      L.marker([lat,lng],{interactive:false, keyboard:false, pane:'basemap', icon:L.divIcon({className:'map-label '+cls, iconSize:[0,0], html:`<span>${escapeHtml(name)}</span>`})}).addTo(labels);
+      L.marker([lat,lng],{interactive:false, keyboard:false, pane:'names', icon:L.divIcon({className:'map-label '+cls, iconSize:[0,0], html:`<span>${escapeHtml(name)}</span>`})}).addTo(labels);
     };
-    for(const [name,lat,lng] of base.countries) place(name,lat,lng,'country');
+    bases.forEach((base,i)=>{
+      for(const [name,lat,lng] of base.countries) if(!bases.slice(0,i).some(b=>inside(b.bounds,lat,lng))) place(name,lat,lng,'country');
+    });
     const level = zoom<4.5 ? 0 : zoom<5.5 ? 1 : zoom<7 ? 2 : 3;
-    for(const [name,lat,lng,rank] of base.towns) if(rank<=level) place(name,lat,lng,'town');
+    for(const base of bases) for(const [name,lat,lng,rank] of base.towns) if(rank<=level) place(name,lat,lng,'town');
   };
-  map.on('moveend', drawLabels);
-  drawLabels();
+  map.on('moveend', drawNames);
+  return drawNames;
 }
 
 function renderSettings(){
-  app.innerHTML=`<button class="back" onclick="go('guide')">‹ Back</button>
-    <h2>Settings</h2>
+  app.innerHTML=`${topBar('Back', 'goBack(view.arg.name, view.arg.arg)')}<div class="pad"><h1>Settings</h1>
+
+    <h2>Appearance</h2>
+    <button class="set" role="switch" aria-checked="${isLight()}" onclick="toggleLight()"><span><b>Light mode</b><small>Easier to read in bright sun</small></span><span class="switch"></span></button>
 
     <h2>Space used on this device</h2>
     <div class="usage"><span>My photos</span><b id="usage-photos"></b></div>
     <div class="usage"><span>Offline downloads</span><b id="usage-offline">…</b></div>
-    <small class="note" id="usage-protected"></small>
+    <p class="note" id="usage-protected"></p>
 
     <h2>Offline access</h2>
-    <p class="blurb">A region's text, thumbnails and distribution maps are saved for offline use when you first open it. Full-size photos are saved as you view each species, or you can fetch them all now, handy before heading out of signal range.</p>
-    <button class="btn secondary" data-download onclick="downloadPhotos(this)">Download all (${formatSize(allDownloadBytes)})</button>
-    ${REGIONS.map(r=>`<div class="offline-region">
-      <div class="n">${r.name}</div>
-      <small class="note" id="offline-${r.id}"></small>
-      <button class="btn secondary" data-download onclick="downloadPhotos(this,'${r.id}')">Download ${r.name} (${formatSize(r.download_bytes)})</button>
-      <button class="back" id="remove-${r.id}" onclick="removeDownload('${r.id}')" hidden>Remove download</button>
+    <p>A region's text, thumbnails and distribution maps are saved for offline use when you first open it. Full-size photos are saved as you view each species, or you can fetch them all now, handy before heading out of signal range.</p>
+    <button class="btn line" data-download onclick="downloadPhotos(this)">Download all (${formatSize(allDownloadBytes)})</button>
+    ${REGIONS.map(r=>`<div class="box">
+      <h3 style="font-size:21px">${r.name}</h3>
+      <p class="note" id="offline-${r.id}"></p>
+      <button class="btn line" data-download onclick="downloadPhotos(this,'${r.id}')">Download ${r.name} (${formatSize(r.download_bytes)})</button>
+      <button class="link danger" id="remove-${r.id}" onclick="removeDownload('${r.id}')" hidden>Remove download</button>
     </div>`).join('')}
 
     <h2>Backup</h2>
-    <p class="blurb">Your sightings are stored on this device only. Make a backup regularly, and to move to a new phone. A full backup includes your photos; a quick backup only the sightings, so it is small enough to send easily.</p>
+    <p>Your sightings are stored on this device only. Make a backup regularly, and to move to a new phone. A full backup includes your photos; a quick backup only the sightings, so it is small enough to send easily.</p>
     <button class="btn" data-backup onclick="exportData(this,true)">Full backup</button>
-    <button class="btn secondary" data-backup onclick="exportData(this,false)">Quick backup</button>
+    <button class="btn line" data-backup onclick="exportData(this,false)">Quick backup</button>
     <div id="backup-ready"></div>
     <label for="imp">Import a backup (.zip, or an older .json)</label>
-    <input type="file" accept=".zip,.json,application/zip,application/json" data-backup id="imp" onchange="importData(event)">
-    <small class="note" id="import-status"></small>
-    <button class="btn ghost" onclick="wipe()" style="margin-top:24px;color:var(--danger)">Erase all sightings</button>
-    <p><small class="note">Prototype v0.1 — ${SPECIES.length} species. Everything is stored in the browser, so keep backups.</small></p>`;
+    <input type="file" accept=".zip,.json,application/zip,application/json" data-backup id="imp" class="field" onchange="importData(event)">
+    <p class="note" id="import-status"></p>
+    <button class="btn line danger" onclick="wipe()" style="margin-top:24px">Erase all sightings</button>
+    <p class="note">Prototype v0.1, ${SPECIES.length} species. Everything is stored in the browser, so keep backups.</p></div>`;
   showOfflineStatus().catch(()=>{});
   showUsage().catch(()=>{});
 }
@@ -1124,8 +1294,6 @@ async function showUsage(){
   const el=document.getElementById('usage-offline');
   if(el) el.textContent=total ? formatSize(total) : 'None';
 }
-function showSettings(){ go('settings'); }
-
 const IMAGE_CACHE='wildlog-images'; // same names as in sw.js
 const STATE_CACHE='wildlog-state';
 const OPENED_REGIONS_URL=new URL('/wildlog-opened-regions', location.origin).href;
@@ -1251,10 +1419,10 @@ async function exportData(btn, withPhotos){
     const ready=document.getElementById('backup-ready');
     if(ready){
       const n=Store.sightings().length;
-      ready.innerHTML=`<div class="offline-region"><div class="n">Backup ready</div>
-        <small class="note">${n} sighting${n===1?'':'s'}, ${withPhotos?`${photos} photo${photos===1?'':'s'}`:'no photos'}, ${blob.size<1e5?Math.ceil(blob.size/1000)+' KB':formatSize(blob.size)}.</small>
+      ready.innerHTML=`<div class="box"><b>Backup ready</b>
+        <p class="note">${n} sighting${n===1?'':'s'}, ${withPhotos?`${photos} photo${photos===1?'':'s'}`:'no photos'}, ${blob.size<1e5?Math.ceil(blob.size/1000)+' KB':formatSize(blob.size)}.</p>
         ${missing?`<div class="flag">${missing} photo${missing===1?' is':'s are'} not on this device, so not in this backup.</div>`:''}
-        <a class="btn secondary" style="text-align:center;text-decoration:none" href="${backupUrl}" download="${name}">Save the file again</a></div>`;
+        <a class="btn line" href="${backupUrl}" download="${name}">Save the file again</a></div>`;
       ready.querySelector('a').click();
     }
   }catch(e){
@@ -1297,13 +1465,13 @@ function escapeHtml(s){ return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 let toastT;
 function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),1800); }
 
-app.innerHTML='<p class="empty">Loading species guide…</p>';
+app.innerHTML='<div class="pad top"><p class="empty">Loading species guide…</p></div>';
 Promise.all([loadSpeciesData(), Store.open()]).then(()=>{
   showStorageProblem();
   render();
   if(Store.sightings().length) Store.protect();
 }).catch(err=>{
-  app.innerHTML=`<div class="empty">Couldn't load the species guide.<br>
+  app.innerHTML=`<div class="pad top empty">Couldn't load the species guide.<br>
     <small class="note">${escapeHtml(err.message)}. If you opened this file directly from disk, try serving it locally instead — e.g. run <code>python3 -m http.server</code> in this folder, then open http://localhost:8000/</small></div>`;
 });
 
