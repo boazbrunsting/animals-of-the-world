@@ -9,6 +9,9 @@ be cached with the app itself.
 
 Standard library only:  python3 scripts/build_basemap.py <region> [folder-with-layers]
 
+"world" builds maps/world.json, the coarse map (1:110m) behind the regions. It
+comes with the app itself, so changing that one only needs a CACHE_VERSION bump.
+
 The app never fetches a saved map again, so when changing an existing map give
 it a new filename (here and in regions.json).
 """
@@ -18,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 SOURCE = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"
-          "master/geojson/ne_10m_%s.geojson")
+          "master/geojson/ne_%s_%s.geojson")
 MAPS_DIR = Path(__file__).resolve().parent.parent / "maps"
 
 TOLERANCE = 0.01   # degrees, about 1 km
@@ -27,6 +30,7 @@ DECIMALS = 3
 # box: west, south, east, north. provinces: country whose provinces are drawn.
 # countries: (name, lat, lng) label positions, placed by eye.
 REGIONS = {
+    "world": {"box": (-180.0, -60.0, 180.0, 85.0), "scale": "110m"},
     "southern-africa": {
         "box": (8.0, -37.0, 52.0, 0.0),
         "provinces": "ZAF",
@@ -54,10 +58,10 @@ REGIONS = {
 }
 
 
-def load(layer, folder):
+def load(layer, folder, scale="10m"):
     if folder:
-        return json.loads((Path(folder) / f"ne_10m_{layer}.geojson").read_text())["features"]
-    with urllib.request.urlopen(SOURCE % layer) as res:
+        return json.loads((Path(folder) / f"ne_{scale}_{layer}.geojson").read_text())["features"]
+    with urllib.request.urlopen(SOURCE % (scale, layer)) as res:
         return json.load(res)["features"]
 
 
@@ -193,6 +197,9 @@ def main():
     out = MAPS_DIR / f"{sys.argv[1]}.json"
     west, south, east, north = region["box"]
     EDGES[:] = [(0, west, 1), (0, east, -1), (1, south, 1), (1, north, -1)]
+    if "scale" in region:
+        write(out, world_map(region, folder))
+        return
     inside = lambda p: west < p["longitude"] < east and south < p["latitude"] < north
 
     provinces = [f for f in load("admin_1_states_provinces_lines", folder)
@@ -210,7 +217,7 @@ def main():
                           round(p["longitude"], DECIMALS), level])
     towns.sort(key=lambda t: (t[3], t[0]))
 
-    data = {
+    write(out, {
         "source": "Natural Earth 1:10m (public domain)",
         "bounds": [[south, west], [north, east]],
         "land": polygons(load("land", folder)),
@@ -220,7 +227,30 @@ def main():
         "borders": lines(load("admin_0_boundary_lines_land", folder)),
         "countries": [list(c) for c in region["countries"]],
         "towns": towns,
+    })
+
+
+def world_map(region, folder):
+    west, south, east, north = region["box"]
+    scale = region["scale"]
+    # The names of the bigger countries, the most important first.
+    names = [(p["LABELRANK"], p["NAME"], round(p["LABEL_Y"], 1), round(p["LABEL_X"], 1))
+             for p in (f["properties"] for f in load("admin_0_countries", folder, scale))
+             if p["LABELRANK"] <= 4 and p["NAME"] != "Antarctica"]
+    return {
+        "source": "Natural Earth 1:110m (public domain)",
+        "bounds": [[south, west], [north, east]],
+        "land": polygons(load("land", folder, scale)),
+        "lakes": polygons(load("lakes", folder, scale)),
+        "rivers": [],
+        "provinces": [],
+        "borders": lines(load("admin_0_boundary_lines_land", folder, scale)),
+        "countries": [list(n[1:]) for n in sorted(names)],
+        "towns": [],
     }
+
+
+def write(out, data):
     MAPS_DIR.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{out.name}: {out.stat().st_size / 1024:.0f} KB")
