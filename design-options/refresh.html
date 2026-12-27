@@ -61,6 +61,10 @@ nav svg{width:24px;height:24px}
 h1{font-size:36px;letter-spacing:-.01em}
 .lead{color:var(--muted);margin-top:6px}
 .title{margin:6px 0 18px}
+/* one line, always as tall as the titles without a count; fitTitle() shrinks long names */
+.withcount{display:flex;align-items:baseline;gap:10px;height:39.6px;white-space:nowrap}
+.withcount h1{line-height:39.6px;text-wrap:nowrap;flex:none}
+.withcount span{color:var(--muted);font-size:15px}
 h2{font-size:24px;margin:32px 0 12px}
 
 /* photo tiles */
@@ -133,7 +137,12 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 /* log */
 label,.lab{display:block;font-size:15px;font-weight:600;margin:22px 0 8px}
 .seg{display:flex;padding:3px;border-radius:13px;background:var(--card);border:1px solid var(--line)}
-.seg button{flex:1 1 auto;min-height:44px;border-radius:10px;text-align:center;font-size:14px;font-weight:600;color:var(--muted);padding:0 4px}
+.seg button{flex:1 1 0;min-width:0;min-height:44px;border-radius:10px;text-align:center;font-size:14px;font-weight:600;color:var(--muted);padding:0 1px;white-space:nowrap}
+.seg.four button{font-size:12.5px;letter-spacing:-.01em}
+@media(max-width:374px){.seg.four{flex-wrap:wrap}.seg.four button{flex-basis:50%}}
+.pick{position:relative}
+.pick select{width:100%;min-height:48px;padding:11px 44px 11px 14px;font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;-webkit-appearance:none;appearance:none}
+.pick svg{position:absolute;right:13px;top:14px;width:20px;height:20px;color:var(--sand);pointer-events:none}
 .seg button[aria-pressed=true]{background:var(--sand);color:var(--on-sand)}
 .picked{display:flex;align-items:center;gap:14px;width:100%;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .picked img{width:76px;height:62px;object-fit:cover;border-radius:9px}
@@ -176,7 +185,9 @@ label,.lab{display:block;font-size:15px;font-weight:600;margin:22px 0 8px}
 .map text{fill:var(--muted);font:600 30px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-anchor:middle}
 .map .dot{fill:var(--dot);stroke:var(--bg);stroke-width:5;cursor:pointer}
 .map .dot.on{stroke:var(--ink);stroke-width:7}
-.map .hit{fill:transparent;cursor:pointer}
+.map.in-world .dot{stroke-width:3}
+.map.in-world .dot.on{stroke-width:6}
+.map.in-world .land{fill:var(--line);stroke:var(--card);stroke-width:1}
 .empty{color:var(--muted);padding:12px 0 20px}
 
 /* settings */
@@ -272,7 +283,7 @@ const seenText=m=>`${times(m.length)}, ${m.length>1?'last ':''}on ${date(m[0].wh
 const times=n=>n===1?'Seen once':n===2?'Seen twice':`Seen ${n} times`;
 
 /* ---------- Moving between screens ---------- */
-let stack=[{v:'regions'}], theme='dark', mapRegion='southern-africa', mapPick=null, sightView='time', draft=null, toastTimer;
+let stack=[{v:'regions'}], theme='dark', mapRegion='world', mapPick=[], sightView='time', draft=null, toastTimer;
 const here=()=>stack[stack.length-1];
 function open_(v,arg={}){ here().y=screen_.scrollTop; stack.push({v,...arg}); draw(); screen_.scrollTop=0; }
 function back(){ if(stack.length>1) stack.pop(); draw(); screen_.scrollTop=here().y||0; }
@@ -301,7 +312,13 @@ function draw(){
   recolour();
   screen_.innerHTML=SCREENS[s.v](s);
   if(s.v==='log') drawLog();
+  fitTitle();
 }
+function fitTitle(){
+  const t=screen_.querySelector('.withcount'); if(!t) return;
+  for(let size=36;size>=17;size--){ t.firstElementChild.style.fontSize=size+'px'; if(t.scrollWidth<=t.clientWidth) break; }
+}
+document.fonts?.ready.then(fitTitle);
 const bar=(label,r)=>`<div class="bar ${r?'region':''}"><button class="link" onclick="back()">${BACK}${esc(label)}</button></div>`;
 const img=(f,pos,alt='')=>`<img src="${ROOT+f}" alt="${esc(alt)}" ${pos?`style="object-position:${pos}"`:''}>`;
 
@@ -323,7 +340,7 @@ groups:({r,c})=>{ const R=regionOf(r), C=R.cats.find(x=>x.id===c);
     <div class="over"><h3>${esc(g.name)}</h3><p>${seenIn(r,s=>s.regions[r]?.group===g.name)} of ${g.total} seen</p></div></button>`).join('')}</div></div>`; },
 
 list:({r,c,g})=>{ const L=inGroup(r,g);
-  return bar(regionOf(r).cats.find(x=>x.id===c).name,r)+`<div class="pad"><div class="title"><h1>${esc(g)}</h1><p class="lead">${seenIn(r,s=>s.regions[r]?.group===g)} of ${L.length} seen</p></div>
+  return bar(regionOf(r).cats.find(x=>x.id===c).name,r)+`<div class="pad"><div class="title withcount"><h1>${esc(g)}</h1><span>${seenIn(r,s=>s.regions[r]?.group===g)} of ${L.length} seen</span></div>
   ${search(r)}<div id="found"></div><div id="menu">${L.map(s=>row(s,r)).join('')}</div></div>`; },
 
 species:({r,id})=>{ const s=species(id), at=s.regions[r], p=s.images.primary, m=mine(id,r);
@@ -355,18 +372,20 @@ sightings:()=>{
   if(sightView==='category') for(const [c,n] of [['mammals','Mammals'],['birds','Birds'],['reptiles','Reptiles'],['amphibians','Amphibians']])
     h+=seenList(n,[...new Set(all.map(g=>g.sp))].filter(id=>species(id).cat===c));
   if(sightView==='region') for(const r of REGIONS) h+=seenList(r.name,[...new Set(all.filter(g=>g.region===r.id).map(g=>g.sp))],r.id);
-  if(sightView==='map') h=`<div class="seg" style="margin-top:12px">${REGIONS.map(r=>`<button aria-pressed="${r.id===mapRegion}" onclick="mapRegion='${r.id}';mapPick=null;draw()">${r.name}</button>`).join('')}</div>
-    ${mapSvg(mapRegion,all.filter(g=>g.region===mapRegion))}${all.filter(g=>g.id===mapPick).map(g=>card(g)).join('')||'<p class="empty">Tap a dot to see the sighting.</p>'}`;
+  if(sightView==='map') h=`<div style="margin-top:12px">${choose('f-map','Region on the map',[['world','Whole world'],...REGIONS.map(r=>[r.id,r.name])],mapRegion,'mapRegion=this.value;mapPick=[];draw()')}</div>
+    ${mapSvg(mapRegion,onMap(all))}${all.filter(g=>mapPick.includes(g.id)).map(g=>card(g)).join('')||'<p class="empty">Tap a dot to see the sighting.</p>'}`;
   return `<div class="pad" style="padding-top:calc(env(safe-area-inset-top) + 18px)"><h1>My Sightings</h1>
     <div class="nums"><div><b>${new Set(all.map(g=>g.sp)).size}</b><span>species</span></div><div><b>${all.length}</b><span>sightings</span></div></div>
-    <div class="seg">${tabs.map(([k,n])=>`<button aria-pressed="${k===sightView}" onclick="sightView='${k}';draw()">${n}</button>`).join('')}</div>
+    <div class="seg four">${tabs.map(([k,n])=>`<button aria-pressed="${k===sightView}" onclick="sightView='${k}';draw()">${n}</button>`).join('')}</div>
     ${h||'<p class="empty">No sightings yet.</p>'}<p class="note">Sample sightings, for this mockup only.</p></div>`; },
 
 settings:()=>`${bar('Back')}<div class="pad"><h1>Settings</h1><h2>Appearance</h2>
   <button class="set" role="switch" aria-checked="${theme==='light'}" onclick="setTheme(theme==='light'?'dark':'light');draw()">
     <span><b>Light mode</b><span>Easier to read in bright sun</span></span><span class="sw"></span></button>
-  <p class="note" style="margin-top:24px">Offline downloads and backup stay as they are in the app and are left out of this mockup.</p></div>`,
+  <p class="note" style="margin-top:24px">Space used, offline downloads, backup, import and erase all stay in the app. They are left out of this mockup.</p></div>`,
 };
+const choose=(id,label,options,value,change)=>`<div class="pick"><select id="${id}" aria-label="${label}" onchange="${change}">${options.map(([v,n])=>`<option value="${v}" ${v===value?'selected':''}>${n}</option>`).join('')}</select>${icon('<path d="m6 9 6 6 6-6"/>')}</div>`;
+const onMap=all=>all.filter(g=>g.lat!=null&&(mapRegion==='world'||g.region===mapRegion));
 const search=r=>`<div class="search">${LENS}<input type="search" id="q" aria-label="Search" placeholder="Search ${regionOf(r).name}" autocomplete="off" oninput="find(this.value,'${r}')"></div>`;
 const match=(q,r)=>SPECIES.filter(s=>s.regions[r]&&[s.name,nameIn(s,r),s.sci].some(n=>n.toLowerCase().includes(q.trim().toLowerCase())));
 function find(q,r){
@@ -397,15 +416,22 @@ function card(g,own){
 function remove_(id){ const was=sightings, y=screen_.scrollTop; sightings=was.filter(g=>g.id!==id); draw(); screen_.scrollTop=y; toast('Sighting deleted',()=>{ sightings=was; draw(); screen_.scrollTop=y; }); }
 
 /* ---------- Maps ---------- */
+const WORLD=[[-56,-170],[78,180]], boundsOf=r=>r==='world'?WORLD:regionOf(r).bounds;
 const merc=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360))*180/Math.PI;
 const unmerc=y=>(Math.atan(Math.exp(y*Math.PI/180))*2-Math.PI/2)*180/Math.PI;
-function toMap(r,lat,lng){ const [[,w],[n,e]]=regionOf(r).bounds, k=1000/(e-w); return [(lng-w)*k,(merc(n)-merc(lat))*k]; }
-function fromMap(r,x,y){ const [[,w],[n,e]]=regionOf(r).bounds, k=1000/(e-w); return [unmerc(merc(n)-y/k),x/k+w]; }
+function toMap(r,lat,lng){ const [[,w],[n,e]]=boundsOf(r), k=1000/(e-w); return [(lng-w)*k,(merc(n)-merc(lat))*k]; }
+function fromMap(r,x,y){ const [[,w],[n,e]]=boundsOf(r), k=1000/(e-w); return [unmerc(merc(n)-y/k),x/k+w]; }
 function mapSvg(r,dots,pick){
   const m=MAPS[r];
-  return `<svg class="map in-${r}" viewBox="0 0 1000 ${m.h}" ${pick?'id="pick" onclick="pickAt(event)" style="cursor:crosshair"':''} role="group" aria-label="Map of ${regionOf(r).name}">
+  return `<svg class="map in-${r}" id="${pick?'pick':'dots'}" viewBox="0 0 1000 ${m.h}" onclick="${pick?'pickAt':'tapMap'}(event)" ${pick?'style="cursor:crosshair"':''} role="group" aria-label="Map of ${r==='world'?'the world':regionOf(r).name}">
     <path class="land" d="${m.land}"/><path class="bord" d="${m.borders}"/>${m.labels.map(([n,x,y])=>`<text x="${x}" y="${y}">${n}</text>`).join('')}
-    ${dots.map(g=>{ const [x,y]=toMap(r,g.lat,g.lng); return `<circle class="dot ${g.id===mapPick?'on':''}" cx="${x}" cy="${y}" r="19"/>`+(pick?'':`<circle class="hit" cx="${x}" cy="${y}" r="46" role="button" tabindex="0" aria-label="${esc(species(g.sp).name)}" onclick="mapPick='${g.id}';const y=screen_.scrollTop;draw();screen_.scrollTop=y"/>`); }).join('')}</svg>`;
+    ${dots.map(g=>{ const [x,y]=toMap(r,g.lat,g.lng); return `<circle class="dot in-${g.region} ${mapPick.includes(g.id)?'on':''}" cx="${x}" cy="${y}" r="${r==='world'?15:19}"/>`; }).join('')}</svg>`;
+}
+// Every sighting near the tap, as in the app, since dots can overlap.
+function tapMap(e){
+  const b=$('dots').getBoundingClientRect(), x=(e.clientX-b.left)/b.width*1000, y=(e.clientY-b.top)/b.width*1000, top=screen_.scrollTop;
+  mapPick=onMap(sightings).filter(g=>{ const [u,v]=toMap(mapRegion,g.lat,g.lng); return Math.hypot(u-x,v-y)<=46; }).map(g=>g.id);
+  draw(); screen_.scrollTop=top;
 }
 
 /* ---------- Log form ---------- */
@@ -418,7 +444,7 @@ function drawLog(){
   draft=draft||{region:here().r||'southern-africa'}; draft.when=draft.when||now();
   const d=draft, s=d.sp&&species(d.sp);
   $('log-title').textContent=d.id?'Edit sighting':'Log a sighting';
-  $('log').innerHTML=`<div class="lab">Region</div><div class="seg">${REGIONS.map(r=>`<button aria-pressed="${r.id===d.region}" onclick="set({region:'${r.id}',sp:draft.sp&&species(draft.sp).regions['${r.id}']?draft.sp:null,lat:null,lng:null})">${r.name}</button>`).join('')}</div>
+  $('log').innerHTML=`<div class="lab">Region</div>${choose('f-region','Region',REGIONS.map(r=>[r.id,r.name]),d.region,"set({region:this.value,sp:draft.sp&&species(draft.sp).regions[this.value]?draft.sp:null,lat:null,lng:null})")}
   <div class="lab">Species</div>${s?`<button class="picked" onclick="set({sp:null})">${img(s.images.primary.file,'50% 30%')}<span class="txt"><h3>${esc(nameIn(s,d.region))}</h3><span class="sci">${s.sci}</span></span><span class="change">Change</span></button>`
     :`<div class="search" style="margin:0">${LENS}<input type="search" id="f-q" aria-label="Search species" placeholder="Common or scientific name" autocomplete="off" oninput="pickList(this.value)"></div><div class="results" id="results"></div>`}
   <div class="lab">Location</div><div class="three">${[['gps','Use GPS'],['map','On map'],['manual','Type it']].map(([k,n])=>`<button class="btn line" onclick="${k==='gps'?'gps()':`set({how:draft.how==='${k}'?null:'${k}'})`}">${n}</button>`).join('')}</div>
